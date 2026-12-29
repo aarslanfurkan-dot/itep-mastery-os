@@ -219,7 +219,7 @@ Object.assign(window.ITEP_DATA.days, {
     },
     questions: [
       { id: "d11q1", type: "completion", topic: "If Clauses", q: "If we had signed the fixed-rate energy deal in 2025, our factory ___ much lower bills today.", opts: ["would pay", "would have paid", "will pay", "paid"], a: 0, whyCorrect: "Geçmiş koşul (had signed) + şimdiki sonuç ('today') → Mixed: 'would pay'.", whyWrong: "'would have paid' geçmişte bitmiş sonucu anlatır, 'today' ile çelişir." },
-      { id: "d11q2", type: "completion", topic: "If Clauses", q: "If Furkan weren't so detail-oriented, he ___ that subtle invoice error last Tuesday.", opts: ["would miss", "would have missed", "will miss", "missed"], a: 1, whyCorrect: "Genel kişilik özelliği (weren't) + geçmiş olay ('last Tuesday') → 'would have missed'.", whyWrong: "'would miss' şu an içindir." },
+      { id: "d11q2", type: "completion", topic: "If Clauses", q: "If Alex weren't so detail-oriented, he ___ that subtle invoice error last Tuesday.", opts: ["would miss", "would have missed", "will miss", "missed"], a: 1, whyCorrect: "Genel kişilik özelliği (weren't) + geçmiş olay ('last Tuesday') → 'would have missed'.", whyWrong: "'would miss' şu an içindir." },
       { id: "d11q3", type: "error", topic: "If Clauses", q: "[A] Had he taken [B] the direct morning flight, [C] he would have been [D] in Izmir right now.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'right now' şimdiki sonucu gösterir → 'would be'.", whyWrong: "A, B ve D doğrudur." },
       { id: "d11q4", type: "completion", topic: "If Clauses", q: "If the firm ___ in automated shelving five years ago, it wouldn't face capacity bottlenecks now.", opts: ["invested", "had invested", "has invested", "would invest"], a: 1, whyCorrect: "'five years ago' geçmiş koşuldur → 'had invested'.", whyWrong: "'invested' Type 2'ye gider, 5 yıl öncesini vermez." },
       { id: "d11q5", type: "completion", topic: "If Clauses", q: "She ___ fluent in German now if she hadn't given up her evening classes in university.", opts: ["would be", "would have been", "is", "will be"], a: 0, whyCorrect: "'now' şimdiki sonuç → 'would be'.", whyWrong: "Diğerleri Mixed Conditional yapısını bozar." },
@@ -350,7 +350,7 @@ Object.assign(window.ITEP_DATA.days, {
     },
     questions: [
       { id: "d13q1", type: "completion", topic: "Modals", q: "All the office lights are off and the door is locked; everyone ___ home already.", opts: ["must go", "must have gone", "should go", "can't go"], a: 1, whyCorrect: "Geçmişte tamamlanmış olaya dair güçlü çıkarım → 'must have gone'.", whyWrong: "'must go' zorunluluk bildirir." },
-      { id: "d13q2", type: "completion", topic: "Modals", q: "Furkan ___ that email yet—he has been swimming for the past hour.", opts: ["mustn't have seen", "can't have seen", "shouldn't see", "needn't see"], a: 1, whyCorrect: "Olumsuz güçlü çıkarım 'can't have + V3' ile yapılır.", whyWrong: "'mustn't have' İngilizcede çıkarım için kullanılmaz." },
+      { id: "d13q2", type: "completion", topic: "Modals", q: "Alex ___ that email yet—he has been swimming for the past hour.", opts: ["mustn't have seen", "can't have seen", "shouldn't see", "needn't see"], a: 1, whyCorrect: "Olumsuz güçlü çıkarım 'can't have + V3' ile yapılır.", whyWrong: "'mustn't have' İngilizcede çıkarım için kullanılmaz." },
       { id: "d13q3", type: "error", topic: "Modals", q: "[A] The parcel [B] is soaking wet; [C] the courier must [D] leave it in the rain.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "Geçmişte bırakmış olmalı → 'must have left'.", whyWrong: "A, B ve C doğrudur." },
       { id: "d13q4", type: "completion", topic: "Modals", q: "I am not sure why the truck is 20 minutes late; it ___ stuck in bridge traffic.", opts: ["must be", "might be", "can't be", "has to be"], a: 1, whyCorrect: "'I am not sure' (emin değilim) belirsiz olasılık → 'might be'.", whyWrong: "'must be' %95 kesinlik ister." },
       { id: "d13q5", type: "error", topic: "Modals", q: "[A] He [B] mustn't have [C] entered the wrong code [D] because the system rejected nobody else.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "Çıkarım olumsuzunda 'mustn't have' yanlıştır → 'can't / couldn't have'.", whyWrong: "A, C ve D doğrudur." },
@@ -446,7 +446,7 @@ Object.assign(window.ITEP_DATA.days, {
     },
     listening: {
       title: "CFO Emergency Call",
-      script: "Furkan, I reviewed your carrier contingency plan. You shouldn't accept an eight percent hike right away—that would break our Q1 margin. Offer them the four percent indexed surcharge for ninety days, and let them know we have standby carriers ready if they refuse.",
+      script: "Alex, I reviewed your carrier contingency plan. You shouldn't accept an eight percent hike right away—that would break our Q1 margin. Offer them the four percent indexed surcharge for ninety days, and let them know we have standby carriers ready if they refuse.",
       questions: [
         { id: "d14l1", q: "Why does the CFO reject the 8% hike?", opts: ["It is illegal", "It would break the Q1 margin", "Fuel is free", "Backup carriers are cheaper"], a: 1, why: "'that would break our Q1 margin' ifadesi geçiyor." },
         { id: "d14l2", q: "For how long should the 4% surcharge be offered?", opts: ["30 days", "60 days", "90 days", "2 years"], a: 2, why: "'for ninety days' olarak belirtiliyor." }

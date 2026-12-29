@@ -49,7 +49,7 @@ Object.assign(window.ITEP_DATA.days, {
     },
     listening: {
       title: "Warehouse Equipment Order",
-      script: "Hi Furkan, we have a little budget remaining from Q4, so I suggest ordering new barcode equipment and a few extra safety helmets for Bay 1. We have made strong progress on safety this year, and this will keep our standards high.",
+      script: "Hi Alex, we have a little budget remaining from Q4, so I suggest ordering new barcode equipment and a few extra safety helmets for Bay 1. We have made strong progress on safety this year, and this will keep our standards high.",
       questions: [
         { id: "d29l1", q: "What two items does the speaker suggest ordering?", opts: ["Desks and chairs", "Barcode equipment and extra safety helmets", "Trucks and fuel", "Laptops and monitors"], a: 1, why: "'new barcode equipment and a few extra safety helmets' deniyor." },
         { id: "d29l2", q: "Where is the funding coming from?", opts: ["A bank loan", "Remaining Q4 budget", "Staff donations", "Next year's sales"], a: 1, why: "'a little budget remaining from Q4' ifadesi geçer." }
@@ -148,7 +148,7 @@ Object.assign(window.ITEP_DATA.days, {
         "Sorudaki 2 görevden birini (ör. hem özür hem yeni tarih önerisi) atlamak."
       ],
       examples: [
-        { ok: true, text: "Dear Manager, I am writing to inform you that two pallets arrived damaged due to wet packaging. Could you arrange a replacement by Friday? Best regards, Furkan.", note: "Net, kısa, tam görev." },
+        { ok: true, text: "Dear Manager, I am writing to inform you that two pallets arrived damaged due to wet packaging. Could you arrange a replacement by Friday? Best regards, Alex.", note: "Net, kısa, tam görev." },
         { ok: true, text: "I apologize for the inconvenience and look forward to resolving this promptly.", note: "Güçlü C1 kapanış." },
         { ok: false, text: "Hi, pallets broke yesterday pls send new ones asap thx.", fix: "Dear Team, Several pallets arrived damaged yesterday. Could you please dispatch replacements at your earliest convenience? Best regards." },
         { ok: false, text: "I write to tell you I can't come tomorrow.", fix: "I am writing to inform you that I will be unable to attend tomorrow's meeting." }
