@@ -1,0 +1,17 @@
+{
+  "name": "iTEP Mastery OS",
+  "short_name": "iTEP OS",
+  "description": "6 Haftalik Sifir-API iTEP C1 Hazirlik ve Kurumsal Ingilizce Isletim Sistemi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230b1120'/%3E%3Cpath d='M32 42h64v12H32zm0 22h48v12H32zm0 22h32v12H32z' fill='%2338bdf8'/%3E%3Ccircle cx='88' cy='92' r='10' fill='%2322c55e'/%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
