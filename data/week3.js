@@ -90,7 +90,7 @@ Object.assign(window.ITEP_DATA.days, {
     questions: [
       { id: "d16q1", type: "completion", topic: "Causatives", q: "We had all twenty company forklifts ___ by certified technicians last week.", opts: ["service", "serviced", "to service", "servicing"], a: 1, whyCorrect: "have + nesne ('forklifts') + V3 ('serviced').", whyWrong: "Cansız nesne işi kendi yapmaz, V3 gerekir." },
       { id: "d16q2", type: "completion", topic: "Causatives", q: "The new customs software makes operators ___ every barcode twice.", opts: ["scan", "to scan", "scanned", "scanning"], a: 0, whyCorrect: "Aktif 'make + kişi + V1' (yalın fiil) → scan.", whyWrong: "'to scan' sadece edilgen ('are made to scan') yapıda gelir." },
-      { id: "d16q3", type: "error", topic: "Causatives", q: "[A] Finally, Furkan [B] got the carrier [C] sign the revised [D] SLA contract.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'get + kişi' sonrası 'to V1' gelir → 'to sign'.", whyWrong: "'have + kişi' olsaydı 'sign' doğru olurdu, 'get' 'to' ister." },
+      { id: "d16q3", type: "error", topic: "Causatives", q: "[A] Finally, Alex [B] got the carrier [C] sign the revised [D] SLA contract.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'get + kişi' sonrası 'to V1' gelir → 'to sign'.", whyWrong: "'have + kişi' olsaydı 'sign' doğru olurdu, 'get' 'to' ister." },
       { id: "d16q4", type: "completion", topic: "Causatives", q: "Because of the audit, drivers were made ___ at the gate for an extra hour.", opts: ["wait", "to wait", "waiting", "waited"], a: 1, whyCorrect: "Edilgen 'be made' arkasından 'to V1' alır → 'to wait'.", whyWrong: "Aktif 'made' yalın alır ama edilgen 'were made' mutlaka 'to' ister." },
       { id: "d16q5", type: "error", topic: "Causatives", q: "[A] Our boutique [B] let customers [C] to choose custom [D] curtain fabrics online.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'let + kişi + V1' ('to' almaz) → 'choose'.", whyWrong: "A, B ve D doğrudur." },
       { id: "d16q6", type: "completion", topic: "Causatives", q: "The director had his assistant ___ the quarterly logistics figures.", opts: ["compile", "to compile", "compiled", "compiling"], a: 0, whyCorrect: "'have + kişi ('his assistant') + V1' → compile.", whyWrong: "'compiled' nesne olsaydı (had the figures compiled) doğru olurdu." },
@@ -114,7 +114,7 @@ Object.assign(window.ITEP_DATA.days, {
     },
     listening: {
       title: "Equipment Maintenance Update",
-      script: "Hi Furkan, just letting you know we had the Gebze truck scale calibrated this morning and got the vendor to issue the new certificate immediately. That means we can let the export trucks load right after lunch without waiting.",
+      script: "Hi Alex, just letting you know we had the Gebze truck scale calibrated this morning and got the vendor to issue the new certificate immediately. That means we can let the export trucks load right after lunch without waiting.",
       questions: [
         { id: "d16l1", q: "What was calibrated this morning?", opts: ["A forklift", "The Gebze truck scale", "A barcode printer", "The glass kiln"], a: 1, why: "'had the Gebze truck scale calibrated' deniyor." },
         { id: "d16l2", q: "When can the export trucks start loading?", opts: ["Tomorrow", "Right after lunch", "At midnight", "Next week"], a: 1, why: "'right after lunch' olarak belirtiliyor." }
@@ -180,9 +180,9 @@ Object.assign(window.ITEP_DATA.days, {
     },
     listening: {
       title: "Boutique Site Visit",
-      script: "This is the Kemerburgaz showroom where our interior design team meets clients. Notice the motorized curtain track, which runs silently even with heavy linen fabrics. Our fabric supplier, whose mill is located in Bursa, delivers custom weaves within five business days.",
+      script: "This is the Kadikoy showroom where our interior design team meets clients. Notice the motorized curtain track, which runs silently even with heavy linen fabrics. Our fabric supplier, whose mill is located in Bursa, delivers custom weaves within five business days.",
       questions: [
-        { id: "d17l1", q: "Where is the fabric supplier's mill located?", opts: ["Kemerburgaz", "Bursa", "Ankara", "Izmir"], a: 1, why: "'whose mill is located in Bursa' deniyor." },
+        { id: "d17l1", q: "Where is the fabric supplier's mill located?", opts: ["Kadikoy", "Bursa", "Ankara", "Izmir"], a: 1, why: "'whose mill is located in Bursa' deniyor." },
         { id: "d17l2", q: "How long does delivery of custom weaves take?", opts: ["Two days", "Five business days", "Two weeks", "One month"], a: 1, why: "'within five business days' ifadesi geçer." }
       ]
     },
@@ -215,7 +215,7 @@ Object.assign(window.ITEP_DATA.days, {
         { ok: true, text: "Shipments departing after 6:00 PM reach Ankara by morning.", note: "Aktif kısaltma → departing." },
         { ok: true, text: "The tariff approved by the board takes effect on Monday.", note: "Edilgen kısaltma → approved." },
         { ok: false, text: "The report writing by the analyst had zero errors.", fix: "The report written by the analyst had zero errors." },
-        { ok: false, text: "Having checked the route, the truck was dispatched by Furkan.", fix: "Having checked the route, Furkan dispatched the truck." }
+        { ok: false, text: "Having checked the route, the truck was dispatched by Alex.", fix: "Having checked the route, Alex dispatched the truck." }
       ]
     },
     questions: [
@@ -288,7 +288,7 @@ Object.assign(window.ITEP_DATA.days, {
       { id: "d19q1", type: "completion", topic: "Gerunds & Infinitives", q: "We look forward to ___ our 2027 freight partnership at Tuesday's meeting.", opts: ["discuss", "discussing", "discussed", "be discuss"], a: 1, whyCorrect: "'look forward to' + V-ing → discussing.", whyWrong: "Buradaki 'to' mastar değil edattır." },
       { id: "d19q2", type: "completion", topic: "Gerunds & Infinitives", q: "The logistics chief suggested ___ the night shift by one hour during winter.", opts: ["to move", "moving", "moved", "move"], a: 1, whyCorrect: "'suggest' fiili doğrudan V-ing alır → moving.", whyWrong: "'suggest to do' İngilizcede yanlıştır." },
       { id: "d19q3", type: "completion", topic: "Gerunds & Infinitives", q: "On the way to Duzce, we stopped ___ a quick coffee at the highway rest area.", opts: ["having", "to have", "have", "had"], a: 1, whyCorrect: "Kahve içmek İÇİN durduk → 'stopped to have'.", whyWrong: "'stopped having' kahve içmeyi tamamen bıraktık anlamına gelir." },
-      { id: "d19q4", type: "error", topic: "Gerunds & Infinitives", q: "[A] Furkan is used [B] to manage [C] high-pressure peak seasons [D] in the glass industry.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'be used to' ('alışkın olmak') + V-ing alır → 'to managing'.", whyWrong: "Sadece 'used to' (geçmiş alışkanlık) V1 alır; 'is used to' V-ing ister." },
+      { id: "d19q4", type: "error", topic: "Gerunds & Infinitives", q: "[A] Alex is used [B] to manage [C] high-pressure peak seasons [D] in the glass industry.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'be used to' ('alışkın olmak') + V-ing alır → 'to managing'.", whyWrong: "Sadece 'used to' (geçmiş alışkanlık) V1 alır; 'is used to' V-ing ister." },
       { id: "d19q5", type: "completion", topic: "Gerunds & Infinitives", q: "We regret ___ you that your flight has been rescheduled by two hours.", opts: ["informing", "to inform", "inform", "informed"], a: 1, whyCorrect: "Resmî kötü haber verme kalıbı: 'regret to inform / tell / say'.", whyWrong: "'regret informing' geçmişte bildirdiğine pişman olmaktır." },
       { id: "d19q6", type: "completion", topic: "Gerunds & Infinitives", q: "Please remember ___ the warehouse gate before leaving tonight.", opts: ["locking", "to lock", "lock", "locked"], a: 1, whyCorrect: "Henüz yapılmamış bir görevi hatırlatma → 'remember to lock'.", whyWrong: "'remember locking' daha önce kilitlediğini anımsamak demektir." },
       { id: "d19q7", type: "error", topic: "Gerunds & Infinitives", q: "[A] The vendor [B] refused accepting [C] the 4% surcharge [D] during the first call.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'refuse' fiili 'to + V1' alır → 'refused to accept'.", whyWrong: "A, C ve D doğrudur." },
@@ -357,7 +357,7 @@ Object.assign(window.ITEP_DATA.days, {
       { id: "d20q5", type: "completion", topic: "Noun Clauses", q: "Please let us know ___ or not you require airport transfer.", opts: ["if", "whether", "that", "what"], a: 1, whyCorrect: "'or not' hemen bağlacın yanında geliyorsa mutlaka 'whether or not' kullanılır.", whyWrong: "'if or not' yan yana kullanılamaz." },
       { id: "d20q6", type: "error", topic: "Noun Clauses", q: "[A] I wonder [B] how much [C] will cost [D] the new warehouse lease.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "Özne + Fiil sırası: 'how much the new warehouse lease will cost'.", whyWrong: "A, B ve D doğrudur." },
       { id: "d20q7", type: "completion", topic: "Noun Clauses", q: "The fact ___ glass can be recycled endlessly makes it ideal for green packaging.", opts: ["what", "which", "that", "whether"], a: 2, whyCorrect: "'The fact that + tam cümle' kalıbıdır.", whyWrong: "'what' ve 'which' 'The fact' ile tam cümleyi bağlamaz." },
-      { id: "d20q8", type: "completion", topic: "Noun Clauses", q: "Do you happen to know how long ___ to drive from Kemerburgaz to Gebze?", opts: ["does it take", "it takes", "takes it", "is it take"], a: 1, whyCorrect: "Gömülü soru → düz sıra: 'it takes'.", whyWrong: "Diğer şıklar devrik veya hatalıdır." }
+      { id: "d20q8", type: "completion", topic: "Noun Clauses", q: "Do you happen to know how long ___ to drive from Kadikoy to Gebze?", opts: ["does it take", "it takes", "takes it", "is it take"], a: 1, whyCorrect: "Gömülü soru → düz sıra: 'it takes'.", whyWrong: "Diğer şıklar devrik veya hatalıdır." }
     ],
     vocab: [
       { word: "clarify", tr: "netleştirmek / açıklığa kavuşturmak", upgrade: "make clear → clarify", ex: "Please clarify whether the quote includes VAT." },
@@ -376,7 +376,7 @@ Object.assign(window.ITEP_DATA.days, {
     },
     listening: {
       title: "Client Clarification Call",
-      script: "Hello Furkan, I am calling about the Antalya shipment. Could you tell me whether the driver has already passed Afyon and what time he expects to reach our warehouse? Our receiving dock closes at six, so knowing his exact ETA will help us arrange overtime if needed.",
+      script: "Hello Alex, I am calling about the Antalya shipment. Could you tell me whether the driver has already passed Afyon and what time he expects to reach our warehouse? Our receiving dock closes at six, so knowing his exact ETA will help us arrange overtime if needed.",
       questions: [
         { id: "d20l1", q: "What two things does the caller want to know?", opts: ["Fuel price and truck color", "Whether the driver passed Afyon and his expected arrival time", "Warehouse size and pallet weight", "Invoice number and tax ID"], a: 1, why: "'whether the driver has already passed Afyon and what time he expects to reach' soruluyor." },
         { id: "d20l2", q: "Why does the caller need the exact ETA?", opts: ["To cancel the order", "To arrange overtime if needed before the 6:00 PM dock closing", "To book a hotel", "To change the driver"], a: 1, why: "Saat 6'da kapanan kabul kapısı için gerekirse mesai ayarlamak istiyorlar." }
@@ -447,7 +447,7 @@ Object.assign(window.ITEP_DATA.days, {
     },
     listening: {
       title: "Contractor Handover Call",
-      script: "Hi Furkan. We got the replacement sensors installed and calibrated an hour ago. Right now, our lead engineer is running a 500-pallet stress test. Could you let us know whether your night shift can run a live trial at 10:00 PM?",
+      script: "Hi Alex. We got the replacement sensors installed and calibrated an hour ago. Right now, our lead engineer is running a 500-pallet stress test. Could you let us know whether your night shift can run a live trial at 10:00 PM?",
       questions: [
         { id: "d21l1", q: "What is the lead engineer running right now?", opts: ["A 500-pallet stress test", "A budget review", "A forklift race", "A safety drill"], a: 0, why: "'running a 500-pallet stress test' deniyor." },
         { id: "d21l2", q: "What time does the contractor propose a live trial?", opts: ["8:00 AM", "6:00 PM", "10:00 PM", "Midnight"], a: 2, why: "'at 10:00 PM' ifadesi geçer." }
