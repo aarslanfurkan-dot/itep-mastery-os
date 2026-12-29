@@ -54,12 +54,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1 Hız Pratiği (5 dk)",
-      prompt: "You noticed a minor calculation error in the monthly freight summary sent to finance an hour ago. Write a 50–75 word correction email attaching the updated figures."
+      prompt: "You noticed a minor calculation error in the monthly freight summary sent to finance an hour ago. Write a 50–75 word correction email attaching the updated figures.",
+      modelAnswer: "Dear Finance Team,\n\nI am writing to share a quick correction to the monthly freight summary I sent an hour ago. While double-checking the spreadsheet, I noticed a minor formula error in the regional fuel subtotal. Please disregard the earlier attachment and use the updated file attached here, which reflects the verified figures. I apologize for the inconvenience.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Finans Ekibi, Bir saat önce gönderdiğim aylık navlun özetinde küçük bir formül hatası fark ettim. Lütfen önceki eki dikkate almayıp güncellenmiş dosyayı kullanın.",
+      guidedSteps: ["1. Düzeltme duyurusu: I am writing to share a quick correction ...","2. Hata detayı: I noticed a minor error in ...","3. Yeni ek: Please use the updated file attached."]
     },
     speaking: {
       part: 1,
       title: "Part 1 Hız Pratiği (30s/45s)",
-      prompt: "What is one daily technique you use to avoid careless mistakes at work?"
+      prompt: "What is one daily technique you use to avoid careless mistakes at work?",
+      modelAnswer: "One daily technique I use to avoid careless mistakes is a simple two-minute final check before sending any important email or report. I verify three things: the main numbers, the attached file, and the receiver names. Stepping away from the screen for thirty seconds also helps catch typos I would normally miss."
     }
   },
 
@@ -115,12 +119,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2 Maraton (20 dk)",
-      prompt: "Should heavy manufacturing industries receive government tax breaks to adopt low-carbon furnaces, or should consumers bear the cost through higher product prices? (175–225 words)"
+      prompt: "Should heavy manufacturing industries receive government tax breaks to adopt low-carbon furnaces, or should consumers bear the cost through higher product prices? (175–225 words)",
+      modelAnswer: "Heavy industries such as glass, steel, and cement generate significant carbon emissions, yet switching to low-carbon electric or hybrid furnaces requires enormous capital investment. While some argue that consumers should absorb these costs through higher prices, I believe targeted government tax breaks are a fairer and more effective solution.\n\nFirst, passing the full transition cost immediately onto buyers acts like a hidden tax that hits low- and middle-income households hardest. Basic food packaging, housing materials, and everyday goods would become noticeably more expensive overnight, fueling inflation and reducing public support for environmental policies.\n\nSecond, targeted tax incentives keep domestic manufacturers globally competitive. If local factories are forced to raise prices sharply while overseas competitors use cheaper high-carbon energy, production simply moves abroad and global emissions fail to decline. Linking tax breaks directly to verified emission cuts rewards genuine innovation while protecting local jobs.\n\nOf course, public budgets are limited, so subsidies should have clear timelines rather than continuing forever. Once clean furnace technology matures and prices fall, companies can sustain operations independently.\n\nIn conclusion, sharing early green investment through smart tax breaks lowers environmental damage faster while protecting both ordinary families and industrial resilience.",
+      modelTr: "Ağır sanayinin düşük karbonlu fırınlara geçiş maliyetini tamamen tüketici fiyatlarına yansıtmak enflasyonu ve hane yükünü artırır. Doğrulanmış emisyon düşüşüne bağlı vergi teşvikleri hem çevreyi hem yerli rekabet gücünü korur.",
+      guidedSteps: ["1. Giriş: While some argue ..., I believe tax breaks ...","2. Tüketici Etkisi: First, passing the full cost ...","3. Rekabet Gücü: Second, targeted incentives ...","4. Sonuç: In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2 Maraton (45s/60s)",
-      prompt: "Do you think big cities should prioritize building more green parks or expanding highways? Support your answer with reasons."
+      prompt: "Do you think big cities should prioritize building more green parks or expanding highways? Support your answer with reasons.",
+      modelAnswer: "Big cities should definitely prioritize building more green parks over endlessly expanding highways. History shows that wider roads simply attract more cars and bring back traffic jams within a few years. In contrast, parks lower summer heat, clean the air, reduce stress, and give families free places to exercise and spend time together."
     }
   },
 
@@ -175,12 +183,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Çift Görev Ana Essay (20 dk • En Az 2 Altın Kelime Kullan!)",
-      prompt: "In modern corporate careers, is mastering data and AI tools more valuable than developing strong interpersonal communication skills? Discuss both views and state your opinion (175–225 words)."
+      prompt: "In modern corporate careers, is mastering data and AI tools more valuable than developing strong interpersonal communication skills? Discuss both views and state your opinion (175–225 words).",
+      modelAnswer: "In today's evolving workplace, employers look closely at two very different strengths: technical fluency with data and AI tools, and strong interpersonal communication skills. While digital literacy opens many doors quickly, I believe both capabilities are essential—with human communication remaining uniquely irreplaceable over the long term.\n\nUndoubtedly, mastering data and AI accelerates daily execution. Professionals who analyze spreadsheets efficiently, automate repetitive checks, and craft clear AI prompts accomplish more in fewer hours and spot valuable trends early. In technical and analytical fields, lacking these baseline tools makes career advancement much harder.\n\nHowever, technology alone rarely wins client trust, resolves workplace conflicts, or leads diverse teams through uncertainty. Strong communicators explain complex findings in simple language, listen carefully to unspoken concerns, and negotiate fair agreements. As routine technical tasks become increasingly automated, authentic empathy, persuasion, and clear storytelling actually become more scarce and valuable.\n\nIn conclusion, the strongest modern professionals do not treat data and communication as opposites. They use AI and analytics to sharpen their insights, and they rely on clear, empathetic communication to turn those insights into real teamwork and smart decisions.",
+      modelTr: "Modern kariyerde veri/AI araçlarını bilmek büyük hız kazandırır ancak iletişim, güven kurma ve liderlik gibi insani beceriler asla ikame edilemez. En güçlü çalışanlar analitik araçları etkili iletişimle birleştirir.",
+      guidedSteps: ["1. Giriş: While digital literacy opens doors, I believe ...","2. Veri/AI Gücü: Undoubtedly, mastering data and AI ...","3. İletişim Gücü: However, technology alone rarely ...","4. Sonuç: In conclusion, ..."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Yazılı vs. Sözlü İletişim",
-      prompt: "Which skill do you find more challenging in English—writing or speaking—and how are you improving it?"
+      prompt: "Which skill do you find more challenging in English—writing or speaking—and how are you improving it?",
+      modelAnswer: "For me, speaking is more challenging than writing in English because I have less time to think about grammar and word choice. When I write, I can pause and correct mistakes calmly. To improve my speaking, I listen to short English answers every day, repeat them out loud using shadowing, and record short voice memos to hear my progress."
     }
   },
 
@@ -235,12 +247,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Kısa Teşekkür & Takip Maili (5 dk)",
-      prompt: "You just finished a productive 20-minute video call with a potential logistics partner. Write a 50–75 word follow-up email thanking them and confirming the next step for Thursday."
+      prompt: "You just finished a productive 20-minute video call with a potential logistics partner. Write a 50–75 word follow-up email thanking them and confirming the next step for Thursday.",
+      modelAnswer: "Dear Partner Team,\n\nThank you for the productive twenty-minute video call earlier today. It was great learning more about your regional network and digital tracking capabilities. As discussed, I am sharing our draft volume overview below. I look forward to our follow-up session on Thursday at 10:00 AM to review pricing options and agree on next steps.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın İş Ortağı Ekibi, Bugünkü verimli 20 dakikalık görüntülü görüşme için teşekkürler. Konuştuğumuz gibi taslak hacim özetini paylaşıyorum. Perşembe 10:00'da fiyatlandırmayı görüşmek üzere tekrar buluşmayı bekliyoruz.",
+      guidedSteps: ["1. Teşekkür: Thank you for the productive call ...","2. Özet: As discussed, I am sharing ...","3. Sonraki adım: I look forward to Thursday at 10:00 AM ..."]
     },
     speaking: {
       part: 2,
       title: "Baskı Simülasyonu (45 sn hazırlık • 60 sn konuşma)",
-      prompt: "Some people believe that owning a home is essential for financial security, while others argue that renting and investing savings is smarter during high interest rates. State and defend your opinion."
+      prompt: "Some people believe that owning a home is essential for financial security, while others argue that renting and investing savings is smarter during high interest rates. State and defend your opinion.",
+      modelAnswer: "During periods of very high interest rates, I believe renting and investing savings carefully can be smarter than rushing into an expensive mortgage. First, high borrowing rates can double the true cost of a property over ten years. Second, staying flexible lets you protect emergency cash and earn solid returns while waiting for fairer home prices. Of course, owning a home brings emotional comfort later, so timing really matters."
     }
   },
 
@@ -276,7 +292,7 @@ Object.assign(window.ITEP_DATA.days, {
       { id: "m1q11", type: "error", topic: "Subject-Verb Agreement", q: "[A] The logistics chief, [B] along with three coordinators, [C] are reviewing [D] the Q1 budget.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "Asıl özne 'The logistics chief' (tekil) → 'is reviewing'.", whyWrong: "A, B ve D doğrudur." },
       { id: "m1q12", type: "error", topic: "Connectors", q: "[A] Despite of [B] heavy snow along the Bolu pass, [C] all morning trucks [D] arrived safely.", opts: ["A", "B", "C", "D"], a: 0, whyCorrect: "'Despite' 'of' almaz → 'Despite'.", whyWrong: "B, C ve D doğrudur." },
       { id: "m1q13", type: "error", topic: "Noun Clauses", q: "[A] Could you let [B] us know when [C] will the replacement [D] sensors arrive?", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "Gömülü soruda düz sıra → 'the replacement sensors will arrive'.", whyWrong: "A, B ve D doğrudur." },
-      { id: "m1q14", type: "error", topic: "Articles & Quantifiers", q: "[A] The consultant shared [B] many useful [C] informations about [D] EU carbon tariffs.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'information' sayılamaz ('much useful information').", whyWrong: "A ve D doğrudur." },
+      { id: "m1q14", type: "error", topic: "Articles & Quantifiers", q: "[A] The consultant shared [B] much useful [C] informations about [D] EU carbon tariffs.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'information' sayılamayan isimdir; '-s' almaz → 'information'.", whyWrong: "'The consultant shared', 'much useful' ve 'EU carbon tariffs' doğrudur." },
       { id: "m1q15", type: "error", topic: "Prepositions", q: "[A] All regional teams [B] discussed about [C] the new backup [D] carrier protocol.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'discuss' 'about' almaz → 'discussed'.", whyWrong: "A, C ve D doğrudur." }
     ],
     vocab: [
@@ -306,12 +322,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Mock #1 Writing (Part 2 • 20 dk • 175–225 kelime)",
-      prompt: "Should multinational corporations prioritize lowest-cost global sourcing even if it increases supply-chain risks, or pay more for local, resilient suppliers? Support your stance with clear reasons and examples (175–225 words)."
+      prompt: "Should multinational corporations prioritize lowest-cost global sourcing even if it increases supply-chain risks, or pay more for local, resilient suppliers? Support your stance with clear reasons and examples (175–225 words).",
+      modelAnswer: "Multinational corporations frequently weigh two competing supply-chain priorities: minimizing unit cost through distant global sourcing, or paying a premium for closer, more resilient local suppliers. While competitive pricing matters for profitability, I believe companies should diversify beyond lowest-cost sourcing and invest in reliable regional alternatives.\n\nFirst, chasing the absolute lowest price often creates dangerous single-point failures. Recent maritime disruptions, port congestion, and geopolitical delays demonstrated how quickly distant supply routes can stall. When factories run out of critical components for even a few days, lost sales, emergency air-freight bills, and damaged client trust easily erase years of modest sourcing savings.\n\nSecond, local suppliers offer agility and easier collaboration. Shorter transit times allow faster quality inspections, lower inventory buffers, and quicker design adjustments when market tastes shift. Moreover, shorter freight distances meaningfully lower carbon emissions—an increasingly important requirement for European customers and corporate sustainability audits.\n\nAdmittedly, replacing every overseas vendor locally could raise retail prices sharply. Therefore, smart companies apply a hybrid dual-sourcing strategy: keeping cost-efficient global partners for stable items while anchoring critical components with dependable local backups.\n\nIn conclusion, resilience is not an unnecessary luxury; it is essential insurance that keeps global businesses operating smoothly when unexpected crises strike.",
+      modelTr: "Çok uluslu şirketler sadece en düşük maliyetli küresel tedarike odaklanırsa tek bir kriz tüm üretimi durdurabilir. Yerel ve esnek tedarikçilere dengeli yatırım yapmak hem riski hem karbon ayak izini azaltır; en akıllı model ikili tedarik (dual-sourcing) stratejisidir.",
+      guidedSteps: ["1. Giriş: While competitive pricing matters, I believe ...","2. Düşük Maliyet Riski: First, chasing the lowest price ...","3. Yerel Avantaj: Second, local suppliers offer ...","4. Hibrit Çözüm & Sonuç: Therefore, ... In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Mock #1 Speaking (Part 2 • 45 sn / 60 sn)",
-      prompt: "Some people believe strict performance metrics motivate employees to excel, while others argue that too many KPIs create stress and hurt creativity. What is your opinion?"
+      prompt: "Some people believe strict performance metrics motivate employees to excel, while others argue that too many KPIs create stress and hurt creativity. What is your opinion?",
+      modelAnswer: "Clear performance metrics can motivate teams when there are only a few meaningful goals. However, tracking too many KPIs definitely creates stress and kills creativity. People start focusing on small spreadsheet numbers instead of helping customers or solving real problems. In my view, managers should measure three core outcomes clearly and give teams freedom in how they achieve them."
     }
   },
 
@@ -333,7 +353,7 @@ Object.assign(window.ITEP_DATA.days, {
       { id: "d41q1", type: "completion", topic: "Inversion", q: "It is essential that every export manifest ___ reviewed twice prior to sealing.", opts: ["is", "be", "was", "being"], a: 1, whyCorrect: "Subjunctive Passive: 'essential that + özne + be + V3'.", whyWrong: "'is/was' subjunctive yapıda elenir." },
       { id: "d41q2", type: "completion", topic: "If Clauses", q: "Had the broker emailed us at noon, the trucks ___ through customs already.", opts: ["would pass", "would have passed", "will have passed", "passed"], a: 1, whyCorrect: "Devrik Type 3 → 'would have passed'.", whyWrong: "Diğerleri geçmiş koşul sonucunu vermez." },
       { id: "d41q3", type: "error", topic: "Modals", q: "[A] She [B] mustn't have [C] missed the train [D] because she left home an hour early.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "Olumsuz geçmiş çıkarım → 'can't / couldn't have'.", whyWrong: "A, C ve D doğrudur." },
-      { id: "d41q4", type: "completion", topic: "Relative Clauses", q: "The three suppliers, none of ___ met our lead-time target, were removed from the shortlist.", opts: ["them", "which", "whom", "that"], a: 2, whyCorrect: "Tedarikçi kişi/kurum atfında 'none of whom' (kurum için 'which' de yaygın, burada 'whom' veya 'which' — kişiler/tedarikçiler için 'whom' standarttır, 'them' comma splice yapar!).", whyWrong: "'them' iki cümleyi virgülle bağlayamaz; 'of that' yasaktır." },
+      { id: "d41q4", type: "completion", topic: "Relative Clauses", q: "The three suppliers, none of ___ met our lead-time target, were removed from the shortlist.", opts: ["them", "what", "whom", "that"], a: 2, whyCorrect: "Virgülle ayrılmış ilgi cümleciğinde edat ('of') sonrası kişiler/tedarikçiler için 'whom' kullanılır ('none of whom').", whyWrong: "'them' iki cümleyi virgülle bağlayamaz (comma splice); 'of that' yasaktır; 'what' öncülü olan isimle kullanılmaz." },
       { id: "d41q5", type: "error", topic: "Comparisons", q: "[A] The logistics plan [B] aims at lowering costs, [C] accelerating routes, and [D] to boost safety.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "Paralellik: lowering, accelerating, and 'boosting'.", whyWrong: "A, B ve C doğrudur." },
       { id: "d41q6", type: "completion", topic: "Reported Speech", q: "The director asked whether the software patch ___ deployed the night before.", opts: ["has been", "had been", "will be", "is"], a: 1, whyCorrect: "'asked' + 'the night before' → Past Perfect Passive ('had been').", whyWrong: "Zaman kayması gereği Present/Future elenir." },
       { id: "d41q7", type: "completion", topic: "Gerunds & Infinitives", q: "I am completely used to ___ with tight international shipping deadlines.", opts: ["deal", "dealing", "dealt", "be deal"], a: 1, whyCorrect: "'be used to + V-ing' → dealing.", whyWrong: "'used to + V1' geçmiş alışkanlıktır; 'am used to' V-ing alır." },
@@ -365,12 +385,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1 Isınma (5 dk • 50–75 kelime)",
-      prompt: "Write a 50–75 word email to your HR department confirming your upcoming iTEP exam date and requesting a quiet meeting room for the 90-minute online session."
+      prompt: "Write a 50–75 word email to your HR department confirming your upcoming iTEP exam date and requesting a quiet meeting room for the 90-minute online session.",
+      modelAnswer: "Dear HR Team,\n\nI am writing to confirm that my official iTEP English exam is scheduled for next Tuesday at 10:00 AM. Because the test includes listening and speaking sections, I would like to request a quiet meeting room with stable internet from 9:30 AM to 11:30 AM for the 90-minute online session. Thank you very much for your support.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın İK Ekibi, Resmi iTEP sınavım gelecek Salı 10:00'da. Dinleme ve konuşma bölümleri için 09:30–11:30 arası sessiz ve interneti stabil bir toplantı odası rica ediyorum.",
+      guidedSteps: ["1. Sınav teyidi: I am writing to confirm my iTEP exam ...","2. Talep: I would like to request a quiet meeting room ...","3. Teşekkür: Thank you for your support."]
     },
     speaking: {
       part: 1,
       title: "Part 1 Özgüven Isınması (30s/45s)",
-      prompt: "Describe one personal achievement over the last year that you are genuinely proud of."
+      prompt: "Describe one personal achievement over the last year that you are genuinely proud of.",
+      modelAnswer: "One achievement over the last year that I am truly proud of is building a consistent daily English study routine despite a busy full-time schedule. At first, I felt overwhelmed by difficult grammar and long essays. However, by breaking practice into short daily steps and tracking weak points carefully, I improved my confidence and speed noticeably."
     }
   },
 
@@ -436,12 +460,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Final Mock #2 Writing (Part 2 • 20 dk • 175–225 kelime)",
-      prompt: "In an era of rapid technological change, is continuous self-directed learning more important for career advancement than formal university degrees? State your opinion with concrete reasons and examples (175–225 words)."
+      prompt: "In an era of rapid technological change, is continuous self-directed learning more important for career advancement than formal university degrees? State your opinion with concrete reasons and examples (175–225 words).",
+      modelAnswer: "For decades, formal university degrees served as the primary signal of career readiness. Today, rapid technological shifts and artificial intelligence are transforming entire job descriptions every few years. While university education remains valuable, I believe continuous self-directed learning is now even more decisive for long-term career advancement.\n\nFirst, academic curricula naturally lag behind real industry tools. A student who graduates today may discover that the software, workflows, and regulations their company relies on did not even exist during freshman year. Professionals who continuously learn independently—through online workshops, practical projects, and daily reading—adapt effortlessly and deliver immediate value.\n\nSecond, self-directed learning proves curiosity, discipline, and genuine ownership. Employers increasingly promote colleagues who spot emerging challenges early and proactively upgrade their skills instead of waiting passively for mandatory corporate classes.\n\nNevertheless, formal degrees still offer deep analytical foundations, structured mentorship, and valuable professional networks that are difficult to replicate completely alone. The ideal career path therefore uses formal education as a strong launchpad rather than a final finish line.\n\nIn conclusion, a university diploma can help open the first door, but continuous self-directed learning is what keeps professionals relevant, resilient, and advancing throughout decades of technological change.",
+      modelTr: "Üniversite diploması güçlü bir başlangıç temeli sunar ancak hızla değişen teknoloji çağında uzun vadeli kariyer başarısını belirleyen asıl faktör sürekli kendi kendine öğrenmedir. Disiplinli öğrenen çalışanlar her yeni araca hızla uyum sağlar.",
+      guidedSteps: ["1. Giriş: While university education remains valuable, ...","2. Müfredat Hızı: First, academic curricula lag behind ...","3. Öz Disiplin: Second, self-directed learning proves ...","4. Denge & Sonuç: Nevertheless, ... In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Final Mock #2 Speaking (Part 2 • 45 sn / 60 sn)",
-      prompt: "Do you believe autonomous AI tools will eventually make corporate leaders more strategic, or will over-reliance on AI weaken critical thinking? Defend your view using PREP."
+      prompt: "Do you believe autonomous AI tools will eventually make corporate leaders more strategic, or will over-reliance on AI weaken critical thinking? Defend your view using PREP.",
+      modelAnswer: "In my opinion, autonomous AI tools will make leaders more strategic only if they keep questioning outputs carefully. First, AI saves hours by summarizing routine data and testing scenarios quickly. For example, managers can spend more time coaching people and planning long-term strategy. However, blindly trusting AI without checking facts weakens critical thinking. Therefore, leaders should treat AI as a fast assistant, never as a replacement for human judgment."
     }
   }
 });

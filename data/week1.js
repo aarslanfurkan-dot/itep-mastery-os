@@ -29,206 +29,266 @@ window.ITEP_DATA.roadmapMeta = [
 
 window.ITEP_DATA.days = {
   1: {
-    day: 1, week: 1, title: "Present Simple vs. Continuous (Stative Verbs Tuzağı)", category: "Present Tenses",
+    day: 1, week: 1, title: "Present Simple vs. Continuous (Günlük Rutin & Şu An)", category: "Present Tenses",
     lesson: {
-      formula: "Rutin/Gerçek: Özne + V1(-s)  |  Şu an/Geçici: Özne + am/is/are + V-ing",
+      overview: "İngilizcede şimdiki zamanı ikiye ayırırız: 1) Her gün yaptığımız rutin işler ve genel gerçekler için <strong>Present Simple (Geniş Zaman)</strong> kullanırız. 2) Tam şu anda, konuşma anında yaptığımız veya bu hafta/bu ay geçici olarak süren işler için <strong>Present Continuous (Şimdiki Zaman)</strong> kullanırız. Türkçede ikisini de çoğu zaman '-yor' ile söylediğimiz için ('Her sabah kahve içiyorum' vs 'Şu an kahve içiyorum') İngilizcede bu ayrım çok önemlidir.",
+      formula: "Genel/Rutin: Özne + V1 (he/she/it → +s)  |  Şu An/Geçici: Özne + am/is/are + V-ing",
+      quickTable: {
+        headers: ["Zaman", "Ne Zaman Kullanılır?", "İpucu Kelimeler", "Örnek"],
+        rows: [
+          ["Present Simple", "Alışkanlık, rutin, genel gerçek", "every day, usually, always, often", "I drink coffee every morning."],
+          ["Present Continuous", "Tam şu an veya geçici dönem", "now, right now, today, this week", "I am drinking coffee right now."]
+        ]
+      },
       rules: [
-        "Fabrika üretimi, düzenli sevkiyatlar ve bilimsel gerçekler için Present Simple kullan.",
-        "Konuşma anında süren veya geçici projeler ('currently, this quarter') için Present Continuous kullan.",
-        "Duygu, zihin ve sahiplik bildiren durum fiilleri (know, believe, own, belong, depend, prefer) asla -ing almaz."
+        "Alışkanlık ve düzenli işlerde fiil yalın kalır; sadece 'he / she / it' (veya tekil isimler: the bus, my boss) fiilin sonuna '-s' alır.",
+        "Şu an devam eden işlerde mutlaka 'am / is / are + fiil-ing' kullan. 'am/is/are' olmadan tek başına 'I working' denmez.",
+        "ÖNEMLİ İSTİSNA (Durum Fiilleri): 'know (bilmek), want (istemek), need (ihtiyaç duymak), like (sevmek), love, hate, understand' gibi zihin/duygu fiilleri 'şu an' bile olsa '-ing' ALMAZ. 'I am needing' değil → 'I need' denir."
       ],
       traps: [
-        "Cümlede 'currently / right now' varken 'know, need, own' gibi durum fiillerine -ing eklemek.",
-        "Tekil öznelerde (The system / Each shipment) Present Simple '-s' takısını unutmak."
+        "Cümlede 'now / right now' görünce 'need, want, know' gibi fiillere yanlışlıkla '-ing' eklemek.",
+        "Tekil öznelerde (The train / My friend / She) Present Simple '-s' takısını unutmak."
       ],
       examples: [
-        { ok: true, text: "Our glass packaging plant dispatches 350 trucks across Turkey every week.", note: "Düzenli operasyon → Present Simple" },
-        { ok: true, text: "We are currently migrating our warehouse tracking module to SAP S/4HANA.", note: "Geçici proje ('currently') → Present Continuous" },
-        { ok: false, text: "The regional manager is knowing the exact customs tariff.", fix: "The regional manager knows the exact customs tariff." },
-        { ok: false, text: "Every shipment usually are arriving before 9:00 AM.", fix: "Every shipment usually arrives before 9:00 AM." }
+        { ok: true, text: "I take the metro to work every morning at 8:00 AM.", note: "Her sabah yapılan rutin → Present Simple (take)" },
+        { ok: true, text: "Please be quiet; I am talking on the phone right now.", note: "Tam şu an olan eylem ('right now') → Present Continuous (am talking)" },
+        { ok: true, text: "This week, we are working from home because the office is being painted.", note: "Geçici dönem ('this week') → Present Continuous (are working)" },
+        { ok: false, text: "Right now, I am needing a glass of water.", fix: "Right now, I need a glass of water. ('need' durum fiilidir, -ing almaz)" },
+        { ok: false, text: "My sister work in a bank in Ankara.", fix: "My sister works in a bank in Ankara. (Tekil özne → works)" }
       ]
     },
     questions: [
-      { id: "d1q1", type: "completion", topic: "Present Tenses", q: "Our domestic logistics team ___ daily route optimization in SAP every morning before 8:00 AM.", opts: ["run", "runs", "is running", "are running"], a: 1, whyCorrect: "'Every morning' düzenli alışkanlık bildirir ve 'team' tekil topluluk ismi olduğu için Present Simple '-s' (runs) alır.", whyWrong: "'run' ve 'are running' çoğul özne içindir; 'is running' ise düzenli rutin yerine anlık eylem bildirir." },
-      { id: "d1q2", type: "error", topic: "Present Tenses", q: "[A] At present, [B] the procurement department [C] is needing [D] three additional carriers.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'need' bir durum (stative) fiilidir; 'At present' olsa bile '-ing' almaz, 'needs' olmalıdır.", whyWrong: "A, B ve D gramer açısından doğrudur." },
-      { id: "d1q3", type: "completion", topic: "Present Tenses", q: "This quarter, the IT engineers ___ a new barcode scanner across all loading bays.", opts: ["test", "tests", "are testing", "are test"], a: 2, whyCorrect: "'This quarter' geçici bir dönemi ifade eder; çoğul özne 'engineers' ile 'are testing' kullanılır.", whyWrong: "'test' kalıcı rutin bildirir; 'tests' tekildir; 'are test' gramer dışı yapıdır." },
-      { id: "d1q4", type: "completion", topic: "Present Tenses", q: "The final freight cost ___ heavily on diesel prices and highway tolls.", opts: ["depend", "depends", "is depending", "are depending"], a: 1, whyCorrect: "'depend' durum fiilidir (-ing almaz) ve tekil özne 'cost' ile 'depends' olur.", whyWrong: "'-ing' ekli şıklar durum fiili kuralını bozar; 'depend' ise tekil özneye uymaz." },
-      { id: "d1q5", type: "error", topic: "Present Tenses", q: "[A] Economists generally [B] are believing [C] that lower interest rates [D] stimulate industrial output.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'believe' zihinsel durum fiilidir; 'generally' ile de birleşince 'believe' olmalıdır.", whyWrong: "A, C ve D doğrudur ('rates' çoğul → 'stimulate')." },
-      { id: "d1q6", type: "completion", topic: "Present Tenses", q: "Water ___ at 100 degrees Celsius under standard atmospheric pressure.", opts: ["boil", "boils", "is boiling", "has boiled"], a: 1, whyCorrect: "Bilimsel gerçekler daima Present Simple (boils) ile ifade edilir.", whyWrong: "'is boiling' sadece şu an kaynayan suyu anlatır; 'boil' tekil özneye uymaz." },
-      { id: "d1q7", type: "error", topic: "Present Tenses", q: "[A] Each pallet in [B] the warehouse [C] contain [D] 1,200 glass jars.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'Each pallet' tekil öznedir; fiil 'contains' olmalıdır.", whyWrong: "A, B ve D hatasızdır." },
-      { id: "d1q8", type: "completion", topic: "Present Tenses", q: "Right now, the plant director ___ the quarterly safety audit with the shift supervisors.", opts: ["reviews", "review", "is reviewing", "are reviewing"], a: 2, whyCorrect: "'Right now' konuşma anını gösterir ve 'director' tekildir → 'is reviewing'.", whyWrong: "'reviews' rutin içindir; 'review' ve 'are reviewing' tekil özneyle uyuşmaz." }
+      { id: "d1q1", type: "completion", topic: "Present Tenses", q: "I usually ___ a cup of tea before I start my work.", opts: ["drink", "drinks", "am drinking", "drinking"], a: 0, whyCorrect: "Cümlede 'usually' (genellikle) kelimesi var; yani düzenli bir alışkanlıktan bahsediyoruz. Özne 'I' olduğu için Present Simple fiili yalın halde (drink) kullanılır.", whyWrong: "'drinks' sadece he/she/it içindir; 'am drinking' tam şu an yapılan eylemi anlatır; 'drinking' tek başına yardımcı fiilsiz kullanılamaz.", tip: "usually, always, every day = Geniş Zaman (V1)" },
+      { id: "d1q2", type: "error", topic: "Present Tenses", q: "[A] Right now, [B] my friend [C] is needing [D] some help with his homework.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'need' (ihtiyaç duymak) bir durum fiilidir. Cümlede 'Right now' (şu an) geçse bile '-ing' almaz; doğrusu 'needs' olmalıdır.", whyWrong: "'Right now' zaman zarfı doğrudur; 'my friend' tekil öznedir ve 'some help with his homework' anlam olarak sorunsuzdur.", tip: "need, want, know, like, understand → ASLA -ing almaz!" },
+      { id: "d1q3", type: "completion", topic: "Present Tenses", q: "Look! The bus ___. Let's run to the stop!", opts: ["comes", "come", "is coming", "are coming"], a: 2, whyCorrect: "'Look!' (Bak!) ifadesi olayın tam konuşma anında gerçekleştiğini gösterir. 'The bus' tekil olduğu için 'is coming' doğrudur.", whyWrong: "'comes' her gün olan genel durumu anlatır; 'come' tekil özneye uymaz; 'are coming' çoğul özne içindir.", tip: "Look! / Listen! görürsen → am/is/are + V-ing" },
+      { id: "d1q4", type: "completion", topic: "Present Tenses", q: "My father ___ in a hospital, and he loves his job.", opts: ["work", "works", "is working", "working"], a: 1, whyCorrect: "Meslekler ve kalıcı işler Present Simple ile söylenir. 'My father' (he) tekil olduğu için fiil '-s' takısı alır: 'works'.", whyWrong: "'work' he/she/it ile kullanılmaz; 'is working' geçici bir işi anlatır; 'working' yardımcı fiilsiz eksiktir.", tip: "Kalıcı iş / meslek + he/she/it = fiil + s" },
+      { id: "d1q5", type: "error", topic: "Present Tenses", q: "[A] Excuse me, [B] I am not understanding [C] this question [D] very well.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'understand' (anlamak) zihinsel bir durum fiilidir, '-ing' almaz. Olumsuz yaparken 'I don't understand' demeliyiz.", whyWrong: "'Excuse me', 'this question' ve 'very well' ifadeleri tamamen doğrudur.", tip: "Anlamak = understand → 'I don't understand' (asla am not understanding değil)" },
+      { id: "d1q6", type: "completion", topic: "Present Tenses", q: "Water ___ at 100 degrees Celsius.", opts: ["boil", "boils", "is boiling", "boiling"], a: 1, whyCorrect: "Bilimsel gerçekler ve doğa kanunları her zaman Present Simple ile söylenir. 'Water' sayılamayan tekil isim olduğu için 'boils' olur.", whyWrong: "'is boiling' sadece ocağın üzerindeki su şu an kaynarken söylenir; 'boil' tekil özneye uymaz.", tip: "Doğa kanunu / bilimsel gerçek = Present Simple" },
+      { id: "d1q7", type: "error", topic: "Present Tenses", q: "[A] Every morning, [B] the bakery near my house [C] open [D] at 7:00 AM.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "Özne 'the bakery' tekil bir isimdir (it). 'Every morning' rutin bildirdiği için fiil '-s' almalı ve 'opens' olmalıdır.", whyWrong: "'Every morning', 'the bakery near my house' ve 'at 7:00 AM' ifadelerinde hata yoktur.", tip: "Özne tekilse (the bakery / the shop) → fiile -s eklemeyi unutma!" },
+      { id: "d1q8", type: "completion", topic: "Present Tenses", q: "This week, I ___ to the office by bike because my car is at the mechanic.", opts: ["go", "goes", "am going", "is going"], a: 2, whyCorrect: "'This week' (bu hafta) geçici bir durumu anlatır. Araba tamirde olduğu için sadece bu hafta bisikletle gidiyor → 'am going'.", whyWrong: "'go' kalıcı alışkanlığı anlatır; 'goes' ve 'is going' ise 'I' öznesiyle kullanılmaz.", tip: "Geçici değişiklik ('this week / today') → am/is/are + V-ing" }
     ],
     vocab: [
-      { word: "bottleneck", tr: "darboğaz / tıkanıklık", upgrade: "problem → bottleneck", ex: "Customs clearance is the main bottleneck in our export chain." },
-      { word: "allocate", tr: "tahsis etmek / ayırmak", upgrade: "give → allocate", ex: "We allocate 20% of the fleet to urgent customer orders." },
-      { word: "mitigate", tr: "etkisini azaltmak / hafifletmek", upgrade: "reduce → mitigate", ex: "Buffer stock helps mitigate the risk of supply delays." },
-      { word: "fluctuate", tr: "dalgalanmak", upgrade: "change → fluctuate", ex: "Raw material prices fluctuate depending on energy costs." },
-      { word: "pivotal", tr: "kritik / kilit önemde", upgrade: "important → pivotal", ex: "SAP plays a pivotal role in tracking daily inventory." }
+      { word: "schedule", tr: "program / takvim", upgrade: "plan → schedule", ex: "I have a busy schedule today, so let's meet at 5:00 PM." },
+      { word: "improve", tr: "geliştirmek / iyileştirmek", upgrade: "make better → improve", ex: "Reading ten minutes a day will improve your English." },
+      { word: "prepare", tr: "hazırlamak / hazırlanmak", upgrade: "get ready → prepare", ex: "I prepare my bag every night before I go to sleep." },
+      { word: "arrive", tr: "varmak / ulaşmak", upgrade: "come → arrive", ex: "The morning train usually arrives on time." },
+      { word: "essential", tr: "çok önemli / gerekli", upgrade: "very important → essential", ex: "Drinking enough water is essential for good health." }
     ],
     reading: {
-      title: "Glass Packaging & Supply Chain Stability",
-      text: "Glass packaging remains a preferred choice for food and beverage manufacturers because it preserves product flavor without chemical interaction. However, glass bottles are heavier than plastic alternatives, which increases transportation fuel consumption. To stay competitive, modern logistics teams monitor load weights closely and consolidate regional deliveries. Currently, several European plants are adopting lightweight glass designs that reduce bottle weight by up to 15% while maintaining durability.",
+      title: "A Smart Morning Routine",
+      text: "Many successful people follow a simple morning routine to start their day with energy. First, they wake up at the same time every day and drink a glass of water. Next, they avoid checking social media for the first thirty minutes because phone notifications increase stress. Instead, they eat a healthy breakfast or go for a short walk. Right now, more office workers are trying this calm routine, and they report feeling much happier at work.",
       questions: [
-        { id: "d1r1", q: "Why is glass packaging preferred in the food industry?", opts: ["It is lighter than plastic", "It preserves flavor without chemical interaction", "It requires less fuel", "It is always cheaper to ship"], a: 1, evidence: "Glass packaging remains a preferred choice for food and beverage manufacturers because it preserves product flavor without chemical interaction.", why: "İlk cümlede tadı kimyasal etkileşim olmadan koruduğu açıkça belirtiliyor." },
-        { id: "d1r2", q: "What is a major logistical drawback of traditional glass bottles?", opts: ["They break in cold weather", "Their weight increases fuel consumption", "Customers dislike them", "They cannot be recycled"], a: 1, evidence: "However, glass bottles are heavier than plastic alternatives, which increases transportation fuel consumption.", why: "'However' ile başlayan cümle ağırlığın yakıt tüketimini artırdığını söyler." },
-        { id: "d1r3", q: "What does 'consolidate' most likely mean in the passage?", opts: ["Combine into fewer, fuller loads", "Cancel completely", "Sell to competitors", "Delay until next month"], a: 0, evidence: "To stay competitive, modern logistics teams monitor load weights closely and consolidate regional deliveries.", why: "Lojistikte bölgesel teslimatları birleştirmek/toplamak anlamına gelir." }
+        { id: "d1r1", q: "Why do people avoid checking social media in the first 30 minutes?", opts: ["Their phones have no battery", "Phone notifications increase stress", "Wi-Fi is turned off in the morning", "They prefer watching TV"], a: 1, evidence: "Next, they avoid checking social media for the first thirty minutes because phone notifications increase stress.", why: "Parçada telefon bildirimlerinin stresi artırdığı açıkça söyleniyor." },
+        { id: "d1r2", q: "What is happening right now according to the last sentence?", opts: ["Offices are closing early", "More office workers are trying this calm routine", "People are stopping breakfast", "Everyone is deleting social media"], a: 1, evidence: "Right now, more office workers are trying this calm routine, and they report feeling much happier at work.", why: "Son cümlede daha fazla çalışanın bu sakin rutini denediği yazıyor." }
       ]
     },
     listening: {
-      title: "Morning Dispatch Briefing",
-      script: "Good morning team. Today we have a tight schedule at Gate 4. Two trucks bound for Ankara are currently waiting for pallet wrapping. Please prioritize those loads first because the Ankara warehouse closes at 4:00 PM. Also, remember that the new SAP scanner update is running smoothly, so we no longer need paper checklists.",
+      title: "Morning Coffee Chat",
+      script: "Hi Selin, good morning! Are you busy right now? I am making coffee in the kitchen. Usually I drink tea, but today I need extra energy because we have a team meeting at ten. Would you like a cup too?",
       questions: [
-        { id: "d1l1", q: "Why must the team prioritize the Ankara trucks?", opts: ["They carry fragile goods", "The Ankara warehouse closes at 4:00 PM", "The drivers are sick", "Gate 4 is under repair"], a: 1, why: "Konuşmacı 'because the Ankara warehouse closes at 4:00 PM' diyerek nedeni açıklar." },
-        { id: "d1l2", q: "What is true about the SAP scanner update?", opts: ["It crashed this morning", "It is running smoothly", "Paper checklists are still required", "It starts next week"], a: 1, why: "'running smoothly, so we no longer need paper checklists' ifadesi geçer." }
+        { id: "d1l1", q: "What is the speaker doing right now?", opts: ["Driving to work", "Making coffee in the kitchen", "Writing an email", "Waiting for a bus"], a: 1, why: "Konuşmacı 'I am making coffee in the kitchen' diyor." },
+        { id: "d1l2", q: "Why does the speaker need extra energy today?", opts: ["They have a team meeting at ten", "They did not sleep at all", "They are going to the gym", "It is Friday evening"], a: 0, why: "'because we have a team meeting at ten' ifadesi duyuluyor." }
       ]
     },
     writing: {
       part: 1,
-      title: "Part 1: Acil Sevkiyat Önceliği Notu",
-      prompt: "You are a logistics supervisor. Two trucks for a major client are delayed at the loading bay because of missing labels. Write a short note (50–75 words) to the warehouse team asking them to print the labels immediately."
+      title: "Part 1 (A2 Başlangıç): Günlük Rutinini Anlatan Kısa Mesaj",
+      prompt: "Write a short message (40–60 words) to your English study partner. Tell them what you usually do every morning and what you are doing this week to improve your English.",
+      modelAnswer: "Hi Alex,\nEvery morning, I wake up at 7:30 AM and drink a cup of coffee. After breakfast, I take the bus to work. Usually, I start checking my messages around 9:00 AM. This week, I am practicing English for 20 minutes every day because I want to improve my skills. What is your morning routine like?\nBest,\nDeniz",
+      modelTr: "Merhaba Alex, Her sabah 07:30'da uyanırım ve bir fincan kahve içerim. Kahvaltıdan sonra işe gitmek için otobüse binerim. Bu hafta her gün 20 dakika İngilizce çalışıyorum çünkü becerilerimi geliştirmek istiyorum. Senin sabah rutinin nasıl? Sevgiler, Deniz",
+      guidedSteps: [
+        "1. Selamlama: Hi [İsim],",
+        "2. Rutin (Present Simple): Every morning, I wake up at ... and ...",
+        "3. Geçici Çalışma (Present Continuous): This week, I am practicing English because ...",
+        "4. Kapanış Sorusu: What is your routine like? / Best, [Adın]"
+      ]
     },
     speaking: {
       part: 1,
-      title: "Part 1: Günlük İş Rutinin",
-      prompt: "Describe one daily task in your job or studies that requires careful planning. Why is it important?"
+      title: "Part 1 (A2 Başlangıç): Sabah Rutinin",
+      prompt: "What do you usually do on a typical weekday morning? (Örnek kalıp: Every morning, I wake up at... First, I... Then, I go to work.)",
+      modelAnswer: "Every weekday morning, I wake up at around 7:30 AM. First, I drink a big glass of water and prepare a cup of coffee. Then I check my schedule for the day before leaving home. Usually, I take public transport to the office around 8:15 AM. Starting calmly helps me stay focused all day."
     }
   },
 
   2: {
-    day: 2, week: 1, title: "Past Simple vs. Past Continuous (Kesilen Olaylar)", category: "Past Tenses",
+    day: 2, week: 1, title: "Past Simple vs. Past Continuous (Geçmişte Biten & Süren İşler)", category: "Past Tenses",
     lesson: {
-      formula: "Bitmiş Geçmiş: V2 / did + V1  |  Süren Geçmiş: was/were + V-ing",
+      overview: "Geçmişten bahsederken iki durum vardır: 1) Dün veya geçen hafta olup bitmiş olaylar için <strong>Past Simple (V2)</strong> kullanırız (örn. 'Dün bir kitap aldım'). 2) Geçmişte bir iş devam ederken başka bir kısa olay araya girdiyse, devam eden uzun işe <strong>was/were + V-ing</strong>, araya giren kısa olaya ise <strong>V2</strong> veririz (örn. 'Yemek pişirirken telefon çaldı').",
+      formula: "Biten Olay: Özne + V2 (Olumsuz/Soru: did / didn't + V1)  |  Süren Olay: was/were + V-ing",
+      quickTable: {
+        headers: ["Yapı", "Kullanım", "Örnek"],
+        rows: [
+          ["Past Simple (V2)", "Geçmişte başlayıp biten net olay", "I watched a movie yesterday."],
+          ["didn't / did + V1", "Olumsuz ve soru (fiil yalın kalır!)", "Did you watch it? / I didn't watch it."],
+          ["was/were + V-ing", "Geçmişte bir anda süren uzun eylem", "I was sleeping when you called."]
+        ]
+      },
       rules: [
-        "'Yesterday, last week, in 2024, two days ago' gibi net geçmiş zaman varsa Past Simple (V2) kullan.",
-        "Bir olay devam ederken (was/were + V-ing) başka bir kısa olay araya girdiyse (when + V2) bu iki zamanı birlikte kullan.",
-        "'Did' veya 'didn't' geldiğinde ana fiil asla -ed/-d almaz, yalın (V1) kalır."
+        "'Yesterday, last night, last week, two days ago, in 2022' gibi net geçmiş zaman varsa Past Simple (V2) kullan.",
+        "'Did' veya 'didn't' kullandıysan ana fiile kesinlikle '-ed' veya 2. hal ekleme; fiil yalın (V1) kalır.",
+        "'While' (iken) genelde uzun eylemin ('was/were + V-ing') başında; 'when' (olduğunda) ise kesen kısa eylemin ('V2') başında gelir."
       ],
       traps: [
-        "Soru/olumsuz cümlede 'Did you checked?' yazmak (Doğrusu: 'Did you check?').",
-        "Paralel iki uzun eylemde (While I was driving, my colleague was calling) yanlışlıkla tekini V2 sanmak."
+        "Soru/olumsuzda iki kez geçmiş zaman eki koymak: 'Did you went?' veya 'I didn't saw' (YANLIŞ) → 'Did you go?' / 'I didn't see' (DOĞRU).",
+        "Düzenli (-ed) ve düzensiz fiilleri (go→went, buy→bought, see→saw) karıştırmak."
       ],
       examples: [
-        { ok: true, text: "The forklift was lifting the pallet when the hydraulic hose burst.", note: "Süren eylem (was lifting) + kesen olay (burst)." },
-        { ok: true, text: "We audited three regional depots last quarter.", note: "Bitmiş zaman ('last quarter') → V2." },
-        { ok: false, text: "Did the carrier delivered the shipment on Tuesday?", fix: "Did the carrier deliver the shipment on Tuesday?" },
-        { ok: false, text: "While I checked the manifest, the system crashed.", fix: "While I was checking the manifest, the system crashed." }
+        { ok: true, text: "I was walking to the station when it started to rain.", note: "Yürümek uzun eylem (was walking), yağmurun başlaması kısa kesen olay (started)." },
+        { ok: true, text: "We visited my grandparents last Sunday.", note: "'last Sunday' bitmiş zaman → visited (V2)." },
+        { ok: false, text: "I didn't went to the gym yesterday.", fix: "I didn't go to the gym yesterday. ('didn't' sonrası fiil yalın kalır)" },
+        { ok: false, text: "While I cooked dinner, my friend called me.", fix: "While I was cooking dinner, my friend called me." }
       ]
     },
     questions: [
-      { id: "d2q1", type: "completion", topic: "Past Tenses", q: "While the driver ___ the customs forms, the border gate unexpectedly closed.", opts: ["submitted", "was submitting", "submits", "has submitted"], a: 1, whyCorrect: "'While' ile geçmişte devam eden eylem anlatılır → 'was submitting'.", whyWrong: "'submitted' anlık olaydır; 'submits' ve 'has submitted' şimdiki/present zamandır." },
-      { id: "d2q2", type: "error", topic: "Past Tenses", q: "[A] Last month, [B] the logistics team [C] didn't received [D] the revised freight tariff.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'didn't' yardımcı fiilinden sonra ana fiil yalın olmalıdır → 'didn't receive'.", whyWrong: "A, B ve D gramer açısından doğrudur." },
-      { id: "d2q3", type: "completion", topic: "Past Tenses", q: "In June 2026, Alex ___ a brand-new 250cc scooter for city commuting.", opts: ["buys", "has bought", "bought", "was buy"], a: 2, whyCorrect: "'In June 2026' bitmiş geçmiş zamandır → Past Simple (bought).", whyWrong: "'has bought' belirli geçmiş tarihle kullanılmaz; 'was buy' hatalı yapıdır." },
-      { id: "d2q4", type: "completion", topic: "Past Tenses", q: "The server ___ down just as the analysts were exporting the quarterly SAP report.", opts: ["goes", "went", "was going", "has gone"], a: 1, whyCorrect: "Süren eylemi ('were exporting') kesen ani olay Past Simple (went) olur.", whyWrong: "Diğer şıklar zaman uyumunu bozar." },
-      { id: "d2q5", type: "error", topic: "Past Tenses", q: "[A] When the power [B] failed at midnight, [C] the automated line [D] was operate at full speed.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "'was' sonrasında fiil '-ing' almalıdır → 'was operating'.", whyWrong: "A, B ve C doğrudur." },
-      { id: "d2q6", type: "completion", topic: "Past Tenses", q: "Two years ago, global shipping rates ___ sharply due to Red Sea disruptions.", opts: ["rise", "rose", "have risen", "were rise"], a: 1, whyCorrect: "'Two years ago' net geçmiş zamandır → rise fiilinin V2 hali 'rose'.", whyWrong: "'have risen' net geçmiş zamanla kullanılmaz; 'were rise' yanlıştır." },
-      { id: "d2q7", type: "error", topic: "Past Tenses", q: "[A] Who [B] did approve [C] the extra overtime [D] for the night shift yesterday?", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "Özne sorusu ('Who approved...') olumlu geçmiş cümlede 'did' almaz; vurgu yoksa 'approved' tercih edilir veya soru düzeni korunur. iTEP'te 'Who approved' standarttır.", whyWrong: "A, C ve D doğrudur." },
-      { id: "d2q8", type: "completion", topic: "Past Tenses", q: "At 3:00 PM yesterday, we ___ the new supplier contract in the conference room.", opts: ["negotiate", "were negotiating", "have negotiated", "negotiates"], a: 1, whyCorrect: "Geçmişte belirli bir saatte ('At 3:00 PM yesterday') sürmekte olan eylem → 'were negotiating'.", whyWrong: "Diğer şıklar o andaki sürekliliği vermez." }
+      { id: "d2q1", type: "completion", topic: "Past Tenses", q: "While I ___ dinner last night, my brother called me.", opts: ["cooked", "was cooking", "cook", "am cooking"], a: 1, whyCorrect: "'While' (-iken) bağlacı geçmişte devam etmekte olan uzun eylemi anlatır. Özne 'I' olduğu için 'was cooking' doğrudur.", whyWrong: "'cooked' tek anlık eylemdir; 'cook' ve 'am cooking' şimdiki zamandır, 'last night' ile uyuşmaz.", tip: "While + was/were + V-ing" },
+      { id: "d2q2", type: "error", topic: "Past Tenses", q: "[A] Yesterday evening, [B] we [C] didn't watched [D] the football match.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'didn't' yardımcı fiili zaten geçmiş zamanı taşır; bu yüzden ana fiil yalın (V1) kalmalıdır. Doğrusu 'didn't watch' olmalıdır.", whyWrong: "'Yesterday evening', 'we' ve 'the football match' kısımları tamamen doğrudur.", tip: "did / didn't varsa → fiilde -ed YOK!" },
+      { id: "d2q3", type: "completion", topic: "Past Tenses", q: "Two days ago, I ___ a new pair of running shoes.", opts: ["buy", "buys", "bought", "was buy"], a: 2, whyCorrect: "'Two days ago' (iki gün önce) net bir geçmiş zamandır. 'buy' düzensiz bir fiildir ve 2. hali 'bought' olur.", whyWrong: "'buy/buys' geniş zamandır; 'was buy' ise gramer olarak hatalı bir yapıdır.", tip: "... ago = Past Simple (V2)" },
+      { id: "d2q4", type: "completion", topic: "Past Tenses", q: "The lights ___ out while we were watching a film.", opts: ["go", "went", "were going", "are going"], a: 1, whyCorrect: "Film izlerken ('were watching') araya giren ani olay 'ışıkların gitmesi'dir. Araya giren kısa olay Past Simple (went) olur.", whyWrong: "'go' ve 'are going' şimdiki zamandır; 'were going' ise ani kesintiyi değil uzun süreci anlatır.", tip: "Uzun olay (was/were V-ing) + Ani kesen olay (V2)" },
+      { id: "d2q5", type: "error", topic: "Past Tenses", q: "[A] Where [B] did you [C] went [D] for your summer holiday?", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "Soru cümlesinde 'did' kullanıldığı için 'went' değil fiilin yalın hali 'go' kullanılmalıdır: 'Where did you go...?'", whyWrong: "'Where', 'did you' ve 'for your summer holiday' doğrudur.", tip: "Did + özne + V1 (go, see, eat...)" },
+      { id: "d2q6", type: "completion", topic: "Past Tenses", q: "At 9:00 PM yesterday, Sarah ___ for her English exam.", opts: ["studies", "was studying", "study", "is studying"], a: 1, whyCorrect: "Geçmişte belirli bir saatte ('At 9:00 PM yesterday') tam o anda yapılmakta olan eylem için Past Continuous (was studying) kullanılır.", whyWrong: "'studies' ve 'is studying' şimdiki zamandır; 'study' ise geçmiş saatle uyuşmaz.", tip: "Dün saat X'te ne yapıyordun? → was/were + V-ing" },
+      { id: "d2q7", type: "error", topic: "Past Tenses", q: "[A] When the teacher [B] entered the room, [C] the students [D] was talking loudly.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "'the students' çoğul bir öznedir (they). Çoğul öznelerle 'was' değil 'were' kullanılır: 'were talking'.", whyWrong: "'When the teacher', 'entered the room' ve 'the students' doğrudur.", tip: "I/he/she/it → was | you/we/they → were" },
+      { id: "d2q8", type: "completion", topic: "Past Tenses", q: "Did you ___ the email I sent you this morning?", opts: ["receive", "received", "receiving", "receives"], a: 0, whyCorrect: "Cümlenin başında 'Did' olduğu için ana fiil yalın halde (receive) gelmelidir.", whyWrong: "'received' (-ed ekli), 'receiving' ve 'receives' 'Did' ile kullanılamaz.", tip: "Did + V1 kuralını hatırla!" }
     ],
     vocab: [
-      { word: "disruption", tr: "aksama / kesinti", upgrade: "stop → disruption", ex: "Port strikes caused a severe disruption in European deliveries." },
-      { word: "procure", tr: "tedarik etmek / satın almak", upgrade: "buy → procure", ex: "We procure silica sand from certified domestic mines." },
-      { word: "verify", tr: "doğrulamak / teyit etmek", upgrade: "check → verify", ex: "Please verify the pallet count before signing the bill of lading." },
-      { word: "surge", tr: "ani yükseliş / fırlama", upgrade: "big increase → surge", ex: "There was a sudden surge in beverage bottle orders in July." },
-      { word: "expedite", tr: "hızlandırmak", upgrade: "make faster → expedite", ex: "Air freight was used to expedite the spare part delivery." }
+      { word: "suddenly", tr: "aniden / birdenbire", upgrade: "fast → suddenly", ex: "We were walking in the park when it suddenly started to rain." },
+      { word: "decide", tr: "karar vermek", upgrade: "choose → decide", ex: "Last weekend, we decided to stay home and cook." },
+      { word: "forgot", tr: "unuttu (forget → forgot)", upgrade: "didn't remember → forgot", ex: "I forgot my umbrella on the bus yesterday." },
+      { word: "experience", tr: "deneyim / tecrübe", upgrade: "story → experience", ex: "Visiting Rome was an unforgettable experience for me." },
+      { word: "notice", tr: "fark etmek", upgrade: "see → notice", ex: "I didn't notice the message until evening." }
     ],
     reading: {
-      title: "The Evolution of Container Shipping",
-      text: "Before the 1950s, loading cargo ships was slow and labor-intensive because workers carried individual crates and sacks by hand. In 1956, Malcom McLean introduced standardized steel shipping containers, which transformed global trade. While port unions initially resisted the change, shipping costs dropped dramatically within a decade. Standardization allowed cranes to move cargo directly from ships onto trucks and trains without unpacking goods at every border.",
+      title: "A Rainy Evening on the Way Home",
+      text: "Yesterday evening, Mert left his office at 6:00 PM as usual. The sky was clear, so he did not take an umbrella. However, while he was walking to the metro station, dark clouds appeared and heavy rain started suddenly. Mert ran into a small bookstore to stay dry. While he was waiting there, he found an interesting English storybook and bought it. In the end, the rain gave him a nice new hobby.",
       questions: [
-        { id: "d2r1", q: "Why was loading ships slow before the 1950s?", opts: ["Cranes were too expensive", "Workers loaded individual crates by hand", "Ships were too small", "Roads did not connect to ports"], a: 1, evidence: "Before the 1950s, loading cargo ships was slow and labor-intensive because workers carried individual crates and sacks by hand.", why: "İlk cümlede elle tek tek sandık taşındığı için yavaş olduğu yazıyor." },
-        { id: "d2r2", q: "How did port unions initially react to shipping containers?", opts: ["They welcomed them immediately", "They resisted the change", "They designed new cranes", "They lowered tariffs"], a: 1, evidence: "While port unions initially resisted the change, shipping costs dropped dramatically within a decade.", why: "'initially resisted the change' ifadesi açıkça direnç gösterdiklerini belirtir." },
-        { id: "d2r3", q: "What was a major benefit of standardized containers?", opts: ["Goods did not need unpacking at every transfer", "Workers earned double wages", "Ships traveled twice as fast", "Fuel became free"], a: 0, evidence: "Standardization allowed cranes to move cargo directly from ships onto trucks and trains without unpacking goods at every border.", why: "Son cümle aktarmalarda yükün boşaltılıp yeniden paketlenmesine gerek kalmadığını anlatır." }
+        { id: "d2r1", q: "Why did Mert not take an umbrella?", opts: ["He lost it at work", "The sky was clear when he left", "He drove his car", "He liked walking in the rain"], a: 1, evidence: "The sky was clear, so he did not take an umbrella.", why: "Ofisten çıkarken havanın açık olduğu belirtiliyor." },
+        { id: "d2r2", q: "What did Mert do while waiting in the bookstore?", opts: ["He drank coffee", "He called a taxi", "He found and bought an English storybook", "He met his boss"], a: 2, evidence: "While he was waiting there, he found an interesting English storybook and bought it.", why: "Beklerken ilginç bir İngilizce hikaye kitabı bulup satın aldığı yazıyor." }
       ]
     },
     listening: {
-      title: "Incident Report Call",
-      script: "Hi Alex, this is Selim from the Gebze depot. Yesterday evening, while our night team was loading truck number 34, the dock leveler stopped working. Nobody was injured, but it delayed the departure by ninety minutes. Maintenance fixed the hydraulic valve this morning, so operations are back to normal.",
+      title: "Weekend Catch-Up",
+      script: "Hey Can, how was your weekend? It was great! On Saturday afternoon, I was riding my bike near the coast when I met an old school friend. We hadn't seen each other for two years, so we sat at a cafe and talked for two hours.",
       questions: [
-        { id: "d2l1", q: "What happened while the night team was loading truck 34?", opts: ["A pallet fell", "The dock leveler stopped working", "The driver left early", "A fire alarm rang"], a: 1, why: "'while our night team was loading... the dock leveler stopped working' deniyor." },
-        { id: "d2l2", q: "How long was the departure delayed?", opts: ["30 minutes", "60 minutes", "90 minutes", "Until tomorrow"], a: 2, why: "Kayıtta 'by ninety minutes' ifadesi geçiyor." }
+        { id: "d2l1", q: "What was Can doing when he met his old friend?", opts: ["Shopping at a mall", "Riding his bike near the coast", "Waiting for a train", "Working at the office"], a: 1, why: "'I was riding my bike near the coast' cümlesi geçiyor." },
+        { id: "d2l2", q: "How long did they talk at the cafe?", opts: ["30 minutes", "1 hour", "2 hours", "All night"], a: 2, why: "'talked for two hours' ifadesi duyuluyor." }
       ]
     },
     writing: {
-      part: 2,
-      title: "Part 2: Otomasyon vs. İnsan İşgücü",
-      prompt: "Some logistics experts argue that warehouse automation eliminates jobs, while others believe it creates safer and higher-skilled roles. Discuss both views and give your opinion (175–225 words)."
+      part: 1,
+      title: "Part 1 (A2 Başlangıç): Geçen Hafta Sonunu Anlat",
+      prompt: "Write a short paragraph (45–65 words) about what you did last weekend. Mention one activity you enjoyed and one unexpected thing that happened.",
+      modelAnswer: "Last weekend was very relaxing for me. On Saturday morning, I woke up late and had a big breakfast with my family. In the afternoon, while I was walking in the park, it suddenly started to rain, so I went to a quiet cafe nearby. On Sunday, I stayed home, watched a movie, and read a book.",
+      modelTr: "Geçen hafta sonu benim için çok dinlendiriciydi. Cumartesi sabahı geç uyandım ve ailemle güzel bir kahvaltı yaptım. Öğleden sonra parkta yürürken yağmur başladı, ben de güzel bir kafeye gittim. Pazar günü evde kalıp kitap okudum.",
+      guidedSteps: [
+        "1. Giriş: Last weekend was [great / relaxing / busy] for me.",
+        "2. Cumartesi (V2): On Saturday, I woke up at ... and I ...",
+        "3. Sürpriz Olay (was/were V-ing + when + V2): While I was ..., ... happened.",
+        "4. Pazar (V2): On Sunday, I stayed home and ..."
+      ]
     },
     speaking: {
-      part: 2,
-      title: "Part 2: İş Yerinde Kriz Yönetimi",
-      prompt: "When an unexpected problem occurs at work, is it better to follow strict company procedures or improvise a quick solution? Explain your view."
+      part: 1,
+      title: "Part 1 (A2 Başlangıç): Geçen Hafta Sonun",
+      prompt: "Tell me about one nice thing you did last weekend. Where did you go and who were you with?",
+      modelAnswer: "Last weekend, I spent Saturday afternoon with my family in a quiet park near the sea. We walked for almost an hour and drank tea at a small outdoor cafe. While we were talking, the weather became sunny and warm. It was simple, but it really helped me relax after a busy work week."
     }
   },
 
   3: {
-    day: 3, week: 1, title: "Present Perfect vs. Past Simple (Zaman Zarfı Tuzakları)", category: "Present Perfect vs Past Simple",
+    day: 3, week: 1, title: "Present Perfect vs. Past Simple (Yakın Geçmiş & Etki)", category: "Present Perfect vs Past Simple",
     lesson: {
-      formula: "Belirsiz Zaman / Süren Etki: have/has + V3  |  Bitmiş Net Zaman: V2",
+      overview: "Türkçede 'Dün İstanbul'a gittim' ile 'Hayatımda üç kez İstanbul'a gittim' cümlelerinin ikisini de '-dim' ile kurarız. İngilizcede ise büyük bir fark vardır: Eğer <strong>ne zaman olduğu belli ve bitmişse</strong> ('yesterday, in 2022, two years ago') <strong>Past Simple (V2)</strong> kullanırız. Eğer <strong>zaman önemli değilse, deneyimden bahsediyorsak veya etkisi hâlâ sürüyorsa</strong> ('already, yet, just, ever, since, for') <strong>Present Perfect (have/has + V3)</strong> kullanırız.",
+      formula: "Deneyim / Süren Etki: Özne + have/has + V3  |  Net Geçmiş Tarih: Özne + V2",
+      quickTable: {
+        headers: ["Zaman", "Ne Zaman?", "İpucu Kelimeler", "Örnek"],
+        rows: [
+          ["Present Perfect", "Zaman belirsiz / Bugüne bağlı", "already, yet, just, ever, never, since, for", "I have lost my keys. (Hâlâ kayıp!)"],
+          ["Past Simple", "Zaman net ve bitmiş", "yesterday, last week, in 2023, ... ago", "I lost my keys yesterday."]
+        ]
+      },
       rules: [
-        "'Since, for, already, yet, so far, recently, over the past five years' → Present Perfect.",
-        "'In 2023, last month, two weeks ago, when I was...' → Past Simple.",
-        "'Since + Past Simple (V2)' cümlesinde ana cümle mutlaka Present Perfect olur."
+        "'Since' (den beri — başlangıç noktası: since 2020) ve 'for' (dır/dir — süre: for 3 years) gördüğünde Present Perfect (have/has + V3) kullan.",
+        "'Yet' (henüz) soru ve olumsuz cümlelerin sonunda gelir: 'Have you finished yet?' / 'I haven't finished yet.'",
+        "Cümlede 'yesterday, last year, in 2021, two days ago' gibi net bir geçmiş tarih varsa ASLA 'have/has + V3' kullanma!"
       ],
       traps: [
-        "'Since 2020' görüp Past Simple (worked) seçmek.",
-        "'Last year / in 2025' gibi bitmiş tarihlerle 'have/has + V3' kullanmak."
+        "'I have visited Paris in 2022' demek (YANLIŞ) → Tarih belli olduğu için 'I visited Paris in 2022' olmalıdır.",
+        "'I live in Istanbul for 5 years' demek (YANLIŞ) → Geçmişten bugüne süre için 'I have lived in Istanbul for 5 years' denir."
       ],
       examples: [
-        { ok: true, text: "Since we switched to digital manifests, printing expenses have fallen by 60%.", note: "'Since + V2' → Ana cümle have fallen." },
-        { ok: true, text: "We renegotiated our carrier rates three months ago.", note: "'three months ago' → V2." },
-        { ok: false, text: "The company has launched this product line in 2024.", fix: "The company launched this product line in 2024." },
-        { ok: false, text: "I work in domestic logistics since 2016.", fix: "I have worked in domestic logistics since 2016." }
+        { ok: true, text: "I have lived in Istanbul since 2019.", note: "2019'dan beri hâlâ yaşıyorum → Present Perfect (have lived)." },
+        { ok: true, text: "I moved to Istanbul in 2019.", note: "'in 2019' net geçmiş tarih → Past Simple (moved)." },
+        { ok: false, text: "She has finished her homework an hour ago.", fix: "She finished her homework an hour ago. ('an hour ago' → V2)" },
+        { ok: false, text: "Have you ever went to London?", fix: "Have you ever been to London? (V3: been)" }
       ]
     },
     questions: [
-      { id: "d3q1", type: "completion", topic: "Present Perfect vs Past Simple", q: "Over the last three years, e-commerce logistics ___ significantly in Turkey.", opts: ["grew", "has grown", "grows", "was growing"], a: 1, whyCorrect: "'Over the last three years' bugüne kadar gelen süreci kapsar → Present Perfect (has grown).", whyWrong: "'grew' bitmiş dönem ister; 'grows' tekil rutin içindir." },
-      { id: "d3q2", type: "error", topic: "Present Perfect vs Past Simple", q: "[A] Since the new bridge [B] opened in 2016, [C] transit times [D] dropped noticeably.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "'Since + V2' yapısının ana cümlesi Present Perfect olmalıdır → 'have dropped'.", whyWrong: "'opened' 'since' içinde olduğu için V2 olarak doğrudur." },
-      { id: "d3q3", type: "completion", topic: "Present Perfect vs Past Simple", q: "Our team ___ the Q3 freight audit yesterday afternoon.", opts: ["has completed", "completed", "completes", "have completed"], a: 1, whyCorrect: "'yesterday afternoon' kesin geçmiş zaman → completed.", whyWrong: "Present Perfect kesin geçmiş zaman zarflarıyla kullanılamaz." },
-      { id: "d3q4", type: "completion", topic: "Present Perfect vs Past Simple", q: "Have the customs brokers ___ the updated tariff list yet?", opts: ["receive", "received", "receiving", "receives"], a: 1, whyCorrect: "'Have + özne + V3 + yet?' Present Perfect soru kalıbıdır.", whyWrong: "Diğer fiil çekimleri 'Have' ile uyuşmaz." },
-      { id: "d3q5", type: "error", topic: "Present Perfect vs Past Simple", q: "[A] The ministry [B] has announced [C] the new road toll rates [D] two days ago.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'two days ago' net geçmiş zamandır; 'announced' olmalıdır.", whyWrong: "A, C ve D doğrudur." },
-      { id: "d3q6", type: "completion", topic: "Present Perfect vs Past Simple", q: "So far this month, our fleet ___ zero safety violations.", opts: ["recorded", "has recorded", "records", "will record"], a: 1, whyCorrect: "'So far' ('şimdiye dek') Present Perfect işaretidir.", whyWrong: "'recorded' bitmiş zaman ister; 'records' genel alışkanlıktır." },
-      { id: "d3q7", type: "completion", topic: "Present Perfect vs Past Simple", q: "When ___ the supplier send the replacement pallets?", opts: ["has", "did", "was", "have"], a: 1, whyCorrect: "'When' ile geçmiş bir anı sorarken 'did + V1' (Past Simple) kullanılır.", whyWrong: "'When' sorusuyla Present Perfect ('has') normalde kullanılmaz." },
-      { id: "d3q8", type: "error", topic: "Present Perfect vs Past Simple", q: "[A] Technology [B] changed dramatically [C] since the invention [D] of the microchip.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'since' geçmişten bugüne uzanır → 'has changed'.", whyWrong: "A, C ve D doğrudur." }
+      { id: "d3q1", type: "completion", topic: "Present Perfect vs Past Simple", q: "I ___ in this neighborhood for five years, and I really like it.", opts: ["live", "lived", "have lived", "am living"], a: 2, whyCorrect: "'for five years' (beş yıldır) geçmişten bugüne devam eden bir süreyi anlatır. Bu yüzden Present Perfect (have lived) kullanılır.", whyWrong: "'lived' artık orada yaşamadığın anlamına gelir; 'live' ve 'am living' ise 'for five years' süresini taşıyamaz.", tip: "for + süre / since + başlangıç = have/has + V3" },
+      { id: "d3q2", type: "error", topic: "Present Perfect vs Past Simple", q: "[A] My sister [B] has graduated [C] from university [D] in 2023.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "Cümlenin sonunda 'in 2023' gibi net ve bitmiş bir tarih var. Net geçmiş tarihlerde 'has graduated' değil Past Simple ('graduated') kullanılır.", whyWrong: "'My sister', 'from university' ve 'in 2023' tamamen doğrudur.", tip: "in 2023 / yesterday / ago varsa → have/has KULLANMA!" },
+      { id: "d3q3", type: "completion", topic: "Present Perfect vs Past Simple", q: "We ___ our lunch yet, so we are still very hungry.", opts: ["didn't eat", "haven't eaten", "don't eat", "aren't eating"], a: 1, whyCorrect: "'yet' (henüz) kelimesi Present Perfect olumsuz cümlelerde kullanılır: 'haven't eaten'.", whyWrong: "Diğer zamanlar 'yet' ile aynı doğal anlamı vermez.", tip: "haven't / hasn't + V3 ... yet" },
+      { id: "d3q4", type: "completion", topic: "Present Perfect vs Past Simple", q: "Have you ever ___ sushi in a Japanese restaurant?", opts: ["try", "tried", "trying", "tries"], a: 1, whyCorrect: "'Have + özne + ever + V3?' hayat deneyimi sorusudur. 'try' fiilinin 3. hali 'tried' olmalıdır.", whyWrong: "'try', 'trying' ve 'tries' 'Have' yardımcı fiiliyle kullanılamaz.", tip: "Have you ever + V3?" },
+      { id: "d3q5", type: "error", topic: "Present Perfect vs Past Simple", q: "[A] Look! Someone [B] broke the window, [C] and there is glass [D] everywhere now.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "Olayın sonucu şu an gözümüzün önünde ('there is glass everywhere now'). Yakın geçmiş ve süren etki için 'has broken' olmalıdır.", whyWrong: "A, C ve D kısımları doğrudur.", tip: "Etkisi şu an görünüyorsa → have/has + V3" },
+      { id: "d3q6", type: "completion", topic: "Present Perfect vs Past Simple", q: "When ___ you buy your new laptop?", opts: ["have", "did", "has", "were"], a: 1, whyCorrect: "'When' (Ne zaman?) sorusu belirli bir geçmiş zamanı sorduğu için Past Simple ('did + V1') ile sorulur.", whyWrong: "'have/has' ile 'When' sorusu kurulmaz; 'were' ise 'buy' yalın fiiliyle kullanılamaz.", tip: "When + did + özne + V1?" },
+      { id: "d3q7", type: "completion", topic: "Present Perfect vs Past Simple", q: "Since January, our team ___ three online courses together.", opts: ["completed", "has completed", "completes", "completing"], a: 1, whyCorrect: "'Since January' (Ocak'tan beri) bugüne uzanan bir zaman dilimidir. 'our team' tekil olduğu için 'has completed' kullanılır.", whyWrong: "'completed' tek başına 'since' ile kullanılmaz; 'completes' geniş zamandır.", tip: "Since + tarih → have/has + V3" },
+      { id: "d3q8", type: "error", topic: "Present Perfect vs Past Simple", q: "[A] Tom has worked [B] at this company [C] since [D] four years.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'four years' bir başlangıç noktası değil, toplam süredir (4 yıl). Sürelerin önüne 'since' değil 'for' gelir: 'for four years'.", whyWrong: "A, B ve D doğrudur.", tip: "since + 2020 (nokta) | for + 4 years (süre)" }
     ],
     vocab: [
-      { word: "implement", tr: "uygulamak / hayata geçirmek", upgrade: "start using → implement", ex: "We implemented a new KPI dashboard in SAP last quarter." },
-      { word: "substantial", tr: "önemli ölçüde / kayda değer", upgrade: "big → substantial", ex: "Digital invoicing produced substantial cost savings." },
-      { word: "benchmark", tr: "kıyaslama ölçütü / referans", upgrade: "standard → benchmark", ex: "Our 98% on-time rate sets the industry benchmark." },
-      { word: "obsolete", tr: "modası geçmiş / kullanımdan kalkmış", upgrade: "old → obsolete", ex: "Manual paper logs have become obsolete in modern depots." },
-      { word: "compliance", tr: "uyumluluk / mevzuata uygunluk", upgrade: "following rules → compliance", ex: "Full compliance with EU customs rules is mandatory." }
+      { word: "achieve", tr: "başarmak / ulaşmak", upgrade: "do well → achieve", ex: "She has achieved her goal of reading twelve books this year." },
+      { word: "recently", tr: "son zamanlarda", upgrade: "lately → recently", ex: "I have recently started learning how to cook." },
+      { word: "already", tr: "çoktan / zaten", upgrade: "before now → already", ex: "Thanks, I have already eaten lunch." },
+      { word: "progress", tr: "ilerleme / gelişme", upgrade: "getting better → progress", ex: "You have made great progress in English this month." },
+      { word: "habit", tr: "alışkanlık", upgrade: "regular thing → habit", ex: "Drinking water in the morning is a healthy habit." }
     ],
     reading: {
-      title: "Inflation and Corporate Pricing Strategy",
-      text: "Since 2022, persistent inflation has forced manufacturing companies to rethink their long-term supplier contracts. Previously, firms locked in annual fixed prices without hesitation. Today, however, many suppliers include quarterly price adjustment clauses tied to energy and currency indexes. Financial analysts note that companies holding strong cash reserves have negotiated better terms by offering advance payments in exchange for price stability.",
+      title: "Small Habits, Big Results",
+      text: "Many people think they need two hours every day to learn a new language. However, language teachers have noticed that short daily practice works much better. Since 2020, millions of adults have used mobile apps for just fifteen minutes a day. Last year, a university study compared two groups of learners. The group that studied fifteen minutes every day made faster progress than the group that studied once a week for two hours.",
       questions: [
-        { id: "d3r1", q: "How have supplier contracts changed since 2022?", opts: ["They last ten years now", "Many include quarterly price adjustment clauses", "Suppliers refuse to sign contracts", "Prices never change"], a: 1, evidence: "Today, however, many suppliers include quarterly price adjustment clauses tied to energy and currency indexes.", why: "Üçüncü cümlede çeyreklik fiyat güncelleme maddeleri eklendiği belirtiliyor." },
-        { id: "d3r2", q: "How do cash-rich companies secure price stability?", opts: ["By delaying payments", "By offering advance payments", "By switching to air freight", "By reducing product quality"], a: 1, evidence: "Financial analysts note that companies holding strong cash reserves have negotiated better terms by offering advance payments in exchange for price stability.", why: "Son cümlede peşin ödeme teklif ederek fiyat istikrarı sağladıkları yazıyor." }
+        { id: "d3r1", q: "What have language teachers noticed?", opts: ["Two hours once a week is best", "Short daily practice works much better", "Mobile apps are useless", "Adults cannot learn languages"], a: 1, evidence: "However, language teachers have noticed that short daily practice works much better.", why: "İkinci cümlede kısa günlük pratiğin çok daha iyi çalıştığı belirtiliyor." },
+        { id: "d3r2", q: "Which group made faster progress in last year's study?", opts: ["The 15-minute daily group", "The once-a-week group", "Neither group", "Only children"], a: 0, evidence: "The group that studied fifteen minutes every day made faster progress than the group that studied once a week for two hours.", why: "Her gün 15 dakika çalışan grubun daha hızlı ilerlediği yazıyor." }
       ]
     },
     listening: {
-      title: "SAP Migration Update",
-      script: "Hello everyone. Since we rolled out the automated dispatch module three weeks ago, warehouse loading times have dropped by twenty-two percent. Last Monday we had a minor sync issue with two external carriers, but the IT desk resolved it within an hour. So far, customer feedback has been extremely positive.",
+      title: "Learning Progress Check",
+      script: "Hi Deniz! How is your English study going? It is going well! I have studied every day since Monday, and I have already learned fifteen new words. Yesterday I watched a short video in English, and I understood almost everything.",
       questions: [
-        { id: "d3l1", q: "By how much have loading times dropped since the rollout?", opts: ["12%", "22%", "32%", "50%"], a: 1, why: "'dropped by twenty-two percent' ifadesi açıkça geçer." },
-        { id: "d3l2", q: "How long did it take IT to fix last Monday's sync issue?", opts: ["Within an hour", "Three weeks", "Two days", "It is still broken"], a: 0, why: "'resolved it within an hour' şeklinde belirtildi." }
+        { id: "d3l1", q: "How many new words has Deniz learned since Monday?", opts: ["5", "10", "15", "50"], a: 2, why: "'I have already learned fifteen new words' ifadesi geçer." },
+        { id: "d3l2", q: "What did Deniz do yesterday?", opts: ["Wrote an essay", "Watched a short video in English", "Bought a dictionary", "Took a flight"], a: 1, why: "'Yesterday I watched a short video in English' deniyor." }
       ]
     },
     writing: {
       part: 1,
-      title: "Part 1: Peşin Ödeme ile Fiyat Sabitleme Talebi",
-      prompt: "Your internet or logistics supplier announced a price increase starting next month. Write a concise email (50–75 words) asking whether paying 12 months in advance can lock in the current rate."
+      title: "Part 1 (A2 Başlangıç): Öğrendiğin Bir Beceriyi Paylaş",
+      prompt: "Write a short note (45–65 words) to a friend about a new skill or habit you have started recently (for example: cooking, running, or studying English).",
+      modelAnswer: "Hi Emre,\nI have recently started a new habit: walking for 30 minutes every evening after dinner. I began three weeks ago, and I already feel much more energetic and calm. So far, I have walked almost every single day, even when the weather was quite cold. Have you started any new habits recently?\nTake care,\nDeniz",
+      modelTr: "Merhaba Emre, Son zamanlarda yeni bir alışkanlığa başladım: her akşam 30 dakika yürümek. Üç hafta önce başladım ve şimdiden çok daha enerjik hissediyorum. Şimdiye kadar hava soğuk olduğunda bile neredeyse her gün yürüdüm. Sen son zamanlarda yeni bir alışkanlığa başladın mı? Kendine iyi bak, Deniz",
+      guidedSteps: [
+        "1. Başlangıç (Present Perfect): I have recently started a new habit: ...",
+        "2. Ne zaman başladın? (Past Simple): I began [two weeks ago / last month].",
+        "3. Şimdiye kadarki sonuç (Present Perfect): So far, I have ... and I already feel ...",
+        "4. Arkadaşına soru: Have you tried ...? / Take care, [Adın]"
+      ]
     },
     speaking: {
       part: 1,
-      title: "Part 1: Başarılı Bir Proje",
-      prompt: "Describe a recent improvement or project at your workplace or school that saved time or money."
+      title: "Part 1 (A2 Başlangıç): Yeni Bir Alışkanlığın",
+      prompt: "Talk about a good habit or hobby you have started recently. When did you start it and how do you feel?",
+      modelAnswer: "Recently, I started studying English for twenty minutes every day. I began two weeks ago because I want to speak more confidently at work and while traveling. So far, I have learned many useful words and grammar rules. I already feel more motivated because short daily practice is much easier to keep up."
     }
   },
 
   4: {
     day: 4, week: 1, title: "Present Perfect Continuous & Duration (for / since / how long)", category: "Present Perfect vs Past Simple",
     lesson: {
+      overview: "İki farklı 'bugüne kadar süren' zamanı ayıralım: Eylemin <strong>ne kadar süredir devam ettiğini (sürecini)</strong> vurguluyorsak <strong>Present Perfect Continuous (have/has been V-ing)</strong> kullanırız. Eylemin <strong>adet/sonucunu</strong> ('3 mail yazdım, 45 araç çıktı') vurguluyorsak <strong>Present Perfect Simple (have/has V3)</strong> kullanırız.",
       formula: "Süreç Vurgusu: Özne + have/has + been + V-ing  |  Sonuç/Adet Vurgusu: have/has + V3",
+      quickTable: {
+        headers: ["Vurgu", "Yapı", "İpucu", "Örnek"],
+        rows: [
+          ["Süreç (Hâlâ sürüyor)", "have/has been + V-ing", "all morning, for 2 hours, since 9:00", "I have been studying for two hours."],
+          ["Sonuç / Adet", "have/has + V3", "3 emails, 10 pages, twice", "I have written three emails today."],
+          ["Durum Fiili (İstisna)", "have/has + V3", "know, own, like, be", "I have known him for ten years."]
+        ]
+      },
       rules: [
         "Eylemin hâlâ devam ettiğini ve süresini ('all morning, for two hours') vurgulamak için 'have/has been V-ing' kullan.",
         "Adet/miktar verilmişse ('10 reports, 3 times') Continuous değil Simple Perfect ('have written 10 reports') kullan.",
@@ -280,20 +340,38 @@ window.ITEP_DATA.days = {
     },
     writing: {
       part: 2,
-      title: "Part 2: Sürekli Eğitim ve Yapay Zeka",
-      prompt: "With rapid changes in technology, employees must continuously learn new digital skills throughout their careers. Should companies pay for employee training during work hours? Give your opinion (175–225 words)."
+      title: "Part 2 (Rehberli): Sürekli Eğitim ve Yapay Zeka",
+      prompt: "With rapid changes in technology, employees must continuously learn new digital skills throughout their careers. Should companies pay for employee training during work hours? Give your opinion (175–225 words).",
+      modelAnswer: "In today's fast-changing workplace, new software, digital platforms, and artificial intelligence tools appear almost every year. Because of this rapid pace, employees cannot rely only on what they learned at university. In my opinion, companies should definitely pay for employee training during regular work hours.\n\nFirst, well-trained employees work faster, feel more confident, and make far fewer costly mistakes. When a company invests in its team's digital skills, overall productivity increases and customers receive much better service. Second, employees feel genuinely valued and motivated when their employer supports their personal growth. As a result, staff turnover decreases and experienced people stay with the company longer. Third, not every worker can afford expensive courses or find extra time after long shifts and family responsibilities.\n\nOf course, some managers worry about losing productive hours while staff attend workshops. However, dedicating a few hours to structured learning today saves many hours of fixing avoidable errors tomorrow. In conclusion, paid training during work hours is not an extra expense; it is a smart long-term investment that benefits both employees and companies equally.",
+      modelTr: "Günümüzün hızlı değişen iş dünyasında her yıl yeni yazılımlar ortaya çıkıyor. Bence şirketler kesinlikle çalışma saatleri içinde çalışan eğitimlerini karşılamalıdır. İlk olarak, iyi eğitimli çalışanlar daha hızlı çalışır ve daha az hata yapar. İkinci olarak, çalışanlar desteklendiklerini görünce motive olurlar. Sonuç olarak, mesai içi eğitim hem çalışanlar hem şirketler için akıllıca bir yatırımdır.",
+      guidedSteps: [
+        "1. Giriş (Görüşünü söyle): In my opinion, companies should ...",
+        "2. 1. Sebep: First, well-trained employees ...",
+        "3. 2. Sebep: Second, employees feel more motivated because ...",
+        "4. Karşı Görüş + Cevap: Some people worry about ..., however ...",
+        "5. Sonuç: In conclusion, ..."
+      ]
     },
     speaking: {
       part: 2,
       title: "Part 2: Uzun Süreli Odaklanma",
-      prompt: "Is it more productive to work on one big project for several hours straight, or switch between smaller tasks? Explain why."
+      prompt: "Is it more productive to work on one big project for several hours straight, or switch between smaller tasks? Explain why.",
+      modelAnswer: "In my opinion, it is more productive to focus on one big project at a time. When we constantly switch between small tasks and messages, our brain loses focus and takes longer to restart. For example, working deeply for one hour without distractions usually gives better results than three interrupted hours."
     }
   },
 
   5: {
     day: 5, week: 1, title: "Past Perfect & Sequence of Events (Öncelik-Sonralık)", category: "Past Perfect",
     lesson: {
+      overview: "Geçmişte iki farklı olay olduysa, kronolojik sırayı net göstermek için <strong>Past Perfect (had + V3)</strong> kullanırız. Türkçede '-mıştı/-mişti' dediğimiz bu yapı, <strong>daha önce olan olaya</strong> verilir. Sonra olan olay ise normal <strong>Past Simple (V2)</strong> olur.",
       formula: "Önce Olan: Özne + had + V3  |  Sonra Olan: Özne + V2",
+      quickTable: {
+        headers: ["Olay Sırası", "Zaman", "Örnek"],
+        rows: [
+          ["1. Önce Olan", "Past Perfect (had + V3)", "The train had already left..."],
+          ["2. Sonra Olan", "Past Simple (V2)", "...when we reached the station."]
+        ]
+      },
       rules: [
         "Geçmişte iki olaydan hangisi DAHA ÖNCE olduysa ona 'had + V3', sonrakine 'V2' ver.",
         "'By the time + V2' kalıbının ana cümlesi neredeyse daima 'had + V3'tür.",
@@ -312,7 +390,7 @@ window.ITEP_DATA.days = {
     },
     questions: [
       { id: "d5q1", type: "completion", topic: "Past Perfect", q: "By the time the audit team arrived, the plant manager ___ all safety records.", opts: ["organized", "had organized", "has organized", "organizes"], a: 1, whyCorrect: "'By the time + V2' ile daha önce tamamlanan eylem 'had organized' olur.", whyWrong: "'has organized' Present Perfect'tir ve geçmişteki 'arrived' ile bağlanmaz." },
-      { id: "d5q2", type: "error", topic: "Past Perfect", q: "[A] When we [B] had checked the invoice, [C] we noticed that the supplier [D] overcharged us.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "Fatura kontrolünden önce fazla fatura kesilmişti → 'had overcharged' olmalıdır.", whyWrong: "A, B ve C olay sırasına göre düzeltilmelidir; 'overcharged' en önce olan eylemdir." },
+      { id: "d5q2", type: "error", topic: "Past Perfect", q: "[A] When we [B] checked the invoice, [C] we noticed that the supplier [D] overcharged us.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "Fatura kontrolünden daha önce fazla fatura kesilmişti → Past Perfect ('had overcharged') olmalıdır.", whyWrong: "'When we checked' ve 'we noticed' olay sırasına göre Past Simple (V2) olarak doğrudur." },
       { id: "d5q3", type: "completion", topic: "Past Perfect", q: "She felt confident during the presentation because she ___ the slides three times.", opts: ["rehearses", "had rehearsed", "has rehearsed", "rehearsing"], a: 1, whyCorrect: "Geçmişteki özgüvenin ('felt') sebebi ondan önceki prova ('had rehearsed').", whyWrong: "Diğer şıklar geçmiş öncesi anlamını vermez." },
       { id: "d5q4", type: "completion", topic: "Past Perfect", q: "Hardly ___ the warehouse doors when the delivery convoy pulled in.", opts: ["we opened", "had we opened", "have we opened", "we had opened"], a: 1, whyCorrect: "'Hardly' cümle başında devrik Past Perfect ister: 'Hardly had we opened... when...'", whyWrong: "Düz sıralı veya Present şıklar yanlıştır." },
       { id: "d5q5", type: "error", topic: "Past Perfect", q: "[A] After the storm [B] damaged the roof, [C] we realized we [D] didn't renew the insurance.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "Fırtına ve fark etmeden önce sigorta yenilenmemişti → 'hadn't renewed'.", whyWrong: "A, B ve C doğrudur." },
@@ -345,20 +423,38 @@ window.ITEP_DATA.days = {
     },
     writing: {
       part: 1,
-      title: "Part 1: Kök Neden ve Çözüm Özeti",
-      prompt: "A weekly delivery arrived late yesterday because of an incorrect address in the system. Write a short email (50–75 words) to your client apologizing and explaining how you fixed the root cause."
+      title: "Part 1 (Rehberli): Gecikme Özrü ve Çözüm Notu",
+      prompt: "A weekly delivery arrived late yesterday because of an incorrect address in the system. Write a short email (50–75 words) to your client apologizing and explaining how you fixed the root cause.",
+      modelAnswer: "Dear Client,\nI am writing to sincerely apologize for yesterday's late delivery. Unfortunately, an incorrect address had been entered in our system before the truck departed from the depot. We have already updated your correct address, verified the file, and checked all future orders. This issue will not happen again. Thank you for your patience and understanding.\nBest regards,\nDeniz",
+      modelTr: "Sayın Müşteri, Dünkü geciken teslimat için özür dilerim. Maalesef araç çıkmadan önce sistemimize yanlış bir adres girilmişti. Doğru adresinizi şimdiden güncelledik ve gelecek tüm siparişleri kontrol ettik. Bu sorun tekrar yaşanmayacaktır. Sabrınız için teşekkürler.",
+      guidedSteps: [
+        "1. Özür: I am writing to apologize for ...",
+        "2. Sebep (Past Perfect): Before the truck departed, an incorrect address had ...",
+        "3. Çözüm (Present Perfect): We have already updated ...",
+        "4. Kapanış: Thank you for your patience. / Best regards,"
+      ]
     },
     speaking: {
       part: 1,
       title: "Part 1: Geçmişteki Bir Ders",
-      prompt: "Talk about a mistake or delay you experienced in the past and what you learned from it."
+      prompt: "Talk about a mistake or delay you experienced in the past and what you learned from it.",
+      modelAnswer: "Last year, I sent an important report before checking the final numbers carefully. As a result, my manager asked me to correct it, and we lost two hours. After that day, I started using a short checklist before pressing send. That small habit has prevented many similar mistakes since then."
     }
   },
 
   6: {
     day: 6, week: 1, title: "Future Forms (will / going to / Future Continuous / Future Perfect)", category: "Future Forms",
     lesson: {
+      overview: "Gelecek zaman sadece 'will' değildir! <strong>Planlanmış karar</strong> için <em>be going to</em>, gelecekte belirli bir anda <strong>yapılıyor olacak</strong> iş için <em>will be + V-ing</em>, gelecekte belirli bir tarihe kadar <strong>bitmiş olacak</strong> iş için <em>will have + V3</em> kullanırız. Ayrıca 'when, before, as soon as, until' bağlaçlarının içinde ASLA 'will' gelmez.",
       formula: "Plan: going to V1  |  Gelecekte Süren: will be V-ing  |  Gelecekte Bitmiş: will have V3",
+      quickTable: {
+        headers: ["Durum", "Yapı", "İpucu", "Örnek"],
+        rows: [
+          ["Önceden Plan / Kanıt", "am/is/are going to V1", "already booked, dark clouds", "It is going to rain."],
+          ["Gelecekte Süren", "will be + V-ing", "this time tomorrow, at 10 AM", "I will be flying tomorrow."],
+          ["Gelecekte Bitmiş", "will have + V3", "by Friday, by 2028", "We will have finished by Friday."]
+        ]
+      },
       rules: [
         "'By + Gelecek Zaman (by 2028, by Friday)' varsa Future Perfect (will have + V3) kullan.",
         "'When, before, after, until, as soon as' bağlaçlarının içinde ASLA 'will' kullanma; Present Simple (V1) kullan.",
@@ -410,13 +506,22 @@ window.ITEP_DATA.days = {
     },
     writing: {
       part: 2,
-      title: "Part 2: Geleceğin Ulaşım ve Şehir Planlaması",
-      prompt: "In the next decade, cities will restrict older fuel vehicles to reduce air pollution. Do you think public charging infrastructure is ready for this shift? Give reasons and examples (175–225 words)."
+      title: "Part 2 (Rehberli): Geleceğin Ulaşım ve Şehir Planlaması",
+      prompt: "In the next decade, cities will restrict older fuel vehicles to reduce air pollution. Do you think public charging infrastructure is ready for this shift? Give reasons and examples (175–225 words).",
+      modelAnswer: "Over the next ten years, many big cities plan to limit older petrol and diesel cars in order to reduce air pollution and improve public health. Although this is certainly an important environmental goal, I do not believe public charging infrastructure is completely ready for such a rapid shift yet.\n\nFirst, there are still not enough fast charging stations in many residential neighborhoods, especially outside central business districts. Drivers who live in apartment buildings without private garages cannot easily charge their vehicles overnight. Second, during busy holiday weekends and summer travel periods, long lines already form at major highway charging points, which makes longer trips stressful and unpredictable. Third, modern electric cars remain expensive for many middle-income families who depend on older cars for daily commuting.\n\nHowever, governments and private energy companies are investing heavily in new stations every single month. By 2030, charging will probably be much faster, cheaper, and more widely available. In conclusion, restricting older fuel vehicles is a positive long-term vision, but cities must expand reliable charging networks and support affordable options before enforcing strict bans.",
+      modelTr: "Birçok büyük şehir havayı temiz tutmak için önümüzdeki 10 yılda eski yakıtlı araçları sınırlandırmayı planlıyor. Bu iyi bir hedef olsa da bence halka açık şarj istasyonları henüz tamamen hazır değil. İlk olarak birçok mahallede yeterli hızlı şarj yok. İkinci olarak tatillerde otoyollarda kuyruk oluşuyor. Sonuç olarak fikir harika ama yasaklardan önce daha fazla şarj istasyonu kurulmalı.",
+      guidedSteps: [
+        "1. Giriş: Although reducing pollution is a good goal, I think ...",
+        "2. 1. Neden: First, there are not enough ...",
+        "3. 2. Neden: Second, during busy days ...",
+        "4. Sonuç: In conclusion, cities must ... before ..."
+      ]
     },
     speaking: {
       part: 2,
       title: "Part 2: 2027–2028 Hedeflerin",
-      prompt: "What major career or personal milestone do you hope you will have achieved two years from now, and what steps are you taking?"
+      prompt: "What major career or personal milestone do you hope you will have achieved two years from now, and what steps are you taking?",
+      modelAnswer: "Two years from now, I hope I will have reached a solid B2 or C1 level in English. I also want to take on more international responsibilities in my career. To reach this goal, I am studying consistently every day, practicing listening on my commute, and writing short English responses regularly."
     }
   },
 
@@ -427,7 +532,19 @@ window.ITEP_DATA.days = {
       brief: "Almanya'daki büyük bir içecek üreticisine giden 4 TIR'lık cam şişe sevkiyatı Kapıkule sınırında evrak uyuşmazlığı nedeniyle durduruldu. Müşteri hattı yarın sabah 09:00'da durma riskiyle karşı karşıya. Şimdi sırasıyla krizi dinle, raporu oku, acil e-posta yaz ve yönetime 60 sn sözlü özet geç!"
     },
     lesson: {
+      overview: "İlk haftanın büyük tekrarı! Bu günde Present, Past, Present Perfect, Past Perfect ve Future zamanlarının hepsini tek bir karma senaryoda birlikte kullanacağız. Panik yok: Önce her cümledeki zaman ipucunu ('every day, yesterday, since, by the time, as soon as') yakala, sonra doğru fiil kalıbını seç.",
       formula: "Boss Fight 1: 1. Hafta Zamanları + Kriz İletişimi",
+      quickTable: {
+        headers: ["İpucu Kelime", "Doğru Zaman", "Hızlı Örnek"],
+        rows: [
+          ["every day / usually", "Present Simple (V1/V-s)", "She checks emails daily."],
+          ["now / right now", "Present Continuous (am/is/are V-ing)", "He is calling the client."],
+          ["yesterday / ago / in 2023", "Past Simple (V2)", "They shipped it yesterday."],
+          ["since / for / already / yet", "Present Perfect (have/has V3)", "We have sent the invoice."],
+          ["by the time + V2", "Past Perfect (had V3)", "The gate had closed."],
+          ["by tomorrow / by 2028", "Future Perfect (will have V3)", "It will have arrived by 9 AM."]
+        ]
+      },
       rules: [
         "15 soruluk Hafta 1 Karma Testini çözerek zaman zarfı ve fiil çekimi reflekslerini ölç.",
         "Reading & Listening sekmesinde gümrük krizini analiz et.",
@@ -481,13 +598,21 @@ window.ITEP_DATA.days = {
     },
     writing: {
       part: 1,
-      title: "Boss Fight Writing (Part 1): Müşteriye Acil Kriz Maili",
-      prompt: "Write an urgent, reassuring email (50–75 words) to the Munich plant manager explaining why the 4 trucks were briefly delayed at customs and confirming the corrected arrival time before 9:00 AM."
+      title: "Boss Fight Writing (Part 1 - Rehberli): Müşteriye Acil Kriz Maili",
+      prompt: "Write an urgent, reassuring email (50–75 words) to the Munich plant manager explaining why the 4 trucks were briefly delayed at customs and confirming the corrected arrival time before 9:00 AM.",
+      modelAnswer: "Dear Manager,\nI am writing to update you on our four trucks. They were briefly delayed at customs because two extra sample pallets had been loaded without updating the list. We have already sent the corrected invoice, and customs is clearing the trucks tonight. They will arrive at your plant before 9:00 AM tomorrow.\nBest regards,\nDeniz",
+      modelTr: "Sayın Müdür, Dört tırımız hakkında bilgi vermek istiyorum. Listeyi güncellemeden iki ekstra numune paleti yüklendiği için gümrükte kısa bir gecikme yaşandı. Düzeltilmiş faturayı şimdiden gönderdik ve gümrük bu gece araçları serbest bırakıyor. Yarın sabah 09:00'dan önce fabrikanıza ulaşacaklar.",
+      guidedSteps: [
+        "1. Güncelleme: I am writing to update you on ...",
+        "2. Kısa Neden: They were delayed because ...",
+        "3. Çözüm & Varış: We have already sent ..., and they will arrive before 9:00 AM."
+      ]
     },
     speaking: {
       part: 2,
       title: "Boss Fight Speaking (60 sn): Yönetime Sözlü Kriz Özeti",
-      prompt: "Give a 60-second executive summary explaining the Kapikule customs hold: what happened, the root cause, and the actions you took to protect the client's 9:00 AM production."
+      prompt: "Give a 60-second executive summary explaining the Kapikule customs hold: what happened, the root cause, and the actions you took to protect the client's 9:00 AM production.",
+      modelAnswer: "Good afternoon. Yesterday afternoon, four export trucks carrying 84,000 glass bottles were held at Kapikule Customs because the packing list did not match the physical pallet count. Our investigation showed that Bay 2 had loaded two extra sample pallets without updating the manifest. We immediately issued a corrected proforma invoice at 16:00 and arranged priority border inspection. Customs is clearing the trucks tonight, and they will arrive in Munich before 9:00 AM tomorrow."
     }
   }
 };

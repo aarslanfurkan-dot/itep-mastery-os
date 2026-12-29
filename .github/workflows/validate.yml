@@ -1,0 +1,29 @@
+name: Validate & Build Offline HTML
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Validate 42-day curriculum data
+        run: node scripts/validate-data.js
+
+      - name: Build single-file offline HTML
+        run: node scripts/build-singlefile.js
+
+      - name: Verify offline artifact exists and is non-empty
+        run: |
+          test -s dist/itep-mastery-offline.html
+          ls -lh dist/itep-mastery-offline.html

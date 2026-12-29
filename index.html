@@ -5,8 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#0b1120" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230b1120'/%3E%3Cpath d='M32 42h64v12H32zm0 22h48v12H32zm0 22h32v12H32z' fill='%2338bdf8'/%3E%3Ccircle cx='88' cy='92' r='10' fill='%2322c55e'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230b1120'/%3E%3Cpath d='M32 42h64v12H32zm0 22h48v12H32zm0 22h32v12H32z' fill='%2338bdf8'/%3E%3Ccircle cx='88' cy='92' r='10' fill='%2322c55e'/%3E%3C/svg%3E" />
   <script>
     if (location.protocol !== "file:") {
       var m = document.createElement("link");
@@ -14,21 +17,41 @@
       document.head.appendChild(m);
     }
   </script>
-  <title>iTEP Mastery OS — 6 Haftalık C1 Hazırlık</title>
+  <title>iTEP Mastery OS — A1→B2→C1 Hazırlık</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Optional Local PIN Overlay -->
-  <div id="pinOverlay" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+  <noscript>
+    <div style="padding:20px; background:#7f1d1d; color:#fff; font-family:sans-serif;">
+      iTEP Mastery OS'un çalışması için tarayıcınızda JavaScript açık olmalıdır.
+    </div>
+  </noscript>
+
+  <!-- Optional Local Privacy PIN Overlay -->
+  <div id="pinOverlay" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pinModalTitle">
     <div class="modal-card pin-card">
-      <div class="icon-badge">
+      <div class="icon-badge" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
       </div>
-      <h2>Yerel PIN Kilidi</h2>
-      <p class="muted">Devam etmek için 4 haneli PIN kodunu girin.</p>
-      <input id="pinInput" type="password" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off" />
-      <div id="pinError" class="error-text"></div>
-      <button id="pinUnlockBtn" class="btn primary full">Kilidi Aç</button>
+      <h2 id="pinModalTitle">Gizlilik Ekranı (Yerel PIN)</h2>
+      <p class="muted">Devam etmek için 4 haneli yerel PIN kodunu girin.</p>
+      <label class="sr-only" for="pinInput">4 haneli PIN kodu</label>
+      <input id="pinInput" type="password" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off" aria-label="4 haneli PIN kodu" />
+      <div id="pinError" class="error-text" aria-live="polite"></div>
+      <button type="button" id="pinUnlockBtn" class="btn primary full">Kilidi Aç</button>
+    </div>
+  </div>
+
+  <!-- URL #sync= Import Confirmation Modal -->
+  <div id="urlSyncModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="urlSyncTitle">
+    <div class="modal-card">
+      <h2 id="urlSyncTitle">İlerleme Aktarımı Bulundu</h2>
+      <p class="muted">QR / bağlantı üzerinden bir Sync verisi geldi. Bu cihazdaki ilerlemeni bununla güncellemek ister misin?</p>
+      <div id="urlSyncStatus" class="error-text" aria-live="polite"></div>
+      <div class="btn-row mt-lg">
+        <button type="button" id="urlSyncConfirmBtn" class="btn ok">Evet, İlerlemeyi Yükle</button>
+        <button type="button" id="urlSyncCancelBtn" class="btn secondary">Vazgeç</button>
+      </div>
     </div>
   </div>
 
@@ -42,41 +65,49 @@
       </svg>
       <div>
         <div class="brand-title">iTEP Mastery OS</div>
-        <div class="brand-sub">C1 / Band 5.0+ • Lojistik &amp; Akademik</div>
+        <div class="brand-sub">Hedef: 3.5 Baraj / 4.0+ B2 • Günlük &amp; Karma</div>
       </div>
     </div>
 
-    <div class="top-actions">
-      <button id="navDashBtn" class="btn ghost active" data-view="dashboard">Panel</button>
-      <button id="navDayBtn" class="btn ghost" data-view="lesson">Günlük Kamp</button>
-      <button id="navMistakesBtn" class="btn ghost" data-view="mistakes">
+    <nav class="top-actions" aria-label="Ana menü">
+      <button type="button" id="navDashBtn" class="btn ghost active" data-view="dashboard">Panel</button>
+      <button type="button" id="navDayBtn" class="btn ghost" data-view="lesson">Günlük Kamp</button>
+      <button type="button" id="navLadderBtn" class="btn ghost" data-view="ladder">Writing Merdiveni</button>
+      <button type="button" id="navMistakesBtn" class="btn ghost" data-view="mistakes">
         Hata Defteri <span id="mistakeBadge" class="badge">0</span>
       </button>
-      <button id="silentOfficeBtn" class="btn ghost" title="Kurumsal Sessiz Ofis Modu">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+      <button type="button" id="silentOfficeBtn" class="btn ghost" title="Kurumsal Sessiz Ofis Modu" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
         <span class="hide-sm">Sessiz Ofis</span>
       </button>
-      <button id="syncModalBtn" class="btn secondary">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
-        <span>Sync / Yedek</span>
+      <button type="button" id="syncModalBtn" class="btn secondary">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+        <span>Sync / QR</span>
       </button>
-      <button id="themeToggleBtn" class="btn ghost" aria-label="Tema Değiştir">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      <button type="button" id="themeToggleBtn" class="btn ghost" aria-label="Tema Değiştir" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
       </button>
-    </div>
+    </nav>
   </header>
 
   <main class="container">
+    <div id="offlineFileBanner" class="trap-box hidden">
+      <strong>Offline Dosya Modu Algılandı:</strong> Kurumsal firewall uyumu için <em>Sessiz Ofis Modu</em> varsayılan olarak açıldı (üst menüden değiştirebilirsin).
+    </div>
+
     <!-- DASHBOARD VIEW -->
     <section id="view-dashboard" class="view active">
+      <h1 class="sr-only">iTEP Mastery OS Çalışma Paneli</h1>
+      <div id="commuteQueueBanner"></div>
+
       <div class="dash-hero">
         <div class="card stat-card">
           <div class="stat-label">Hedef Sınav Geri Sayımı</div>
           <div class="countdown-row">
-            <span id="daysLeftNum" class="big-num">70</span>
+            <span id="daysLeftNum" class="big-num">—</span>
             <span class="muted">gün kaldı</span>
           </div>
-          <label class="inline-field">
+          <label class="inline-field" for="examDateInput">
             <span>Sınav Tarihi:</span>
             <input id="examDateInput" type="date" />
           </label>
@@ -85,29 +116,35 @@
         <div class="card stat-card">
           <div class="stat-label">Tahmini iTEP Bandı</div>
           <div class="countdown-row">
-            <span id="estBandNum" class="big-num ok-text">3.5</span>
-            <span class="muted">/ 6.0 (Hedef: 5.0+)</span>
+            <span id="estBandNum" class="big-num ok-text">—</span>
+            <span id="bandTargetLabel" class="muted">/ 6.0 (Baraj: 3.5 • Güvenli: 4.0+ B2)</span>
           </div>
-          <div id="estCefrText" class="pill-tag">Mevcut Tahmin: B1+ • İlerleme: %0</div>
+          <div class="btn-row" style="margin-top:4px;">
+            <span id="estCefrText" class="pill-tag">Seviye: — • İlerleme: %0</span>
+            <span id="streakBadge" class="streak-pill">🔥 0 gün seri</span>
+          </div>
+          <div class="target-toggle" role="group" aria-label="Hedef seviye seçimi">
+            <button type="button" class="target-btn active" data-goal="b2" aria-pressed="true">B2 (3.5/4.0+)</button>
+            <button type="button" class="target-btn" data-goal="c1" aria-pressed="false">C1 (5.0+ İleri)</button>
+          </div>
         </div>
 
         <div class="card stat-card">
           <div class="stat-label">Bugün Kaç Dakikan Var?</div>
-          <div class="energy-pills" id="energySelector">
-            <button class="energy-btn" data-mode="10">10 dk<small>Mola</small></button>
-            <button class="energy-btn active" data-mode="25">25 dk<small>Sprint</small></button>
-            <button class="energy-btn" data-mode="45">45 dk<small>Kamp</small></button>
+          <div class="energy-pills" id="energySelector" role="group" aria-label="Günlük çalışma süresi">
+            <button type="button" class="energy-btn" data-mode="10" aria-pressed="false">10 dk<small>Mola</small></button>
+            <button type="button" class="energy-btn active" data-mode="25" aria-pressed="true">25 dk<small>Sprint</small></button>
+            <button type="button" class="energy-btn" data-mode="45" aria-pressed="false">45 dk<small>Kamp</small></button>
           </div>
-          <div id="energyHint" class="muted small-note">Özet + 8 Soru + 5 Kelime + Lab + Aktif Üretim</div>
+          <div id="energyHint" class="muted small-note">25 dk Sprint: Tüm Sorular + Kelime + Reading/Listening</div>
         </div>
       </div>
 
       <div class="dash-grid">
-        <!-- Daily Checklist + Weak Point QC -->
         <div class="card">
           <div class="card-head">
             <h2>Bugünkü Görev Akışı — <span id="activeDayBadge">Gün 1</span></h2>
-            <button id="goTodayBtn" class="btn primary sm">Bugüne Git →</button>
+            <button type="button" id="goTodayBtn" class="btn primary sm">Bugüne Git →</button>
           </div>
           <div id="dailyChecklist" class="checklist"></div>
 
@@ -115,17 +152,15 @@
           <div id="qcBars" class="qc-bars"></div>
         </div>
 
-        <!-- 5-Skill SVG Radar -->
         <div class="card">
           <div class="card-head">
             <h2>5 Beceri Radarı</h2>
-            <span class="muted small-note">Ağırlık: %60 Grammar/Writing</span>
+            <span class="muted small-note">Eşit Ağırlık: %20 × 5 (Resmi iTEP)</span>
           </div>
           <div id="radarContainer" class="radar-wrap"></div>
         </div>
       </div>
 
-      <!-- 42-Day Roadmap -->
       <div class="card mt-lg">
         <div class="card-head">
           <h2>6 Haftalık (42 Günlük) Müfredat Haritası</h2>
@@ -140,24 +175,31 @@
       <div class="lesson-header card">
         <div>
           <div id="lessonWeekLabel" class="pill-tag">1. Hafta</div>
-          <h1 id="lessonTitle">Gün 1: Present Simple vs. Continuous</h1>
+          <h1 id="lessonTitle">Gün 1</h1>
         </div>
         <div class="lesson-nav">
-          <button id="prevDayBtn" class="btn secondary sm">← Önceki Gün</button>
-          <button id="completeDayBtn" class="btn ok sm">Günü Tamamla ✓</button>
-          <button id="nextDayBtn" class="btn secondary sm">Sonraki Gün →</button>
+          <button type="button" id="prevDayBtn" class="btn secondary sm">← Önceki Gün</button>
+          <button type="button" id="completeDayBtn" class="btn ok sm">Günü Tamamla ✓</button>
+          <button type="button" id="nextDayBtn" class="btn secondary sm">Sonraki Gün →</button>
         </div>
       </div>
 
-      <div class="step-tabs" id="dayStepTabs">
-        <button class="step-tab active" data-step="summary">1. Konu Özeti</button>
-        <button class="step-tab" data-step="drill">2. Gerekçeli Sorular</button>
-        <button class="step-tab" data-step="vocab">3. 5 Altın Kelime</button>
-        <button class="step-tab" data-step="lab">4. Reading &amp; Listening</button>
-        <button class="step-tab" data-step="studio">5. Writing &amp; Speaking</button>
+      <div id="mockTimerBar" class="card mock-timer-bar hidden"></div>
+
+      <div class="step-tabs" id="dayStepTabs" role="tablist" aria-label="Günlük çalışma adımları">
+        <button type="button" class="step-tab active" role="tab" aria-selected="true" data-step="summary">1. Konu Özeti</button>
+        <button type="button" class="step-tab" role="tab" aria-selected="false" data-step="drill">2. Gerekçeli Sorular</button>
+        <button type="button" class="step-tab" role="tab" aria-selected="false" data-step="vocab">3. 5 Altın Kelime</button>
+        <button type="button" class="step-tab" role="tab" aria-selected="false" data-step="lab">4. Reading &amp; Listening</button>
+        <button type="button" class="step-tab" role="tab" aria-selected="false" data-step="studio">5. Writing &amp; Speaking</button>
       </div>
 
       <div id="dayStepContent" class="step-content"></div>
+    </section>
+
+    <!-- WRITING LADDER VIEW (A1 -> B2) -->
+    <section id="view-ladder" class="view">
+      <div id="ladderContent"></div>
     </section>
 
     <!-- MISTAKE BOOK VIEW -->
@@ -165,65 +207,87 @@
       <div class="card">
         <div class="card-head">
           <div>
-            <h2>Kök Neden Hata Defteri</h2>
-            <p class="muted">Yanlış yaptığın her soru buraya düşer. Üst üste <strong>2 kez doğru</strong> çözdüğünde otomatik silinir.</p>
+            <h1>Kök Neden Hata Defteri</h1>
+            <p class="muted">Yanlış yaptığın her soru buraya düşer. En az <strong>24 saat arayla</strong> üst üste 2 kez doğru çözdüğünde otomatik silinir.</p>
           </div>
-          <button id="startMistakeQuizBtn" class="btn primary">Sadece Hatalarımı Çöz</button>
+          <button type="button" id="startMistakeQuizBtn" class="btn primary">Sadece Hatalarımı Çöz</button>
         </div>
         <div id="mistakeList"></div>
       </div>
     </section>
   </main>
 
-  <!-- Sync & Backup Modal -->
-  <div id="syncModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+  <!-- Sync, QR & Privacy PIN Modal -->
+  <div id="syncModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="syncModalTitle">
     <div class="modal-card">
       <div class="card-head">
-        <h2>Cihazlar Arası Aktarım (Sync) &amp; Yedek</h2>
-        <button id="closeSyncBtn" class="btn ghost sm">✕</button>
+        <h2 id="syncModalTitle">Cihazlar Arası Aktarım (Sync / QR) &amp; Yedek</h2>
+        <button type="button" id="closeSyncBtn" class="btn ghost sm" aria-label="Kapat">✕</button>
       </div>
-      <p class="muted">Sunucusuz aktarım: Verin sadece tarayıcında kalır. Telefon ve bilgisayar arasında taşımak için Sync Kodunu kopyala.</p>
+      <p class="muted">Sunucusuz aktarım: Verin sadece tarayıcında kalır. Telefon, tablet ve şirket PC'si arasında QR veya Sync koduyla taşıyabilirsin.</p>
 
-      <div class="sync-block">
-        <h3>1. Kısa Sync Kodu (Base64)</h3>
+      <div class="sync-tabs" role="tablist" aria-label="Aktarım yöntemleri">
+        <button type="button" class="sync-tab active" role="tab" aria-selected="true" data-sync-tab="code">Sync Kodu</button>
+        <button type="button" class="sync-tab" role="tab" aria-selected="false" data-sync-tab="qr">Telefona Aktar (QR Göster)</button>
+      </div>
+
+      <div id="syncTabCode" class="sync-block">
+        <h3>1. Sıkıştırılmış Sync Kodu (gzip / Base64url)</h3>
         <div class="btn-row">
-          <button id="copySyncCodeBtn" class="btn primary sm">Sync Kodunu Kopyala</button>
-          <button id="applySyncCodeBtn" class="btn ok sm">Kodu Yükle</button>
+          <button type="button" id="copySyncCodeBtn" class="btn primary sm">Sync Kodunu Kopyala</button>
+          <button type="button" id="applySyncCodeBtn" class="btn ok sm">Kodu Yükle</button>
         </div>
-        <textarea id="syncCodeArea" rows="3" placeholder="Başka cihazdan kopyaladığın Sync kodunu buraya yapıştır..."></textarea>
-        <div id="syncStatus" class="muted small-note"></div>
+        <label class="sr-only" for="syncCodeArea">Sync kodu alanı</label>
+        <textarea id="syncCodeArea" rows="3" aria-label="Sync kodu alanı" placeholder="Başka cihazdan kopyaladığın Sync kodunu buraya yapıştır..."></textarea>
+        <div id="syncStatus" class="muted small-note" aria-live="polite"></div>
+      </div>
+
+      <div id="syncTabQr" class="sync-block hidden">
+        <h3>1. Yerel QR Kod (Sıfır Ağ / Telefon Kamerasıyla Tara)</h3>
+        <label class="inline-field" style="margin-bottom:8px;">
+          <input type="checkbox" id="qrLiteCheck" />
+          <span>Hafif Sync (Yazı geçmişi hariç — daha hızlı QR)</span>
+        </label>
+        <div id="qrSvgContainer" class="qr-box"></div>
+        <div id="qrMetaText" class="muted small-note"></div>
       </div>
 
       <div class="sync-block">
         <h3>2. JSON Dosya Yedeği</h3>
         <div class="btn-row">
-          <button id="exportJsonBtn" class="btn secondary sm">Yedeği İndir (JSON)</button>
-          <label class="btn secondary sm file-label">
+          <button type="button" id="exportJsonBtn" class="btn secondary sm">Yedeği İndir (JSON)</button>
+          <label class="btn secondary sm file-label" for="importJsonInput">
             Yedek Yükle (JSON)
-            <input id="importJsonInput" type="file" accept=".json,application/json" hidden />
+            <input id="importJsonInput" type="file" accept=".json,application/json" class="sr-only" />
           </label>
         </div>
       </div>
 
       <div class="sync-block">
-        <h3>3. Kurumsal Güvenlik: Yerel 4 Haneli PIN</h3>
+        <h3>3. Gizlilik Ekranı (Yerel 4 Haneli PIN)</h3>
         <div class="btn-row">
-          <input id="newPinInput" type="password" inputmode="numeric" maxlength="4" placeholder="4 haneli PIN (boş = kapalı)" style="max-width:210px;" />
-          <button id="savePinBtn" class="btn secondary sm">PIN Kaydet</button>
+          <label class="sr-only" for="newPinInput">Yeni 4 haneli PIN</label>
+          <input id="newPinInput" type="password" inputmode="numeric" maxlength="4" placeholder="4 haneli PIN (boş = kapalı)" class="pin-input-inline" aria-label="Yeni 4 haneli PIN" />
+          <button type="button" id="savePinBtn" class="btn secondary sm">PIN Kaydet</button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Zero-Fetch / file:// Compatible Data Scripts -->
+  <!-- Zero-Fetch / file:// Compatible Data & App Scripts -->
   <script src="data/week1.js"></script>
   <script src="data/week2.js"></script>
   <script src="data/week3.js"></script>
   <script src="data/week4.js"></script>
   <script src="data/week5.js"></script>
   <script src="data/week6.js"></script>
+  <script src="js/qr.js"></script>
   <script src="js/state.js"></script>
   <script src="js/speech.js"></script>
+  <script src="js/ui-helpers.js"></script>
+  <script src="js/ladder.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/lesson.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

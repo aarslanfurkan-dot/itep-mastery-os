@@ -27,7 +27,7 @@ Object.assign(window.ITEP_DATA.days, {
       { id: "d29q2", type: "completion", topic: "Articles & Quantifiers", q: "Completing this 6-week plan requires ___ hour of focused review on weekends.", opts: ["a", "an", "many", "few"], a: 1, whyCorrect: "'hour' sessiz 'h' ile yazılır, /auər/ sesli sesiyle okunur → 'an hour'.", whyWrong: "'a' sesli okunuş önüne gelmez." },
       { id: "d29q3", type: "error", topic: "Articles & Quantifiers", q: "[A] The consultant shared [B] an useful [C] piece of advice [D] about EU tariffs.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'useful' /y/ ünsüz sesiyle okunur → 'a useful'.", whyWrong: "'piece of advice' doğru kullanımdır." },
       { id: "d29q4", type: "completion", topic: "Articles & Quantifiers", q: "We have very ___ time before the gate closes, so hurry up!", opts: ["few", "a few", "little", "a little"], a: 2, whyCorrect: "'time' sayılamaz + olumsuz vurgu ('neredeyse hiç yok') → 'little'.", whyWrong: "'few' sayılabilen içindir; 'a little' olumlu vurgu taşır." },
-      { id: "d29q5", type: "error", topic: "Articles & Quantifiers", q: "[A] How many [B] informations do we [C] need to enter [D] into SAP?", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'information' sayılamaz; 'How much information' olmalıdır.", whyWrong: "C ve D doğrudur." },
+      { id: "d29q5", type: "error", topic: "Articles & Quantifiers", q: "[A] How much [B] informations do we [C] need to enter [D] into SAP?", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'information' sayılamayan isimdir; '-s' takısı almaz → 'information'.", whyWrong: "'How much', 'need to enter' ve 'into SAP' doğrudur." },
       { id: "d29q6", type: "completion", topic: "Articles & Quantifiers", q: "___ inflation affects both household budgets and corporate freight contracts.", opts: ["A", "An", "The", "(Zero article)"], a: 3, whyCorrect: "Genel soyut kavram ('Inflation') artikel almaz → Zero article.", whyWrong: "Belirli bir dönemin enflasyonu ('The inflation of 2026') denmedikçe 'The' gelmez." },
       { id: "d29q7", type: "completion", topic: "Articles & Quantifiers", q: "Fortunately, ___ colleagues volunteered to help with the weekend stock count.", opts: ["little", "few", "a few", "much"], a: 2, whyCorrect: "'Fortunately' (neyse ki) olumlu vurgu + sayılabilen 'colleagues' → 'a few'.", whyWrong: "'few' neredeyse kimse gönüllü olmadı anlamı verir." },
       { id: "d29q8", type: "error", topic: "Articles & Quantifiers", q: "[A] We made [B] a rapid progress [C] on our boutique [D] website redesign.", opts: ["A", "B", "C", "D"], a: 1, whyCorrect: "'progress' sayılamaz, 'a' almaz → 'rapid progress'.", whyWrong: "A, C ve D doğrudur." }
@@ -58,12 +58,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Ekipman Talebi Notu",
-      prompt: "Write a brief email (50–75 words) to Procurement requesting new warehouse equipment and a few safety vests using remaining quarterly budget."
+      prompt: "Write a brief email (50–75 words) to Procurement requesting new warehouse equipment and a few safety vests using remaining quarterly budget.",
+      modelAnswer: "Hi Procurement Team,\n\nI am writing to request approval for new warehouse equipment using the remaining quarterly budget. Specifically, we need two handheld barcode scanners and a few high-visibility safety vests for our new shift staff. This small purchase will improve daily loading speed and maintain full compliance during inspections. Please let me know the next steps.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Satın Alma Ekibi, Çeyreklik bütçenin kalan kısmıyla 2 el terminali ve birkaç reflektörlü güvenlik yeleği talebinde bulunuyorum. Bu alım yükleme hızını ve denetim uyumluluğunu artıracaktır.",
+      guidedSteps: ["1. Talep: I am writing to request ...","2. İçerik (uncountable equipment / a few): new equipment and a few ...","3. Fayda: This purchase will improve ..."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Bilgi Kirliliği",
-      prompt: "Do you think having too much information online makes decisions easier or harder? Give a brief example."
+      prompt: "Do you think having too much information online makes decisions easier or harder? Give a brief example.",
+      modelAnswer: "In my opinion, having too much information online often makes decisions harder instead of easier. For example, when I tried buying a simple laptop last year, I spent hours reading dozens of conflicting reviews and became completely confused. Usually, checking two or three trusted sources is far more helpful than scrolling endlessly."
     }
   },
 
@@ -124,12 +128,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Toplantı Özeti (Meeting Minutes)",
-      prompt: "Write a 50–75 word post-meeting email to your team summarizing two commitments made by your carrier during today's call using reporting verbs (assured, agreed, reminded)."
+      prompt: "Write a 50–75 word post-meeting email to your team summarizing two commitments made by your carrier during today's call using reporting verbs (assured, agreed, reminded).",
+      modelAnswer: "Hi Team,\n\nFollowing today's review call with our regional carrier, I wanted to share two key commitments. First, the operations lead assured us that all morning trucks will arrive before 8:30 AM starting Monday. Second, they agreed to send automated delay alerts whenever traffic exceeds thirty minutes. They also reminded us to finalize Friday lists by 4:00 PM.\n\nBest,\nDeniz",
+      modelTr: "Merhaba Ekip, Bugünkü toplantıdan iki taahhüdü paylaşıyorum: Pazartesi'den itibaren tüm sabah araçlarının 08:30 öncesi geleceğini garanti ettiler ve 30 dakikayı aşan gecikmelerde otomatik bildirim göndermeyi kabul ettiler.",
+      guidedSteps: ["1. Giriş: Following today's call, ...","2. assured us that / agreed to / reminded us to kullan.","3. Kısa kapanış."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Aldığın İyi Bir Tavsiye",
-      prompt: "Talk about a useful piece of advice a mentor, manager, or family member once gave you."
+      prompt: "Talk about a useful piece of advice a mentor, manager, or family member once gave you.",
+      modelAnswer: "A useful piece of advice my manager once gave me was: 'Always communicate bad news early and bring one possible solution.' Earlier in my career, I tried to fix delays quietly by myself. Now I inform stakeholders quickly, explain the facts clearly, and offer a practical backup plan. That habit has built tremendous trust."
     }
   },
 
@@ -190,12 +198,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1 Masterclass Pratiği (5 dk • 50–75 kelime)",
-      prompt: "You booked a hotel room in Izmir for Tuesday night, but your flight was moved to an earlier hour. Write a polite email (50–75 words) asking about early check-in and luggage storage."
+      prompt: "You booked a hotel room in Izmir for Tuesday night, but your flight was moved to an earlier hour. Write a polite email (50–75 words) asking about early check-in and luggage storage.",
+      modelAnswer: "Dear Front Desk Team,\n\nI have a confirmed reservation at your Izmir hotel for Tuesday night under the name Deniz. However, my flight was moved to an earlier hour, so I will arrive around 9:30 AM. Could you please let me know whether early check-in is available? If not, may I leave my luggage securely at reception until afternoon?\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Resepsiyon Ekibi, Salı gecesi için İzmir otelinizde rezervasyonum var ancak uçuşum erkene alındı. Saat 09:30 civarında erken giriş mümkün mü, değilse bagajımı bırakabilir miyim?",
+      guidedSteps: ["1. Rezervasyon: I have a reservation for ...","2. Değişiklik: However, my flight was moved ...","3. İki soru: early check-in + luggage storage."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Kısa İş İletişimi",
-      prompt: "When you need urgent help from a colleague, do you prefer sending a short email or calling them? Why?"
+      prompt: "When you need urgent help from a colleague, do you prefer sending a short email or calling them? Why?",
+      modelAnswer: "When I need urgent help from a colleague, I always prefer calling them instead of sending an email. Emails are great for documentation, but they can sit unread for hours when someone is busy. A quick two-minute phone call solves the issue immediately, avoids misunderstandings, and then I send a short summary message afterward."
     }
   },
 
@@ -256,12 +268,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2 Masterclass Pratiği (20 dk • 175–225 kelime)",
-      prompt: "Some people believe that investing in personal skills and certifications yields higher returns than saving money in traditional financial assets. To what extent do you agree or disagree? (175–225 words)"
+      prompt: "Some people believe that investing in personal skills and certifications yields higher returns than saving money in traditional financial assets. To what extent do you agree or disagree? (175–225 words)",
+      modelAnswer: "Financial advisors traditionally encourage saving money in bank deposits, bonds, or stocks to build long-term security. However, others argue that investing in personal skills, languages, and professional certifications delivers even higher returns. I strongly agree that skill investment produces remarkable long-term value, especially during early and mid-career years.\n\nFirst, personal skills directly increase earning power throughout your entire working life. Unlike physical assets that can lose market value or suffer inflation, capabilities such as strong English communication, data analytics, or leadership permanently stay with you. For instance, earning a key certification or reaching advanced fluency can open doors to promotions and international roles that multiply annual income far beyond standard bank interest.\n\nSecond, building practical skills protects career stability in fast-changing economies. Industries evolve rapidly due to automation and artificial intelligence; professionals who keep learning adapt easily and remain in high demand even during recessions.\n\nOf course, prudent families should still save money in traditional financial assets for emergencies and retirement. Skills generate income, while financial investments preserve and grow that surplus over time.\n\nIn conclusion, saving wisely matters, yet upgrading your own abilities often offers the highest return on investment and lifelong freedom.",
+      modelTr: "Geleneksel finansal yatırımlar önemlidir ancak kişisel becerilere, dile ve sertifikalara yatırım yapmak çoğu zaman çok daha yüksek getiri sağlar. Beceriler enflasyondan etkilenmez, kazanç gücünü kalıcı olarak artırır ve kariyer güvencesi sunar.",
+      guidedSteps: ["1. Giriş: I strongly agree that skill investment ...","2. Kazanç Gücü: First, personal skills directly increase ...","3. Kariyer Güvencesi: Second, building practical skills ...","4. Denge & Sonuç: Of course, ... In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2: Fikrini 4 Adımda Savun",
-      prompt: "Should universities focus more on practical industry tools like ERP and AI, or stick to theoretical foundations? Give reasons and an example."
+      prompt: "Should universities focus more on practical industry tools like ERP and AI, or stick to theoretical foundations? Give reasons and an example.",
+      modelAnswer: "Universities should balance theoretical foundations with practical industry tools. Theory teaches students how to think critically and understand deep concepts that never go out of date. At the same time, knowing real software like spreadsheets, ERP systems, and AI workflows helps graduates contribute quickly on their very first day at work."
     }
   },
 
@@ -322,12 +338,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Sunum Hazırlık Notu",
-      prompt: "Write a 50–75 word email to a teammate outlining the 3 main points you will cover in tomorrow's 5-minute logistics update."
+      prompt: "Write a 50–75 word email to a teammate outlining the 3 main points you will cover in tomorrow's 5-minute logistics update.",
+      modelAnswer: "Hi Team,\n\nFor tomorrow's five-minute logistics update, I will cover three main points. First, I will share this week's on-time delivery rate and highlight our strongest routes. Second, I will briefly review the recurring afternoon gate bottleneck and our new loading slot plan. Finally, I will outline next month's training dates. Please bring any questions to the meeting.\n\nBest,\nDeniz",
+      modelTr: "Merhaba Ekip, Yarınki 5 dakikalık lojistik güncellemesinde 3 ana başlığa değineceğim: haftalık zamanında teslimat oranı, kapı darboğazı planı ve gelecek ayın eğitim tarihleri.",
+      guidedSteps: ["1. Giriş: For tomorrow's update, I will cover three points.","2. Sıralama: First, ... Second, ... Finally, ...","3. Kapanış: Please bring any questions."]
     },
     speaking: {
       part: 2,
       title: "Part 2 PREP Pratiği (45 sn hazırlık • 60 sn konuşma)",
-      prompt: "Some people prefer living in quiet green suburbs outside the city center, while others prefer living right in downtown Istanbul. Which do you prefer and why? Use PREP."
+      prompt: "Some people prefer living in quiet green suburbs outside the city center, while others prefer living right in downtown Istanbul. Which do you prefer and why? Use PREP.",
+      modelAnswer: "I definitely prefer living in a quiet green suburb outside the busy city center. First, fresh air, parks, and calmer streets make a huge difference for my health and sleep quality. For example, going for an evening walk feels peaceful instead of crowded and noisy. Second, suburban homes are usually more spacious for the same budget. Therefore, living near nature suits me much better."
     }
   },
 
@@ -388,12 +408,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: Depozito İade Sistemleri",
-      prompt: "Should deposit-return recycling machines for glass and plastic bottles be mandatory in every supermarket, even if they increase operational costs for retailers? (175–225 words)"
+      prompt: "Should deposit-return recycling machines for glass and plastic bottles be mandatory in every supermarket, even if they increase operational costs for retailers? (175–225 words)",
+      modelAnswer: "As plastic and packaging waste continues growing in major cities, many governments propose mandatory deposit-return recycling machines in every supermarket. Although these machines create extra setup expenses for retailers, I firmly believe they should be widely required because they dramatically boost recycling rates.\n\nFirst, financial incentives change everyday behavior far faster than public posters alone. When shoppers pay a small refundable deposit per bottle, returning clean containers to the nearest machine becomes an automatic habit rather than an inconvenient chore. Countries that introduced deposit systems routinely recycle over eighty percent of beverage bottles, compared with far lower rates under voluntary programs.\n\nSecond, collected glass and plastic stays cleaner and easier to reuse directly. Traditional street bins often mix food waste with recyclables, forcing factories to throw away usable material. Deposit machines sort items automatically, creating high-quality raw material for sustainable packaging.\n\nAdmittedly, small neighborhood stores have limited floor space and tight budgets. Governments can solve this fairly by mandating machines in large supermarkets while providing shared collection points or partial grants for smaller retailers.\n\nIn conclusion, short-term installation costs are outweighed by cleaner cities and less wasted material. Well-organized deposit-return systems represent a practical step toward a circular economy.",
+      modelTr: "Süpermarketlerde zorunlu depozito iade makineleri ilk etapta maliyet getirse de geri dönüşüm oranlarını dramatik şekilde artırır. Maddi teşvik tüketici alışkanlığını değiştirir ve ayrıştırılmış temiz hammadde sağlar.",
+      guidedSteps: ["1. Giriş: Although these machines create expenses, I believe ...","2. Davranış Değişikliği: First, financial incentives ...","3. Temiz Hammadde: Second, collected material stays ...","4. Sonuç: In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2: Çevre ve Geri Dönüşüm",
-      prompt: "What is the most practical way to encourage people in big cities to recycle more consistently?"
+      prompt: "What is the most practical way to encourage people in big cities to recycle more consistently?",
+      modelAnswer: "The most practical way to encourage consistent recycling in big cities is making it convenient and rewarding. If recycling bins are clearly labeled on every block and supermarkets offer small deposit refunds or transit points for returned bottles, people will naturally participate every day without feeling burdened."
     }
   },
 
@@ -418,7 +442,7 @@ Object.assign(window.ITEP_DATA.days, {
     },
     questions: [
       { id: "d35q1", type: "completion", topic: "Articles & Quantifiers", q: "The ISO auditor requested ___ information about our reverse logistics workflow.", opts: ["an", "many", "some", "a few"], a: 2, whyCorrect: "'information' sayılamaz → some.", whyWrong: "Diğer belirteçler sayılabilen isim ister." },
-      { id: "d35q2", type: "error", topic: "Articles & Quantifiers", q: "[A] Bay 2 received [B] several new [C] scanning equipments [D] before the audit.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'equipment' sayılamaz, '-s' almaz → 'equipment' (ve 'some new scanning equipment').", whyWrong: "A ve D doğrudur." },
+      { id: "d35q2", type: "error", topic: "Articles & Quantifiers", q: "[A] Bay 2 received [B] some new [C] scanning equipments [D] before the audit.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'equipment' sayılamayan isimdir, '-s' almaz → 'scanning equipment'.", whyWrong: "'Bay 2 received', 'some new' ve 'before the audit' doğrudur." },
       { id: "d35q3", type: "completion", topic: "Articles & Quantifiers", q: "We still have ___ hours left to review the safety binder, so there is no need to panic.", opts: ["little", "few", "a few", "much"], a: 2, whyCorrect: "'hours' sayılabilir + olumlu ton ('panik yok') → 'a few'.", whyWrong: "'few' yetersiz saat anlamı verir." },
       { id: "d35q4", type: "completion", topic: "Articles & Quantifiers", q: "Completing the checklist takes less than ___ hour for an experienced key user.", opts: ["a", "an", "the", "many"], a: 1, whyCorrect: "'hour' sesli okunur → 'an hour'.", whyWrong: "'a' ünsüz ses içindir." },
       { id: "d35q5", type: "completion", topic: "Reported Speech", q: "The quality lead reminded the shift managers ___ every forklift log.", opts: ["signing", "to sign", "sign", "signed"], a: 1, whyCorrect: "'remind + kişi + to V1' → to sign.", whyWrong: "Diğerleri 'remind' yapısına uymaz." },
@@ -459,12 +483,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Boss Fight Writing: Denetim Sonucu ve 14 Günlük Aksiyon Maili",
-      prompt: "Write a 50–75 word email to the European client thanking them for the audit, acknowledging the 96/100 score, and confirming that Gate 3 lane markings will be repainted by Friday."
+      prompt: "Write a 50–75 word email to the European client thanking them for the audit, acknowledging the 96/100 score, and confirming that Gate 3 lane markings will be repainted by Friday.",
+      modelAnswer: "Dear Client Team,\n\nThank you very much for completing our annual quality audit and for sharing your valuable feedback. We are proud to have achieved a strong score of 96 out of 100. Regarding your minor observation at Gate 3, our maintenance team has scheduled the lane markings to be repainted by Friday afternoon. We look forward to our continued partnership.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Müşteri Ekibi, Yıllık kalite denetimi ve 96/100 skoru için teşekkürler. 3. Kapıdaki şerit çizgilerinin Cuma öğleden sonraya kadar yeniden boyanacağını teyit ederiz.",
+      guidedSteps: ["1. Teşekkür: Thank you for completing ...","2. Skor: We are proud to have achieved 96/100.","3. Aksiyon: Gate 3 lane markings will be repainted by Friday."]
     },
     speaking: {
       part: 2,
       title: "Boss Fight Speaking: Denetçiye 60 sn Süreç Tanıtımı",
-      prompt: "Imagine an international auditor asks how your logistics team guarantees on-time, defect-free deliveries. Answer in 60 seconds using PREP."
+      prompt: "Imagine an international auditor asks how your logistics team guarantees on-time, defect-free deliveries. Answer in 60 seconds using PREP.",
+      modelAnswer: "Our team guarantees on-time, defect-free deliveries through three clear controls. First, every pallet is scanned digitally against the customer order before loading, which prevents missing items. Second, we review route times daily and keep backup carriers ready during peak weeks. Finally, we run short post-incident reviews so any minor error is fixed permanently at the root."
     }
   }
 });

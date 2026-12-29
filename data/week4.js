@@ -58,12 +58,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Kış Ekipmanı Kontrol Duyurusu",
-      prompt: "Write a brief internal notice (50–75 words) reminding all regional dispatchers that winter tires and snow chains must be verified on every truck heading to Anatolia this week."
+      prompt: "Write a brief internal notice (50–75 words) reminding all regional dispatchers that winter tires and snow chains must be verified on every truck heading to Anatolia this week.",
+      modelAnswer: "Dear Regional Dispatchers,\n\nDue to forecasts of heavy snow across central and eastern routes this week, safety checks are mandatory for every departing vehicle. Please remember that winter tires and snow chains must be verified on all trucks heading to Anatolia before departure. Each driver should sign the inspection form at the gate. Thank you for keeping our team safe.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Bölge Sevkiyatçıları, Yoğun kar tahmini nedeniyle Anadolu'ya giden her araçta kış lastiği ve zincir kontrolü zorunludur. Çıkış öncesi formlar imzalanmalıdır.",
+      guidedSteps: ["1. Uyarı nedeni: Due to forecasts of ...","2. Zorunlu kontrol (must be + V3): Winter tires and chains must be verified ...","3. Kapanış: Thank you for keeping our team safe."]
     },
     speaking: {
       part: 1,
       title: "Part 1: İşinde Ölçtüğün Bir Metrik",
-      prompt: "Describe one number or metric you track regularly in your work or personal finance, and explain why it matters."
+      prompt: "Describe one number or metric you track regularly in your work or personal finance, and explain why it matters.",
+      modelAnswer: "In my personal finances, one number I track regularly is my monthly savings rate. Instead of only looking at my total salary, checking the percentage I save helps me measure real progress toward future goals. Even small unnecessary subscriptions add up over a year, so reviewing this metric once a month keeps my budget healthy."
     }
   },
 
@@ -124,12 +128,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: Butik Hizmet vs. Büyük E-Ticaret Siteleri",
-      prompt: "Whereas large online marketplaces offer lower prices, small boutique businesses offer personalized service. Which type of business is more likely to succeed over the next decade? (175–225 words)"
+      prompt: "Whereas large online marketplaces offer lower prices, small boutique businesses offer personalized service. Which type of business is more likely to succeed over the next decade? (175–225 words)",
+      modelAnswer: "Consumers today can choose between massive online marketplaces offering low prices and small boutique businesses providing personalized service. While giant e-commerce platforms will continue dominating everyday convenience shopping, I believe specialized boutique businesses are equally likely to thrive over the next decade by meeting emotional and quality-driven needs.\n\nUndoubtedly, large marketplaces excel at speed, vast selection, and competitive pricing thanks to huge economies of scale. For routine items like chargers, paper towels, or basic supplies, most buyers simply want the cheapest reliable option delivered fast. Therefore, small general stores rarely survive by competing strictly on price.\n\nHowever, boutique shops win loyalty in categories where trust, craftsmanship, and personal advice matter deeply—such as custom home design, tailored clothing, or specialty cafes. Customers increasingly appreciate talking directly with knowledgeable owners who remember their preferences and stand behind every product. Furthermore, digital tools and social media now allow small businesses to showcase their unique work globally without opening expensive storefronts.\n\nIn conclusion, the future of retail is not a winner-take-all market. Large platforms will own mass convenience, whereas smart boutique brands offering authentic quality and warm service will continue building devoted communities.",
+      modelTr: "Büyük e-ticaret siteleri düşük fiyat ve hızda öne çıkarken butik işletmeler kişisel hizmet ve uzmanlıkla öne çıkar. Rutin ürünlerde dev platformlar baskın olsa da özgün ve özel hizmet sunan butik markalar önümüzdeki 10 yılda sadık müşteri kitlesiyle başarıya ulaşacaktır.",
+      guidedSteps: ["1. Giriş: While giant platforms dominate ..., I believe boutiques ...","2. Büyük Sitelerin Gücü: Undoubtedly, large marketplaces excel at ...","3. Butik Avantajı (However): However, boutique shops win loyalty ...","4. Sonuç: In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2: Kalite mi Fiyat mı?",
-      prompt: "When buying an expensive item like a car or home furniture, do you prioritize the lowest price or long-term quality and service? Explain using contrast connectors."
+      prompt: "When buying an expensive item like a car or home furniture, do you prioritize the lowest price or long-term quality and service? Explain using contrast connectors.",
+      modelAnswer: "When buying expensive items like home furniture, I definitely prioritize long-term quality and service over the lowest price. Although cheaper options look attractive at first, they often wear out quickly and cost more to replace. Paying a fair price for durable materials and helpful after-sales support always feels like the smarter choice."
     }
   },
 
@@ -190,12 +198,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Gecikme Sebebi ve Önlem Maili",
-      prompt: "Write a short email (50–75 words) using 'due to' and 'consequently' to inform a client about a two-hour delivery delay caused by highway maintenance."
+      prompt: "Write a short email (50–75 words) using 'due to' and 'consequently' to inform a client about a two-hour delivery delay caused by highway maintenance.",
+      modelAnswer: "Dear Client,\n\nI am writing to inform you of a minor schedule update for today's shipment. Due to unexpected highway maintenance near the bridge, our truck is moving more slowly than planned. Consequently, your delivery will arrive approximately two hours later than scheduled, around 4:00 PM. We apologize for the inconvenience and will update you immediately upon arrival.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Müşteri, Beklenmeyen otoyol bakımı nedeniyle aracımız planlanandan yavaş ilerliyor. Sonuç olarak teslimatınız yaklaşık 2 saat gecikmeli olarak 16:00 civarında ulaşacaktır.",
+      guidedSteps: ["1. Bilgilendirme: I am writing to inform you of ...","2. Sebep (Due to): Due to ..., ...","3. Sonuç (Consequently): Consequently, your delivery will arrive ..."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Hafta İçi vs. Hafta Sonu Seyahat",
-      prompt: "Do you prefer traveling on weekdays or weekends? Explain the reasons and effects on your trip."
+      prompt: "Do you prefer traveling on weekdays or weekends? Explain the reasons and effects on your trip.",
+      modelAnswer: "I strongly prefer traveling on weekdays whenever possible. Because most people work during the week, airports, highways, and popular cafes are much quieter. As a result, ticket prices are often lower and the whole trip feels far more relaxing. Weekend travel usually means heavy traffic and long waiting lines everywhere."
     }
   },
 
@@ -256,12 +268,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: Küresel Tedarik Zinciri vs. Yerel Üretim",
-      prompt: "Should countries depend on global supply chains for lower costs, or invest in local manufacturing to ensure resilience during crises? Support your opinion (175–225 words)."
+      prompt: "Should countries depend on global supply chains for lower costs, or invest in local manufacturing to ensure resilience during crises? Support your opinion (175–225 words).",
+      modelAnswer: "Globalized supply chains allowed businesses to cut costs for decades by manufacturing goods wherever wages and materials were cheapest. However, recent port disruptions, geopolitical conflicts, and unexpected shortages exposed how fragile distant routes can be. In my view, countries should reduce over-dependence on single global suppliers and invest strategically in balanced local manufacturing.\n\nFirst, pure cost-cutting ignores hidden crisis risks. When a factory depends entirely on overseas components, even a brief border closure can halt domestic production lines and cause massive revenue losses. Local production shortens lead times, lowers carbon emissions from long-distance shipping, and responds much faster to sudden changes in customer demand.\n\nAt the same time, producing absolutely everything locally is neither realistic nor affordable. Some raw materials exist only in specific regions, and global trade encourages innovation and keeps everyday products accessible for working families. Therefore, complete isolation would sharply raise prices.\n\nIn conclusion, the smartest strategy combines resilience with efficiency. Nations and companies should keep global partnerships for routine competitiveness while building reliable regional capacity for essential industries such as medicine, food, energy, and critical electronics.",
+      modelTr: "Küresel tedarik zincirleri maliyeti düşürür ama krizlerde kırılgandır. Bence ülkeler her şeyi tek başına üretmek yerine kritik sektörlerde yerel kapasiteyi güçlendirip dengeli bir küresel-yerel model kurmalıdır.",
+      guidedSteps: ["1. Giriş: In my view, countries should invest strategically in ...","2. Riskler: First, pure cost-cutting ignores ...","3. Denge: At the same time, producing everything locally ...","4. Sonuç: In conclusion, the smartest strategy combines ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2: Sorumluluk ve Zaman Yönetimi",
-      prompt: "How do you make sure you meet tight deadlines when several urgent tasks happen at the same time?"
+      prompt: "How do you make sure you meet tight deadlines when several urgent tasks happen at the same time?",
+      modelAnswer: "When several urgent tasks arrive at the same time, I first list them quickly and rank them by real impact and deadline. Then I turn off notifications and finish the highest-priority task completely before touching the next one. If a deadline genuinely cannot be met, I communicate early rather than waiting until the last minute."
     }
   },
 
@@ -322,12 +338,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: İki Taşıyıcı Kıyas Özeti",
-      prompt: "Write a brief email (50–75 words) to your manager comparing two carriers—one cheaper but slower, the other slightly pricier but far more reliable—and recommend your choice."
+      prompt: "Write a brief email (50–75 words) to your manager comparing two carriers—one cheaper but slower, the other slightly pricier but far more reliable—and recommend your choice.",
+      modelAnswer: "Hi Manager,\n\nI have compared our two carrier options for the Izmir route. Carrier A offers a slightly lower price, but its transit time is slower and less predictable. In contrast, Carrier B is 6% more expensive yet far more reliable, achieving 99% on-time delivery. I recommend choosing Carrier B to protect our customer commitments and avoid costly delays.\n\nBest,\nDeniz",
+      modelTr: "Merhaba Müdürüm, İzmir hattı için iki taşıyıcıyı karşılaştırdım. A daha ucuz ama daha yavaş. B ise %6 daha pahalı olmasına rağmen çok daha güvenilir (%99 zamanında). Müşteri taahhütlerini korumak için B'yi öneriyorum.",
+      guidedSteps: ["1. Karşılaştırma: Carrier A offers ..., but ...","2. Zıtlık (In contrast): In contrast, Carrier B is ...","3. Öneri: I recommend choosing ..."]
     },
     speaking: {
       part: 1,
       title: "Part 1: İki Ulaşım Aracını Kıyasla",
-      prompt: "Compare commuting by motorcycle/scooter with commuting by car in a big city like Istanbul."
+      prompt: "Compare commuting by motorcycle/scooter with commuting by car in a big city like Istanbul.",
+      modelAnswer: "In a huge city like Istanbul, riding a scooter is much faster and easier to park than driving a car during rush hour. It also uses far less fuel. On the other hand, a car is clearly safer and much more comfortable in heavy rain or cold winter mornings. Overall, each option works best for different weather conditions."
     }
   },
 
@@ -387,12 +407,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: İş Güvenliği vs. Teslimat Hızı",
-      prompt: "In high-pressure industries, companies sometimes face tension between meeting tight delivery deadlines and following strict safety protocols. Should safety always override speed, even at high financial cost? (175–225 words)"
+      prompt: "In high-pressure industries, companies sometimes face tension between meeting tight delivery deadlines and following strict safety protocols. Should safety always override speed, even at high financial cost? (175–225 words)",
+      modelAnswer: "In fast-moving sectors such as logistics, construction, and manufacturing, leaders constantly balance tight delivery promises against strict safety rules. Although missing deadlines can hurt short-term profits, I firmly believe that safety must always override speed regardless of the financial cost.\n\nFirst, protecting human life is an absolute moral duty that cannot be measured in money. Rushing workers to skip mandatory checks or drive while exhausted dramatically increases the risk of severe injuries. No urgent shipment or quarterly bonus is ever worth putting an employee or public bystander in danger.\n\nSecond, prioritizing safety actually protects long-term financial health. A single preventable accident often causes months of legal investigations, expensive insurance claims, damaged equipment, and halted production—costs far higher than delivering one order a few hours late. Moreover, companies known for caring deeply about safety attract more skilled workers and earn stronger trust from global clients.\n\nIn conclusion, speed matters in business, but true operational excellence never compromises well-being. Strong managers build realistic schedules and clear backup plans so teams can deliver efficiently without ever taking dangerous shortcuts.",
+      modelTr: "Yüksek baskılı sektörlerde teslimat hızı ve iş güvenliği çatışabilir. Bence güvenlik her koşulda hızın önünde gelmelidir; hem insani sorumluluk hem de uzun vadeli maliyet ve itibar açısından tek doğru yaklaşım budur.",
+      guidedSteps: ["1. Giriş: Although missing deadlines hurts, I firmly believe ...","2. İnsani Neden: First, protecting human life ...","3. Ekonomik Neden: Second, prioritizing safety actually ...","4. Sonuç: In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2: C1 Vurgulu Sunum",
-      prompt: "Explain one change in your industry that not only improved efficiency but also raised quality standards."
+      prompt: "Explain one change in your industry that not only improved efficiency but also raised quality standards.",
+      modelAnswer: "One change in our operations that improved both speed and quality is using barcode scanning instead of manual paper lists. Not only did digital scanning cut loading time significantly, but it also almost completely eliminated wrong-pallet mistakes. Workers feel less stressed, and customers receive accurate shipments every time."
     }
   },
 
@@ -458,12 +482,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Boss Fight Writing: CFO'ya Özet Bütçe Notu",
-      prompt: "Write a sharp, data-driven executive email (50–75 words) to the CFO summarizing how load consolidation and backhauls offset the 14% toll/fuel increase."
+      prompt: "Write a sharp, data-driven executive email (50–75 words) to the CFO summarizing how load consolidation and backhauls offset the 14% toll/fuel increase.",
+      modelAnswer: "Dear CFO,\n\nDespite a 14% increase in toll and fuel rates this quarter, our team successfully protected the Q4 logistics budget. By consolidating partial regional loads and securing paid return backhauls, we reduced empty truck mileage by 18%. Consequently, total cost per pallet rose by only 2.1%, well below the market average. I am happy to share the full sheet.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın CFO, %14'lük yakıt/geçiş artışına rağmen yük birleştirme ve dönüş yükleri sayesinde boş kilometreleri %18 azalttık. Sonuç olarak palet başı maliyet sadece %2.1 arttı.",
+      guidedSteps: ["1. Zıtlık (Despite): Despite a 14% increase ..., we ...","2. Aksiyon: By consolidating ..., we reduced ...","3. Sonuç (Consequently): Consequently, total cost rose by only ..."]
     },
     speaking: {
       part: 2,
       title: "Boss Fight Speaking: Yönetim Kuruluna 60 sn Bütçe Savunması",
-      prompt: "Deliver a 60-second executive defense of your Q4 logistics budget using contrast ('Despite...'), cause-effect ('Consequently...'), and one inversion ('Not only did...')."
+      prompt: "Deliver a 60-second executive defense of your Q4 logistics budget using contrast ('Despite...'), cause-effect ('Consequently...'), and one inversion ('Not only did...').",
+      modelAnswer: "Despite a fourteen percent jump in fuel and toll expenses, our fourth-quarter logistics budget stayed strictly under control. Not only did we consolidate regional deliveries, but we also expanded paid backhaul trips. Consequently, empty truck mileage dropped by eighteen percent, keeping net cost per pallet nearly flat compared to last year."
     }
   }
 });

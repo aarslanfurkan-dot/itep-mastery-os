@@ -1,7 +1,7 @@
 {
   "name": "iTEP Mastery OS",
   "short_name": "iTEP OS",
-  "description": "6 Haftalik Sifir-API iTEP C1 Hazirlik ve Kurumsal Ingilizce Isletim Sistemi",
+  "description": "A1-B2-C1 6 Haftalik Sifir-API iTEP Hazirlik Isletim Sistemi",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0b1120",

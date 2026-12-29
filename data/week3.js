@@ -57,12 +57,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Denetim Tamamlandı Bilgilendirmesi",
-      prompt: "Write a short status email (50–75 words) to your plant manager confirming that the annual warehouse safety audit has been completed and two minor issues are being fixed today."
+      prompt: "Write a short status email (50–75 words) to your plant manager confirming that the annual warehouse safety audit has been completed and two minor issues are being fixed today.",
+      modelAnswer: "Dear Plant Manager,\n\nI am pleased to inform you that our annual warehouse safety audit has been completed successfully. Overall, the facility met all core compliance standards. Two minor issues regarding faded floor markings and a loose exit sign were identified during inspection. Both items are being fixed by the maintenance team today and will be verified tomorrow.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Fabrika Müdürü, Yıllık depo güvenlik denetiminin başarıyla tamamlandığını bildiririm. İki küçük sorun tespit edildi ve bakım ekibi tarafından bugün gideriliyor.",
+      guidedSteps: ["1. Tamamlandı (Passive): Our annual audit has been completed.","2. Tespitler: Two minor issues were identified.","3. Aksiyon (Passive Continuous): Both items are being fixed today."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Bir Ürün Nasıl Üretilir / Teslim Edilir?",
-      prompt: "Briefly explain the main steps of how an order or product is prepared and delivered in your field."
+      prompt: "Briefly explain the main steps of how an order or product is prepared and delivered in your field.",
+      modelAnswer: "In my field, every order follows four clear steps. First, the customer request is checked in the system to verify stock availability. Second, pallets are picked and wrapped carefully in the warehouse. Third, shipping labels and invoices are printed and scanned at the loading gate. Finally, the truck departs and live delivery status is shared with the client."
     }
   },
 
@@ -123,12 +127,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: Dış Kaynak (Outsourcing) vs. Şirket İçi Ekip",
-      prompt: "Is it better for companies to outsource services like logistics and IT support, or keep them in-house? Discuss both perspectives and state your opinion (175–225 words)."
+      prompt: "Is it better for companies to outsource services like logistics and IT support, or keep them in-house? Discuss both perspectives and state your opinion (175–225 words).",
+      modelAnswer: "As companies grow, they frequently debate whether specialized functions such as logistics and IT support should be outsourced to external providers or kept strictly in-house. Both models offer clear advantages, yet I believe outsourcing non-core tasks while retaining strategic oversight internally is the most effective approach.\n\nOn one hand, outsourcing delivers immediate access to advanced expertise, modern software, and flexible capacity. For example, partnering with an established logistics provider saves a manufacturer from buying dozens of trucks and managing driver schedules during quiet months. Similarly, external IT specialists can monitor cybersecurity around the clock far more affordably than a small internal team. This allows management to focus energy and capital on core product innovation.\n\nOn the other hand, keeping operations in-house provides greater direct control, faster internal communication, and stronger protection of confidential knowledge. If an external vendor performs poorly or raises fees unexpectedly, customer satisfaction can suffer quickly. Therefore, companies should avoid handing over critical decision-making entirely.\n\nIn conclusion, outsourcing routine execution reduces fixed costs and adds flexibility, while maintaining internal governance protects quality. The smartest organizations combine reliable outside partners with skilled in-house managers who monitor performance closely.",
+      modelTr: "Şirketler lojistik ve BT gibi alanları dış kaynağa mı vermeli yoksa içeride mi tutmalı? Dış kaynak esneklik ve uzmanlık sağlar; şirket içi ekip ise daha fazla kontrol sunar. En iyi yaklaşım rutin uygulamayı dışarıdan alıp stratejik kontrolü içeride tutmaktır.",
+      guidedSteps: ["1. Giriş: Both models offer advantages, yet I believe ...","2. Dış Kaynak (On one hand): Outsourcing delivers ...","3. Şirket İçi (On the other hand): Keeping operations in-house provides ...","4. Sonuç: In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2: İşi Kendin Yapmak vs. Uzmana Yaptırmak",
-      prompt: "Do you prefer fixing technical problems yourself or hiring a professional service? Explain with an example."
+      prompt: "Do you prefer fixing technical problems yourself or hiring a professional service? Explain with an example.",
+      modelAnswer: "For small everyday tasks, I usually try to fix simple technical problems myself first, such as setting up Wi-Fi or organizing computer files. However, when a problem involves safety or takes too much time—like car brakes or complex electrical wiring—I always hire a certified professional. It saves stress and prevents bigger damage."
     }
   },
 
@@ -189,12 +197,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Yeni Tedarikçi Tavsiyesi",
-      prompt: "A colleague asked for a reliable regional carrier. Write a short email (50–75 words) recommending one carrier, mentioning its strengths using at least one 'which' or 'whose' clause."
+      prompt: "A colleague asked for a reliable regional carrier. Write a short email (50–75 words) recommending one carrier, mentioning its strengths using at least one 'which' or 'whose' clause.",
+      modelAnswer: "Hi Team,\n\nRegarding your request for a reliable regional carrier, I strongly recommend Atlas Express, which has handled our Aegean routes for two years. It is a company whose dispatch team always responds within fifteen minutes during urgent shipments. Their on-time rate exceeded 98% last quarter, and their pricing remains fair. Let me know if you need their contact details.\n\nBest,\nDeniz",
+      modelTr: "Merhaba Ekip, Güvenilir bölgesel taşıyıcı talebiniz için iki yıldır Ege hatlarımızı taşıyan Atlas Express'i öneririm. Sevkiyat ekibi acil durumlarda 15 dakikada yanıt veren bir şirkettir ve zamanında teslimat oranı %98 üzerindedir.",
+      guidedSteps: ["1. Öneri + which: I recommend [Firma], which has ...","2. Güçlü yön + whose: It is a company whose ...","3. Kapanış: Let me know if you need contact details."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Sevdiğin Bir Yer / Şehir",
-      prompt: "Describe a neighborhood or city you like visiting, explaining what makes it special."
+      prompt: "Describe a neighborhood or city you like visiting, explaining what makes it special.",
+      modelAnswer: "A neighborhood I really enjoy visiting is Kuzguncuk in Istanbul. What makes it special is the peaceful atmosphere that feels very different from the busy city center. You can walk past colorful wooden houses, sit under old trees by the water, and drink tea at cozy local cafes. It is always a relaxing weekend escape."
     }
   },
 
@@ -254,12 +266,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: Çevre Dostu Lojistik ve Maliyet Dengesi",
-      prompt: "Reducing carbon emissions in freight transportation often requires upfront investment. Should governments subsidize green logistics or penalize high-emission vehicles? Give your opinion (175–225 words)."
+      prompt: "Reducing carbon emissions in freight transportation often requires upfront investment. Should governments subsidize green logistics or penalize high-emission vehicles? Give your opinion (175–225 words).",
+      modelAnswer: "Transitioning to low-carbon freight transportation is essential for fighting climate change, yet cleaner trucks and charging infrastructure require substantial upfront investment. While some policymakers favor strict fines on polluting fleets, I believe governments should prioritize targeted subsidies alongside gradual emissions standards.\n\nFirst, positive financial incentives accelerate adoption far faster than penalties alone. Many small and medium-sized transport companies operate on thin profit margins and simply cannot afford electric vans or upgraded engines without support. Tax credits, low-interest green loans, and grants for depot chargers make sustainable choices financially realistic rather than punishing firms that are trying to survive.\n\nConversely, relying exclusively on heavy fines often backfires by pushing higher fuel and penalty costs straight onto everyday consumers in the form of more expensive groceries and goods. Penalties still play a useful role, especially for large corporations that refuse to modernize after support programs become widely available. Therefore, combining carrots with predictable long-term rules encourages innovation without disrupting supply chains.\n\nIn conclusion, shifting to green logistics benefits all of society, so its initial cost should be shared fairly. Well-designed subsidies paired with clear future targets create the fastest and most sustainable path toward cleaner transportation.",
+      modelTr: "Yeşil lojistiğe geçiş yüksek ön yatırım gerektirir. Sadece ceza kesmek maliyetleri tüketiciye yansıtabilir. Bence hükümetler kademeli kurallarla birlikte hedefli teşvikler ve düşük faizli krediler sunmalıdır; böylece küçük firmalar da dönüşüme katılabilir.",
+      guidedSteps: ["1. Giriş: While some favor fines, I believe governments should ...","2. Teşviklerin Avantajı: First, positive financial incentives ...","3. Sadece Cezanın Riski: Conversely, relying exclusively on fines ...","4. Sonuç: In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2: Verimlilik ve İsrafı Önleme",
-      prompt: "What is one common waste of time or resources you notice in daily life or business, and how would you solve it?"
+      prompt: "What is one common waste of time or resources you notice in daily life or business, and how would you solve it?",
+      modelAnswer: "One common waste I notice in daily life is unnecessary paper printing in offices. Many people print long reports just to read them once and then throw them away. A simple solution is making double-sided printing the default setting and encouraging everyone to review PDF files on a tablet or second monitor instead."
     }
   },
 
@@ -320,12 +336,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Üzülerek Bildirme / Erteleme Maili",
-      prompt: "Write a polite email (50–75 words) using 'regret to inform' and 'look forward to + V-ing' to postpone a Wednesday supplier meeting to Friday afternoon."
+      prompt: "Write a polite email (50–75 words) using 'regret to inform' and 'look forward to + V-ing' to postpone a Wednesday supplier meeting to Friday afternoon.",
+      modelAnswer: "Dear Supplier Team,\n\nI regret to inform you that we need to postpone our Wednesday supplier review meeting due to an urgent plant audit. Would it be possible to reschedule our call for Friday afternoon at 2:00 PM instead? Please let me know if this time works for you. We look forward to speaking with you soon.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Tedarikçi Ekibi, Acil bir fabrika denetimi nedeniyle Çarşamba toplantısını ertelemek zorunda olduğumuzu üzülerek bildiririm. Cuma öğleden sonra 14:00'e alabilir miyiz? Yakında görüşmeyi dört gözle bekliyoruz.",
+      guidedSteps: ["1. Erteleme (regret to inform): I regret to inform you that ...","2. Yeni zaman: Would it be possible to reschedule for ...?","3. Kapanış (look forward to + V-ing): We look forward to speaking with you."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Günlük Bir Alışkanlığın",
-      prompt: "Describe a healthy habit you maintain every week and explain how you stay consistent with it."
+      prompt: "Describe a healthy habit you maintain every week and explain how you stay consistent with it.",
+      modelAnswer: "A healthy habit I maintain every week is swimming two or three times after work. Swimming helps clear my mind after sitting at a desk all day and keeps my energy steady. To stay consistent, I pack my sports bag the night before and put it right by the front door so I never make excuses."
     }
   },
 
@@ -385,12 +405,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: İş Hayatında Yapay Zeka Araçları",
-      prompt: "Artificial intelligence tools are transforming daily office work such as drafting emails and analyzing spreadsheets. Should companies formally train employees to use AI, or restrict its usage due to security risks? (175–225 words)"
+      prompt: "Artificial intelligence tools are transforming daily office work such as drafting emails and analyzing spreadsheets. Should companies formally train employees to use AI, or restrict its usage due to security risks? (175–225 words)",
+      modelAnswer: "Artificial intelligence tools are rapidly reshaping office work by speeding up tasks such as drafting emails, summarizing documents, and checking spreadsheets. Some executives fear data leaks and suggest banning these tools entirely, yet I firmly believe companies should train employees to use AI safely instead of restricting it.\n\nFirst, banning technology rarely stops employees from finding informal ways to use it when they feel overwhelmed by tight deadlines. Without official guidance, staff may accidentally paste confidential contracts into unapproved public apps, creating far greater security risks. Clear training teaches teams exactly which types of data are safe to share and how to use approved enterprise platforms responsibly.\n\nSecond, AI dramatically boosts individual productivity when paired with human verification. Routine drafting and basic formatting take minutes instead of hours, freeing employees to concentrate on strategic analysis, problem-solving, and client relationships. Companies that forbid AI risk falling behind faster competitors who empower their teams properly.\n\nIn conclusion, avoiding AI out of fear sacrifices both competitiveness and safety. Organizations should establish firm data-privacy rules, deploy secure tools, and invest in practical employee training so everyone can benefit responsibly.",
+      modelTr: "Yapay zeka araçları ofis işlerini hızlandırıyor. Yasaklamak yerine çalışanları güvenli kullanım konusunda eğitmek çok daha doğrudur; aksi halde gizli veriler izinsiz uygulamalara sızabilir. Eğitimli ekipler hem verimlilik kazanır hem güvenliği korur.",
+      guidedSteps: ["1. Giriş: Some executives fear data leaks, yet I believe ...","2. Yasağın Riski: First, banning technology rarely ...","3. Verimlilik: Second, AI dramatically boosts ...","4. Sonuç: In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2: Net İletişim",
-      prompt: "Why do misunderstandings happen so often in email communication, and how can professionals avoid them?"
+      prompt: "Why do misunderstandings happen so often in email communication, and how can professionals avoid them?",
+      modelAnswer: "Misunderstandings happen often in emails because written messages do not show tone of voice or facial expressions. A short sentence can sound rude even when the writer is just busy. To avoid this, professionals should keep emails polite, state clear action points with dates, and pick up the phone whenever a topic becomes sensitive."
     }
   },
 
@@ -456,12 +480,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Boss Fight Writing: Yükleniciye Canlı Test Onayı",
-      prompt: "Write a concise email (50–75 words) to the contractor confirming the 10:00 PM live trial and clarifying whether their engineer will stay on-site until midnight."
+      prompt: "Write a concise email (50–75 words) to the contractor confirming the 10:00 PM live trial and clarifying whether their engineer will stay on-site until midnight.",
+      modelAnswer: "Hi Engineering Team,\n\nI am writing to confirm that our live barcode gate trial is scheduled to begin tonight at 10:00 PM at Gate 2. Our night supervisors will be ready for full testing. Could you please confirm whether your lead engineer will stay on-site until midnight to monitor performance and resolve any sync issues?\n\nBest regards,\nDeniz",
+      modelTr: "Merhaba Mühendislik Ekibi, Canlı barkod kapı denemesinin bu gece 22:00'de 2. Kapıda başlayacağını teyit ediyorum. Mühendisinizin gece yarısına kadar sahada kalıp kalmayacağını onaylar mısınız?",
+      guidedSteps: ["1. Teyit: I am writing to confirm that ...","2. Hazırlık: Our team will be ready for ...","3. Soru: Could you please confirm whether ...?"]
     },
     speaking: {
       part: 2,
       title: "Boss Fight Speaking: Yönetime 60 sn Otomasyon Güncellemesi",
-      prompt: "Give a 60-second briefing explaining the Gebze barcode gate delay, how your parallel manual lane prevented a backlog, and when full automation goes live."
+      prompt: "Give a 60-second briefing explaining the Gebze barcode gate delay, how your parallel manual lane prevented a backlog, and when full automation goes live.",
+      modelAnswer: "Earlier today, the automated barcode reader at our Gebze gate experienced a software timeout, causing a brief queue. To prevent a backlog, we immediately opened a parallel manual lane and kept outbound trucks moving smoothly. The contractor applied a patch this afternoon, and full automation will return live after tonight's 10 PM verification test."
     }
   }
 });

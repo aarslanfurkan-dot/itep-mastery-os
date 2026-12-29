@@ -58,12 +58,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: SLA Uyarısı ve Koşullu Bildirim",
-      prompt: "A transport carrier has been late three times this month. Write a polite but firm email (50–75 words) stating that unless punctuality improves next week, you will reallocate 20% of their routes."
+      prompt: "A transport carrier has been late three times this month. Write a polite but firm email (50–75 words) stating that unless punctuality improves next week, you will reallocate 20% of their routes.",
+      modelAnswer: "Dear Transport Team,\n\nI am writing to address three late deliveries this month on our regional routes. Reliable timing is essential for our customers and daily schedule. Please review your dispatch plan immediately. Unless punctuality improves next week, we will need to reallocate 20% of these routes to another carrier. Thank you for your cooperation and prompt action.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Taşıma Ekibi, Bu ay bölgesel hatlarımızda yaşanan üç geç teslimat hakkında yazıyorum. Güvenilir zamanlama müşterilerimiz için kritik. Lütfen sevkiyat planınızı gözden geçirin. Gelecek hafta dakiklik artmazsa hatların %20'sini başka taşıyıcıya kaydırmamız gerekecek.",
+      guidedSteps: ["1. Amaç: I am writing to address ...","2. Koşul (Unless): Unless punctuality improves ..., we will ...","3. Kapanış: Thank you for your cooperation."]
     },
     speaking: {
       part: 1,
       title: "Part 1: İş Kuralları ve Önlemler",
-      prompt: "What backup plan or precaution do you usually take before an important trip or work deadline?"
+      prompt: "What backup plan or precaution do you usually take before an important trip or work deadline?",
+      modelAnswer: "Before any important deadline or trip, I always prepare a simple backup plan. First, I check my schedule the evening before and leave at least twenty extra minutes for traffic. Second, I save digital copies of important documents on my phone. That way, even if something unexpected happens, I can stay calm and finish on time."
     }
   },
 
@@ -124,12 +128,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: 4 Günlük Çalışma Haftası",
-      prompt: "If companies switched to a four-day workweek with longer daily shifts, would employees and businesses benefit overall? Discuss and give your opinion (175–225 words)."
+      prompt: "If companies switched to a four-day workweek with longer daily shifts, would employees and businesses benefit overall? Discuss and give your opinion (175–225 words).",
+      modelAnswer: "In recent years, many companies have discussed switching from a five-day week to a four-day workweek with longer daily shifts. While this model requires careful planning, I believe both employees and businesses would benefit overall if it were introduced thoughtfully.\n\nFirst, having a three-day weekend dramatically improves work-life balance. Employees would have extra time for rest, family, sports, and personal errands. As a result, they would return to work on Monday feeling more refreshed, focused, and motivated. Second, businesses often see higher efficiency and lower overhead costs. Fewer commuting days save employees time and reduce office energy consumption. In addition, offering flexible schedules makes a company much more attractive when hiring talented staff.\n\nOf course, longer ten-hour daily shifts can be tiring, especially for physically demanding jobs or parents with young children. If companies forced everyone into rigid schedules without breaks, service quality could drop on peak days. However, rotating shifts across the team easily solves this problem and keeps customer support open five days a week.\n\nIn conclusion, a four-day workweek can boost morale, reduce burnout, and strengthen loyalty. Therefore, organizations should test it with clear productivity targets before adopting it permanently.",
+      modelTr: "Son yıllarda birçok şirket daha uzun günlük vardiyalarla 4 günlük çalışma haftasına geçmeyi tartışıyor. Bence dikkatli planlanırsa hem çalışanlar hem şirketler fayda sağlar. İlk olarak üç günlük hafta sonu iş-yaşam dengesini güçlendirir. İkinci olarak şirketlerde verimlilik artar ve enerji maliyetleri düşer. Elbette uzun vardiyalar yorucu olabilir ama dönüşümlü vardiya bunu çözer.",
+      guidedSteps: ["1. Giriş: While this model requires planning, I believe ...","2. Fayda 1 (Type 2): First, employees would ...","3. Fayda 2: Second, businesses often see ...","4. Risk + Çözüm: Of course, ... However, ...","5. Sonuç: In conclusion, ..."]
     },
     speaking: {
       part: 2,
       title: "Part 2: Varsayımsal İş İyileştirmesi",
-      prompt: "If you could change one rule or workflow in your current workplace or industry, what would you change and why?"
+      prompt: "If you could change one rule or workflow in your current workplace or industry, what would you change and why?",
+      modelAnswer: "If I could change one workflow in my workplace, I would reduce the number of long status meetings. Instead of spending an hour talking every week, each team could share a short five-bullet update before Monday morning. That way, we would only meet when a real problem needs discussion, and everyone would save valuable focus time."
     }
   },
 
@@ -189,12 +197,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Olay Sonrası Değerlendirme Notu",
-      prompt: "A minor packing error caused a delivery return yesterday. Write a brief internal note (50–75 words) to your supervisor explaining what happened and what check you added so it will not recur."
+      prompt: "A minor packing error caused a delivery return yesterday. Write a brief internal note (50–75 words) to your supervisor explaining what happened and what check you added so it will not recur.",
+      modelAnswer: "Hi Manager,\n\nI am writing to report a minor packing error that caused a delivery return yesterday. If the warehouse team had double-checked the box labels before loading, the wrong items would not have left the depot. Starting today, I have added a barcode scan verification step to our final checklist so this mistake will not recur.\n\nBest regards,\nDeniz",
+      modelTr: "Merhaba Müdürüm, Dün teslimat iadesine yol açan küçük bir paketleme hatasını bildiriyorum. Ekip etiketleri yüklemeden önce iki kez kontrol etseydi yanlış ürünler çıkmazdı. Bugünden itibaren son kontrol listesine barkod doğrulama adımı ekledim.",
+      guidedSteps: ["1. Olay: I am writing to report ...","2. Type 3 Analiz: If ... had ..., ... would not have ...","3. Önlem: Starting today, I have added ..."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Keşke Farklı Yapsaydım",
-      prompt: "Describe a decision you made in the past that you would handle differently if you had the chance today."
+      prompt: "Describe a decision you made in the past that you would handle differently if you had the chance today.",
+      modelAnswer: "A few years ago, I booked a tight connecting flight to save a small amount of money. Unfortunately, the first plane was delayed, and I missed the second flight. If I had the chance today, I would choose a longer layover or a direct flight. That experience taught me that peace of mind is worth a little extra cost."
     }
   },
 
@@ -223,7 +235,7 @@ Object.assign(window.ITEP_DATA.days, {
       { id: "d11q3", type: "error", topic: "If Clauses", q: "[A] Had he taken [B] the direct morning flight, [C] he would have been [D] in Izmir right now.", opts: ["A", "B", "C", "D"], a: 2, whyCorrect: "'right now' şimdiki sonucu gösterir → 'would be'.", whyWrong: "A, B ve D doğrudur." },
       { id: "d11q4", type: "completion", topic: "If Clauses", q: "If the firm ___ in automated shelving five years ago, it wouldn't face capacity bottlenecks now.", opts: ["invested", "had invested", "has invested", "would invest"], a: 1, whyCorrect: "'five years ago' geçmiş koşuldur → 'had invested'.", whyWrong: "'invested' Type 2'ye gider, 5 yıl öncesini vermez." },
       { id: "d11q5", type: "completion", topic: "If Clauses", q: "She ___ fluent in German now if she hadn't given up her evening classes in university.", opts: ["would be", "would have been", "is", "will be"], a: 0, whyCorrect: "'now' şimdiki sonuç → 'would be'.", whyWrong: "Diğerleri Mixed Conditional yapısını bozar." },
-      { id: "d11q6", type: "error", topic: "If Clauses", q: "[A] If our depot [B] wasn't located [C] near the highway, we [D] wouldn't meet last month's rush order.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "'last month' geçmiş sonuçtur → 'wouldn't have met'.", whyWrong: "A, B (günlük konuşmada kabul, asıl kritik hata D) ve C doğrudur." },
+      { id: "d11q6", type: "error", topic: "If Clauses", q: "[A] If our depot [B] weren't located [C] near the highway, we [D] wouldn't meet last month's rush order.", opts: ["A", "B", "C", "D"], a: 3, whyCorrect: "'last month' geçmiş sonuçtur → Mixed Conditional'da 'wouldn't have met' olmalıdır.", whyWrong: "'weren't located' (genel durum) ve A, C kısımları doğrudur." },
       { id: "d11q7", type: "completion", topic: "If Clauses", q: "If I had studied for iTEP six months ago, I ___ stressed about the deadline today.", opts: ["wouldn't feel", "wouldn't have felt", "didn't feel", "won't feel"], a: 0, whyCorrect: "Geçmiş koşul + 'today' → 'wouldn't feel'.", whyWrong: "'wouldn't have felt' 'today' ile uyuşmaz." },
       { id: "d11q8", type: "completion", topic: "If Clauses", q: "Had they not upgraded the RAM and SSD, that laptop ___ painfully slow right now.", opts: ["would have been", "would be", "will be", "was"], a: 1, whyCorrect: "Geçmiş aksiyon ('Had they not upgraded') + 'right now' → 'would be'.", whyWrong: "'would have been' geçmişte kalır." }
     ],
@@ -253,12 +265,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: Uzun Vadeli Planlama vs. Kısa Vadeli Esneklik",
-      prompt: "In uncertain economic times, is it better for families and businesses to commit to long-term investments or stay flexible with liquid savings? Support your view with reasons (175–225 words)."
+      prompt: "In uncertain economic times, is it better for families and businesses to commit to long-term investments or stay flexible with liquid savings? Support your view with reasons (175–225 words).",
+      modelAnswer: "During periods of high inflation and economic uncertainty, deciding between long-term investments and liquid savings is challenging for both families and businesses. In my opinion, maintaining a balanced strategy—prioritizing emergency liquidity first before committing to long-term investments—is the wisest choice.\n\nFirst, liquid savings act as a vital safety net during unexpected crises. If a family faced a sudden medical bill or a company experienced delayed customer payments, having accessible cash would prevent expensive high-interest borrowing. Without adequate liquidity, even profitable businesses can run into serious trouble during short-term downturns. Second, liquidity provides flexibility to seize rare opportunities. For example, cash-ready buyers can negotiate better discounts when market prices drop temporarily.\n\nOn the other hand, keeping all funds in cash for years carries a hidden cost because inflation steadily erodes purchasing power. Long-term assets such as productive equipment, education, or diversified investments protect wealth and generate future growth over time. Therefore, avoiding long-term commitments entirely can leave individuals and firms financially behind once stability returns.\n\nIn conclusion, neither extreme is ideal. Families and businesses should keep enough liquid cash to cover immediate risks while steadily allocating surplus resources toward well-researched long-term investments.",
+      modelTr: "Belirsiz ekonomik dönemlerde likit birikim ve uzun vadeli yatırım arasında denge kurmak gerekir. Önce acil durum nakdi ayırmak krizlere karşı korur; kalan fazla kaynağı uzun vadeli yatırımlara yönlendirmek ise enflasyona karşı koruma sağlar. Sonuç olarak ne tamamen nakitte kalmak ne de tüm parayı bağlamak doğrudur.",
+      guidedSteps: ["1. Giriş: In my opinion, maintaining a balanced strategy ...","2. Likit Nakit Önemi: First, liquid savings act as ...","3. Uzun Vadeli Yatırım: On the other hand, keeping all funds in cash ...","4. Sonuç: In conclusion, neither extreme is ideal."]
     },
     speaking: {
       part: 2,
       title: "Part 2: Geçmiş Kararların Bugünkü Etkisi",
-      prompt: "Talk about a skill or habit you started years ago that still benefits your daily life today."
+      prompt: "Talk about a skill or habit you started years ago that still benefits your daily life today.",
+      modelAnswer: "Ten years ago, I started a simple habit of writing down my daily top three priorities every morning. Even though I began it as a student, it still helps me every single day. If I had not developed that habit, I would probably waste much more time on less important messages and feel more stressed at work."
     }
   },
 
@@ -319,12 +335,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Part 1: Ziyaretçi Güvenlik Talimatı",
-      prompt: "An external consultant is visiting your factory tomorrow. Write a short email (50–75 words) listing one mandatory safety rule and one thing they do not have to bring."
+      prompt: "An external consultant is visiting your factory tomorrow. Write a short email (50–75 words) listing one mandatory safety rule and one thing they do not have to bring.",
+      modelAnswer: "Dear Consultant,\n\nWe look forward to welcoming you to our factory tomorrow at 9:00 AM. For your safety, all visitors must wear closed-toe shoes and a high-visibility vest inside the production area. However, you do not have to bring a helmet because our security desk will provide one at reception. Please arrive ten minutes early for registration.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Danışman, Yarın saat 09:00'da fabrikamızda sizi ağırlamayı bekliyoruz. Güvenlik için tüm ziyaretçiler kapalı ayakkabı ve reflektörlü yelek giymelidir. Ancak baret getirmenize gerek yok; resepsiyonda verilecektir.",
+      guidedSteps: ["1. Hoş geldin: We look forward to welcoming you ...","2. Zorunlu kural (must): All visitors must ...","3. Gerekli olmayan (don't have to): You do not have to bring ..."]
     },
     speaking: {
       part: 1,
       title: "Part 1: Önemli Bir İş Kuralı",
-      prompt: "Describe one strict rule at your workplace or in traffic that you believe everyone should follow."
+      prompt: "Describe one strict rule at your workplace or in traffic that you believe everyone should follow.",
+      modelAnswer: "One strict rule I believe everyone should follow is wearing a seatbelt in every seat of a car. Even on short neighborhood drives, unexpected accidents can happen in seconds. Wearing a seatbelt takes less than two seconds, costs nothing, and saves countless lives every year. Safety rules exist to protect us, not to slow us down."
     }
   },
 
@@ -384,12 +404,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 2,
       title: "Part 2: Veriye Dayalı Karar Alma vs. Sezgi",
-      prompt: "In modern business management, should leaders rely exclusively on objective data and analytics, or does human intuition still play an important role? Give reasons and examples (175–225 words)."
+      prompt: "In modern business management, should leaders rely exclusively on objective data and analytics, or does human intuition still play an important role? Give reasons and examples (175–225 words).",
+      modelAnswer: "In today's competitive economy, advanced analytics tools allow managers to measure nearly every aspect of performance. While objective data is essential for smart planning, I believe leaders should not rely exclusively on numbers; human intuition and experience remain equally important.\n\nFirst, data excels at showing what happened in the past and revealing clear patterns. For example, tracking delivery times, defect rates, and customer complaints helps teams identify bottlenecks quickly without guessing. Relying only on gut feelings can lead to costly biases and poor budgeting decisions. Therefore, important operational choices must always be supported by verified evidence.\n\nHowever, spreadsheets cannot capture every real-world factor, especially during sudden crises or cultural shifts. Human intuition—built through years of direct experience—helps leaders read emotions, motivate stressed employees, and build trust with key partners. For instance, a manager might sense that a reliable supplier is struggling internally even before late shipments appear in the monthly dashboard. Pure data also struggles when launching truly innovative products that have no historical benchmarks yet.\n\nIn conclusion, data and intuition are complementary tools rather than rivals. The most effective leaders combine disciplined analytical evidence with thoughtful human judgment to guide their teams wisely.",
+      modelTr: "Modern yönetimde nesnel veriler çok değerlidir ancak liderler sadece sayılara güvenmemelidir. Veri geçmiş desenleri net gösterir; insan sezgisi ve deneyimi ise kriz anlarında güven kurma ve yenilikçi kararlar almada kritik rol oynar. En etkili liderler ikisini birleştirir.",
+      guidedSteps: ["1. Giriş: While objective data is essential, ...","2. Verinin Gücü: First, data excels at ...","3. İnsan Sezgisinin Gücü: However, spreadsheets cannot capture ...","4. Sonuç: In conclusion, data and intuition are complementary tools."]
     },
     speaking: {
       part: 2,
       title: "Part 2: Hata Analizi ve Sorumluluk",
-      prompt: "When a team makes an operational mistake, is it better to focus on finding who is responsible or fixing the underlying system? Explain."
+      prompt: "When a team makes an operational mistake, is it better to focus on finding who is responsible or fixing the underlying system? Explain.",
+      modelAnswer: "When a team makes a mistake, it is definitely better to fix the underlying system than to blame one person. If we only punish someone, others become afraid to report problems early. By reviewing the process calmly, we can find missing checklists or unclear steps and prevent the exact same error from happening again."
     }
   },
 
@@ -455,12 +479,16 @@ Object.assign(window.ITEP_DATA.days, {
     writing: {
       part: 1,
       title: "Boss Fight Writing: Tedarikçiye Koşullu Teklif Maili",
-      prompt: "Write a clear, professional email (50–75 words) to the carrier director offering a temporary 4% fuel surcharge for 90 days provided that Monday pickups proceed without disruption."
+      prompt: "Write a clear, professional email (50–75 words) to the carrier director offering a temporary 4% fuel surcharge for 90 days provided that Monday pickups proceed without disruption.",
+      modelAnswer: "Dear Director,\n\nThank you for discussing recent fuel cost pressures with us. To ensure smooth operations for both sides, we are willing to offer a temporary 4% fuel surcharge for the next 90 days, provided that all Monday pickups proceed without disruption. Please confirm your agreement by Friday afternoon so we can update our system.\n\nBest regards,\nDeniz",
+      modelTr: "Sayın Müdür, Son yakıt maliyeti baskılarını bizimle görüştüğünüz için teşekkürler. Pazartesi yüklemelerinin aksamadan sürmesi şartıyla önümüzdeki 90 gün için geçici %4 yakıt ek ücreti teklif ediyoruz.",
+      guidedSteps: ["1. Bağlam: Thank you for discussing ...","2. Koşullu teklif (provided that): We are willing to offer ..., provided that ...","3. Onay çağrısı: Please confirm by Friday ..."]
     },
     speaking: {
       part: 2,
       title: "Boss Fight Speaking: Yönetim Kuruluna 60 sn Özet",
-      prompt: "Deliver a 60-second executive briefing on the carrier dispute: state the risk, your backup contingency, and why the 4% temporary surcharge is the smartest option."
+      prompt: "Deliver a 60-second executive briefing on the carrier dispute: state the risk, your backup contingency, and why the 4% temporary surcharge is the smartest option.",
+      modelAnswer: "Good afternoon. If the carrier suspends Monday pickups, thirty percent of our outbound volume faces immediate delay. Although we lined up a backup carrier, switching fully would raise costs by twelve percent. Therefore, offering a temporary four percent fuel surcharge for ninety days—strictly tied to on-time performance—is the safest and most cost-effective decision right now."
     }
   }
 });
